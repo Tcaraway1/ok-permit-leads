@@ -1,0 +1,30 @@
+name: test-source
+on:
+  workflow_dispatch:
+    inputs:
+      module:
+        description: "python module to run, e.g. pipeline.sources.okc_accela"
+        required: true
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m ${{ github.event.inputs.module }} probe_out 2>&1 | tee probe_out_log.txt || true
+      - name: Save results to the probe branch
+        run: |
+          mkdir -p probe_out && mv probe_out_log.txt probe_out/log.txt
+          git config user.name "permit-bot"
+          git config user.email "permit-bot@users.noreply.github.com"
+          git checkout --orphan probe-results
+          git rm -rq --cached . || true
+          git add -f probe_out
+          git commit -qm "test results $(date -u +%FT%TZ)"
+          git push -f origin probe-results
