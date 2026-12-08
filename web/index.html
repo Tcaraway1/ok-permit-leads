@@ -182,7 +182,7 @@ table.t2 td.n{text-align:right}
 .foot details{margin-top:6px}
 @media (max-width:1180px){.app{grid-template-columns:minmax(0,1fr) 400px}.filters{position:fixed;left:0;top:0;bottom:0;width:min(320px,88vw);z-index:1800;transform:translateX(-105%);transition:transform .2s;box-shadow:12px 0 30px rgba(0,0,0,.15)}.filters.open{transform:none}}
 @media (min-width:1181px){#toggleFilters{display:none}}
-@media (max-width:760px){.app{display:block;height:auto}.mapwrap{height:62vh;min-height:380px}.side{border-left:0;border-top:1px solid var(--line);max-height:none}.pane{overflow:visible}dl.kv{grid-template-columns:105px minmax(0,1fr)}.legend{font-size:12px;padding:6px 8px}}
+@media (max-width:760px){.lnote{display:none}.mapbar{left:8px;right:8px;justify-content:flex-start}.mapbar .seg button{min-height:32px;padding:2px 8px}.app{display:block;height:auto}.mapwrap{height:62vh;min-height:380px}.side{border-left:0;border-top:1px solid var(--line);max-height:none}.pane{overflow:visible}dl.kv{grid-template-columns:105px minmax(0,1fr)}.legend{font-size:12px;padding:6px 8px}}
 </style>
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-label="Project detail" aria-hidden="true">
@@ -236,7 +236,8 @@ const dark=()=>document.documentElement.dataset.theme==='dark'||(!document.docum
 const MC=()=>dark()?{state:'#262625',county:'#4a4a46',place:'#33332f',road:'#6b6b63',lab:'#a3a39c',stroke:'#1a1a19'}:{state:'#ffffff',county:'#c9c9c3',place:'#ecece7',road:'#a8a8a0',lab:'#5d5d58',stroke:'#ffffff'};
 let base={};
 function initMap(){
-  map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:6,maxZoom:16,attributionControl:false,maxBounds:[[32.5,-104.5],[38.2,-93]]}).fitBounds([[33.62,-103.0],[37.0,-94.43]]);
+  map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:5,zoomControl:false,maxZoom:16,attributionControl:false,maxBounds:[[32.5,-104.5],[38.2,-93]]}).fitBounds([[33.62,-103.0],[37.0,-94.43]]);
+  L.control.zoom({position:'bottomright'}).addTo(map);
   map.on('moveend',()=>{if(F.inView)refresh(false)});
   map.createPane('basePane').style.zIndex=200;
 }
@@ -271,9 +272,9 @@ function drawPoints(){
   const ordered=pts.slice().sort((a,b)=>(a.score||0)-(b.score||0));
   for(const p of ordered){
     const col=F.colorBy==='stage'?(STAGEC[p.stage]||'#9a9a94'):F.colorBy==='score'?scoreColor(p.score):(CATC[p.category]||'#59595a');
-    const size=p.value?Math.log10(Math.max(p.value,1e4))-3:p.acres?Math.log10(Math.max(p.acres,1))+1:1;
+    const size=p.value?Math.log10(Math.max(p.value,1e4))-3:p.acres?Math.log10(Math.max(p.acres,1))+1:1.6;
     const sel=p.id===selId;
-    const m=L.circleMarker([p.lat,p.lon],{radius:sel?11:Math.max(3.5,Math.min(13,2.4*size+1)),color:sel?'#151515':c.stroke,weight:sel?3:1,fillColor:sel?'#ffe600':col,fillOpacity:p.geo_quality==='exact'||p.geo_quality==='address'?.88:.45,dashArray:null});
+    const m=L.circleMarker([p.lat,p.lon],{radius:sel?11:Math.max(3.5,Math.min(13,2.4*size+1)),color:sel?'#151515':c.stroke,weight:sel?3:1,fillColor:sel?'#ffe600':col,fillOpacity:sel||p.geo_quality==='exact'||p.geo_quality==='address'?.9:.45});
     m.bindTooltip(`<b>${esc(p.name)}</b><br>${esc(p.contractor||p.owner||'')}${p.value?' · '+fmt$(p.value):''}`,{direction:'top'});
     m.on('click',()=>openDetail(p.id));
     ptsLayer.addLayer(m);
@@ -286,7 +287,7 @@ function legend(){
   else if(F.colorBy==='stage')h=STAGES.map(s=>`<div><i style="background:${s[2]}"></i>${s[1]}</div>`).join('');
   else if(F.colorBy==='score')h=[['70+','#c2410c'],['50–69','#e0861b'],['30–49','#7f8c3d'],['under 30','#9a9a94']].map(s=>`<div><i style="background:${s[1]}"></i>Score ${s[0]}</div>`).join('');
   else h=CATS.filter(c=>F.cats.has(c[0])).map(c=>`<div><i style="background:${c[1]}"></i>${esc(c[0])}</div>`).join('');
-  if(F.mapMode==='points')h+='<div style="color:var(--mute);margin-top:3px">Bigger dot = bigger job · faded = approximate location</div>';
+  if(F.mapMode==='points')h+='<div class="lnote" style="color:var(--mute);margin-top:3px">Bigger dot = bigger job · faded = approximate location</div>';
   $('#legend').innerHTML=h;
 }
 

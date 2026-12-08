@@ -14,10 +14,10 @@ from shapely.geometry import mapping, shape
 
 OUT = "data/basemap"
 SRC = {
+    "state": ("https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_500k.zip", 0.003, ["NAME", "STATEFP"]),
     "counties": ("https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_500k.zip", 0.004, ["NAME", "STATEFP"]),
     "places": ("https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_40_place_500k.zip", 0.0015, ["NAME", "LSAD"]),
     "roads": ("https://www2.census.gov/geo/tiger/TIGER2023/PRIMARYROADS/tl_2023_us_primaryroads.zip", 0.003, ["FULLNAME"]),
-    "state": ("https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_500k.zip", 0.003, ["NAME", "STATEFP"]),
 }
 OK_BBOX = (-103.1, 33.6, -94.4, 37.05)
 
@@ -33,6 +33,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     from shapely.geometry import box
     okbox = box(*OK_BBOX)
+    state_shape = None
     for name, (url, tol, keep) in SRC.items():
         r = load(url)
         fields = [f[0] for f in r.fields[1:]]
@@ -42,10 +43,13 @@ def main():
             if "STATEFP" in rec and rec["STATEFP"] != "40":
                 continue
             g = shape(sr.shape.__geo_interface__)
+            if name == "state":
+                state_shape = g
             if name == "roads":
-                if not g.intersects(okbox):
+                clip = state_shape if state_shape is not None else okbox
+                if not g.intersects(clip):
                     continue
-                g = g.intersection(okbox)
+                g = g.intersection(clip)
             g = g.simplify(tol, preserve_topology=True)
             if g.is_empty:
                 continue
