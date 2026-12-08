@@ -112,38 +112,51 @@ SIC_CATEGORY = {
     "6552": "Multifamily & subdivisions",   # land subdividers & developers
 }
 
-KEYWORDS = [  # (regex, category) checked in order on name+description
-    (r"\b(odot|j/?p\s*\d|highway|hwy|interstate|i-\d+|bridge|street|road|rd\b|ave\b|turnpike|bike|sidewalk|trail|drainage|"
-     r"water ?line|sewer|wastewater|water treatment|lift station|storm ?water|detention|culvert|airport|runway|taxiway|"
-     r"intersection|widen|resurfac|paving|signal)", "Public works & roads"),
-    (r"\b(wind|solar|substation|transmission|pipeline|compressor|gas plant|refinery|well pad|battery storage|bess|"
-     r"data center|plant|manufactur|industrial|warehouse|distribution center|quarry|mine)\b", "Energy & industrial"),
-    (r"\b(apartments?|multi-?family|townhomes?|duplex|addition|subdivision|estates|phase \w+|ph\.? ?\d|villas|lofts|"
-     r"senior living|residences|housing|homes\b|reserve|crossing|ranch|village|meadows|hills|park place)", "Multifamily & subdivisions"),
-    (r"\b(school|elementary|middle school|high school|university|college|hospital|clinic|medical|church|hotel|inn|suites|"
-     r"retail|store|walmart|dollar general|target|restaurant|bank|office|shopping|center|plaza|car wash|"
-     r"storage|self storage|gym|fitness|stadium|arena|library|fire station|police|jail|courthouse|ymca|"
-     r"tenant finish|remodel|commercial|building|facility|shop|dealership|qt\b|quiktrip|casey'?s|7-eleven|"
-     r"oncue|love'?s|starbucks|chick-fil-a|mcdonald|sonic|whataburger)\b", "Commercial building"),
+# Names that settle the category whatever SIC code the filer picked
+STRONG = [
+    (r"\b(odot|j/?p\s*\d{4,}|highway|interstate|turnpike|bridge|water treatment|wastewater|lift station|sewer|"
+     r"water ?line|waterline|runway|taxiway|airport|levee|dam\b|reservoir|bike (and|&) ped)", "Public works & roads"),
+    (r"\b(wind (farm|project|energy|facility)|wind\b|solar|substation|transmission line|pipeline|compressor station|"
+     r"battery (energy )?storage|bess\b|data center|gas plant|refinery|power plant|generating station)", "Energy & industrial"),
 ]
-_KW = [(re.compile(p, re.I), c) for p, c in KEYWORDS]
+# Used only when there is no usable SIC code
+WEAK = [
+    (r"\b(street|road|avenue|widen|resurfac|paving|drainage|storm ?sewer|detention|culvert|intersection|signal|trail)\b",
+     "Public works & roads"),
+    (r"\b(plant|manufactur|industrial|warehouse|distribution center|quarry|mine|factory|processing)\b", "Energy & industrial"),
+    (r"\b(apartments?|multi-?family|townhomes?|duplex|addition|subdivision|estates|phase \w+|ph\.? ?\d|villas|lofts|"
+     r"senior living|residences|housing|reserve|crossing|village|meadows|hills)\b", "Multifamily & subdivisions"),
+    (r"\b(school|elementary|university|college|hospital|clinic|medical|church|hotel|inn|suites|retail|store|"
+     r"walmart|dollar general|restaurant|bank|office|shopping|center|plaza|car wash|storage|gym|stadium|arena|"
+     r"library|fire station|police|jail|courthouse|ymca|tenant finish|remodel|commercial|building|facility|shop|"
+     r"dealership|quiktrip|casey'?s|oncue|love'?s|starbucks|chick-fil-a|mcdonald|sonic|whataburger)\b",
+     "Commercial building"),
+]
+_STRONG = [(re.compile(p, re.I), c) for p, c in STRONG]
+_WEAK = [(re.compile(p, re.I), c) for p, c in WEAK]
+_SUBDIV = re.compile(r"\b(section|sec\.?|phase|ph\.?|addition|add'?n|subdivision|estates|ranch|farms?|village|crossing|"
+                     r"reserve|hills|meadows|park|landing|pointe?|creek|trails?|ridge|woods|place|commons|lots?)\b", re.I)
 
 
 def classify(name="", description="", sic="", work_type="", source=""):
     sic = (sic or "").strip()[:4]
     if source.startswith("odot"):
         return "Public works & roads"
-    text = f"{name} {description} {work_type}"
-    # strong name signals beat a generic SIC code
-    for rx, cat in _KW[:2]:
-        if rx.search(text) and sic not in ("1542", "1522"):
-            return cat
-    if sic in SIC_CATEGORY:
-        return SIC_CATEGORY[sic]
-    for rx, cat in _KW:
+    text = f"{name} {description}"
+    for rx, cat in _STRONG:
         if rx.search(text):
             return cat
-    if re.search(r"single.?family|residen", text, re.I):
+    if sic in SIC_CATEGORY:
+        cat = SIC_CATEGORY[sic]
+        # a 1+ acre single-family site named like a development is a subdivision, not one house
+        if cat == "Single-family residential" and _SUBDIV.search(name):
+            return "Multifamily & subdivisions"
+        return cat
+    text = f"{text} {work_type}"
+    for rx, cat in _WEAK:
+        if rx.search(text):
+            return cat
+    if re.search(r"single.?family|residen|new home|sfr\b", text, re.I):
         return "Single-family residential"
     return "Other"
 
@@ -288,6 +301,6 @@ def score(p: dict, today: date | None = None) -> dict:
         parts["fresh"] = round(max(0, 25 - age / 14))  # loses ~1 pt every two weeks
     else:
         parts["fresh"] = 5
-    parts["stage"] = {"pending": 15, "issued": 10, "awarded": 12, "active": 6, "bid": 14}.get(p.get("stage"), 3)
+    parts["stage"] = {"advertised": 15, "pending": 15, "bid": 14, "awarded": 12, "issued": 10, "active": 6}.get(p.get("stage"), 2)
     total = min(100, sum(parts.values()))
     return {"score": total, "score_parts": parts}

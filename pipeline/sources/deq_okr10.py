@@ -18,7 +18,7 @@ import io
 import re
 from urllib.parse import urljoin
 
-from ..arcgis import pick, query_all, webmap_layers
+from ..arcgis import pick, webmap_layers
 from ..common import Project, classify, get, money, parse_date, tidy
 
 PAGE = "https://oklahoma.gov/deq/divisions/water-quality/wastewater-stormwater/stormwater/construction-stormwater.html"
@@ -77,38 +77,32 @@ def _row_to_project(a: dict, pending: bool) -> Project | None:
     return p
 
 
+def _read_csv(url):
+    raw = get(url).content
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = raw.decode("latin-1")
+    return list(csv.DictReader(io.StringIO(text)))
+
+
 def fetch(log=print):
+    """DEQ's public web map lists its current OKR10 CSVs ("In Effect" and "Pending")."""
     out, seen = [], set()
-    # 1) live ArcGIS web map (most current)
-    try:
-        for lyr in webmap_layers(WEBMAP):
-            n = 0
-            for a in query_all(lyr["url"]):
-                p = _row_to_project(a, pending="pending" in lyr["title"].lower())
-                if p and p.uid not in seen:
-                    seen.add(p.uid)
-                    out.append(p)
-                    n += 1
-            log(f"  deq webmap layer '{lyr['title']}': {n}")
-    except Exception as e:  # noqa
-        log(f"  deq webmap failed: {e}")
-    # 2) CSVs on DEQ page (always read pending; read active only if map gave nothing)
-    try:
-        links = _csv_links()
-        log(f"  deq csv links: {links}")
-        for kind, url in links.items():
-            if kind == "active" and any(p.source == "deq_okr10" for p in out):
-                continue
-            text = get(url).content.decode("utf-8-sig", errors="replace")
-            n = 0
-            for row in csv.DictReader(io.StringIO(text)):
-                p = _row_to_project(row, pending=(kind == "pending"))
-                if p and p.uid not in seen:
-                    seen.add(p.uid)
-                    p.links.append({"label": "DEQ list (CSV)", "url": url})
-                    out.append(p)
-                    n += 1
-            log(f"  deq csv {kind}: {n}")
-    except Exception as e:  # noqa
-        log(f"  deq csv failed: {e}")
+    item = get(f"https://www.arcgis.com/sharing/rest/content/items/{WEBMAP}?f=json").json()
+    log(f"  deq map: {item.get('title')}")
+    layers = [l for l in webmap_layers(WEBMAP) if "OKR10" in l["title"].upper()]
+    if not layers:  # fall back to whatever CSVs the DEQ page links
+        layers = [{"title": k, "url": u} for k, u in _csv_links().items()]
+    for lyr in layers:
+        pending = "pending" in lyr["title"].lower()
+        n = 0
+        for row in _read_csv(lyr["url"]):
+            p = _row_to_project(row, pending=pending)
+            if p and p.uid not in seen:
+                seen.add(p.uid)
+                p.extra["deq_list"] = item.get("title", "")
+                out.append(p)
+                n += 1
+        log(f"  {lyr['title']}: {n}")
     return out
