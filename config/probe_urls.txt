@@ -1,24 +1,5 @@
-# round 2
-okc_gis_accela | https://gis.okc.gov/arcgis/rest/services/Accela?f=json
-okc_gis_public | https://gis.okc.gov/arcgis/rest/services/Public?f=json
-okc_access_portal | https://www.okc.gov/Infrastructure-Development/Development-Planning/Development-Center/Access-Portal
-edmond_planning | https://gis.edmondok.gov/arcgis/rest/services/Planning?f=json
-edmond_engineering | https://gis.edmondok.gov/arcgis/rest/services/Engineering?f=json
-norman_opendata | https://maps.normanok.gov/arcgis/rest/services/OpenData?f=json
-odot_lowbid_2510 | https://www.odot.org/contracts/2025/25100901/lowbid.pdf
-odot_sheet_2510 | https://www.odot.org/contracts/2025/25100901/letting-spreadsheet.csv
-odot_dir_2025 | https://www.odot.org/contracts/2025/
-odot_dir_2612a | https://www.odot.org/contracts/2026/26121701/
-odot_dir_2612b | https://www.odot.org/contracts/2026/26111901/
-odot_dir_2701 | https://www.odot.org/contracts/2027/27011401/
-odot_dir_2701b | https://www.odot.org/contracts/2027/27012101/
-odot_active_meta | https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/Active_Projects/FeatureServer?f=json
-odot_active_l0 | https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/Active_Projects/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=3&f=json
-odot_projcon_l0 | https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/ProjectConstruction/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=3&f=json
-omes_bidding | https://oklahoma.gov/omes/divisions/capital-assets-management/construction-and-properties/biddding-process.html
-tulsa_ess_home | https://tulsaok-energovweb.tylerhost.net/apps/selfservice
-tulsa_ess_tenants | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/tenants/gettenantslist
-tulsa_ess_settings | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/settings/selfservicesettings
-tulsa_ess_criteria | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/search/criteria
-tulsa_ess_search2 | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/search/search | {"Keyword":"","ExactMatch":true,"SearchModule":2,"FilterModule":2,"SearchMainAddress":false,"PermitCriteria":{"PermitTypeId":"none","PermitWorkclassId":"none","PermitStatusId":"none","IssueDateFrom":"2026-11-15T00:00:00","IssueDateTo":"2026-12-08T00:00:00","SearchMainAddress":false,"EnableDescriptionSearch":false,"PageNumber":0,"PageSize":0,"SortAscending":false},"PageNumber":1,"PageSize":20,"SortBy":"IssueDate","SortAscending":false} | {"tenantId":"1","tenantName":"TulsaOKProd","Tyler-TenantUrl":"TulsaOKProd","Tyler-Tenant-Culture":"en-US"}
-tulsa_ess_search1 | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/search/search | {"Keyword":"","ExactMatch":true,"SearchModule":1,"FilterModule":1,"SearchMainAddress":false,"PermitCriteria":{"PermitTypeId":"none","PermitWorkclassId":"none","PermitStatusId":"none","IssueDateFrom":"2026-11-15T00:00:00","IssueDateTo":"2026-12-08T00:00:00","SearchMainAddress":false,"EnableDescriptionSearch":false,"PageNumber":0,"PageSize":0,"SortAscending":false},"PageNumber":1,"PageSize":20,"SortBy":"IssueDate","SortAscending":false} | {"tenantId":"1","Tyler-Tenant-Culture":"en-US"}
+# round 3: OKC Accela Citizen Access reachability from cloud
+okc_aca_home | https://aca-prod.accela.com/OKC/Default.aspx
+okc_aca_permits | https://aca-prod.accela.com/OKC/Cap/CapHome.aspx?module=Permits&TabName=Permits
+okc_aca_detail | https://aca-prod.accela.com/OKC/Cap/CapDetail.aspx?Module=Permits&TabName=Permits&capID1=26BRE&capID2=00000&capID3=08331&agencyCode=OKC&IsToShowInspection=
+tulsa_ess_again | https://tulsaok-energovweb.tylerhost.net/apps/selfservice
