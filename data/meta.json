@@ -33,41 +33,20 @@
    ]
   },
   "Oklahoma City permits (Accela search)": {
-   "count": 985,
+   "count": 148,
    "ok": true,
    "log": [
-    "  okc Building - Demolish-Remove: 85 rows over 8 page(s) (site says 77)",
-    "  okc Building - Demolish-Remove: 28 rows over 3 page(s) (site says 25)",
-    "  okc Building - Demolish-Remove: 2 rows over 1 page(s) (site says 2)",
+    "  okc Building - Commercial: 141 rows over 13 page(s) (site says 128)",
+    "  okc Building - Demolish-Remove: 8 rows over 1 page(s) (site says 8)",
     "  okc Pool - Commercial: 0 rows over 1 page(s)",
-    "  okc Pool - Commercial: 1 rows over 1 page(s) (site says 1)",
-    "  okc Pool - Commercial: 0 rows over 1 page(s)",
-    "  okc Pool - Commercial: 0 rows over 1 page(s)",
-    "  okc Elevator - Install: 3 rows over 1 page(s) (site says 3)",
-    "  okc Elevator - Install: 0 rows over 1 page(s)",
-    "  okc Elevator - Install: 3 rows over 1 page(s) (site says 3)",
-    "  okc Elevator - Install: 0 rows over 1 page(s)",
-    "  okc Fire Suppression: 41 rows over 4 page(s) (site says 37)",
-    "  okc Fire Suppression: 37 rows over 4 page(s) (site says 33)",
-    "  okc Fire Suppression: 29 rows over 3 page(s) (site says 26)",
-    "  okc Fire Suppression: 0 rows over 1 page(s)"
+    "  okc Elevator - Install: 2 rows over 1 page(s) (site says 2)",
+    "  okc Fire Suppression: 10 rows over 1 page(s) (site says 10)"
    ]
   },
   "Norman monthly permit reports": {
-   "count": 1490,
+   "count": 178,
    "ok": true,
    "log": [
-    "  norman March 2026 non-residential: 11",
-    "  norman April 2026 residential: 103",
-    "  norman April 2026 non-residential: 11",
-    "  norman May 2026 residential: 98",
-    "  norman May 2026 non-residential: 22",
-    "  norman June 2026 residential: 70",
-    "  norman June 2026 non-residential: 31",
-    "  norman July 2026 residential: 104",
-    "  norman July 2026 non-residential: 11",
-    "  norman August 2026 residential: 94",
-    "  norman August 2026 non-residential: 13",
     "  norman September 2026 residential: 89",
     "  norman September 2026 non-residential: 10",
     "  norman October 2026 residential: 72",
@@ -81,8 +60,8 @@
   }
  },
  "totals": {
-  "projects": 6552,
+  "projects": 6554,
   "contractors": 2999,
-  "new_7d": 2734
+  "new_7d": 371
  }
 }
