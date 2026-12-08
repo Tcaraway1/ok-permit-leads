@@ -182,7 +182,7 @@ table.t2 td.n{text-align:right}
 .foot details{margin-top:6px}
 @media (max-width:1180px){.app{grid-template-columns:minmax(0,1fr) 400px}.filters{position:fixed;left:0;top:0;bottom:0;width:min(320px,88vw);z-index:1800;transform:translateX(-105%);transition:transform .2s;box-shadow:12px 0 30px rgba(0,0,0,.15)}.filters.open{transform:none}}
 @media (min-width:1181px){#toggleFilters{display:none}}
-@media (max-width:760px){.lnote{display:none}.mapbar{left:8px;right:8px;justify-content:flex-start}.mapbar .seg button{min-height:32px;padding:2px 8px}.app{display:block;height:auto}.mapwrap{height:62vh;min-height:380px}.side{border-left:0;border-top:1px solid var(--line);max-height:none}.pane{overflow:visible}dl.kv{grid-template-columns:105px minmax(0,1fr)}.legend{font-size:12px;padding:6px 8px}}
+@media (max-width:760px){.legend .lnote{display:none}.mapbar{left:8px;right:8px;justify-content:flex-start}.mapbar .seg button{min-height:32px;padding:2px 8px}.app{display:block;height:auto}.mapwrap{height:62vh;min-height:380px}.side{border-left:0;border-top:1px solid var(--line);max-height:none}.pane{overflow:visible}dl.kv{grid-template-columns:105px minmax(0,1fr)}.legend{font-size:12px;padding:6px 8px}}
 </style>
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-label="Project detail" aria-hidden="true">
@@ -236,7 +236,10 @@ const dark=()=>document.documentElement.dataset.theme==='dark'||(!document.docum
 const MC=()=>dark()?{state:'#262625',county:'#4a4a46',place:'#33332f',road:'#6b6b63',lab:'#a3a39c',stroke:'#1a1a19'}:{state:'#ffffff',county:'#c9c9c3',place:'#ecece7',road:'#a8a8a0',lab:'#5d5d58',stroke:'#ffffff'};
 let base={};
 function initMap(){
-  map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:5,zoomControl:false,maxZoom:16,attributionControl:false,maxBounds:[[32.5,-104.5],[38.2,-93]]}).fitBounds([[33.62,-103.0],[37.0,-94.43]]);
+  map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:5,zoomControl:false,maxZoom:16,attributionControl:false,maxBounds:[[32.5,-104.5],[38.2,-93]]});
+  const OKB=[[33.62,-103.0],[37.0,-94.43]];let touched=false;map.fitBounds(OKB,{padding:[12,12]});
+  map.on('zoomstart dragstart',e=>{if(e.originalEvent||e.type==='dragstart')touched=true});
+  new ResizeObserver(()=>{map.invalidateSize();if(!touched)map.fitBounds(OKB,{animate:false,padding:[12,12]})}).observe($('#map'));
   L.control.zoom({position:'bottomright'}).addTo(map);
   map.on('moveend',()=>{if(F.inView)refresh(false)});
   map.createPane('basePane').style.zIndex=200;
