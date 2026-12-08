@@ -10,10 +10,17 @@ in Claude for prospecting commercial insurance accounts.
 |---|---|---|
 | **DEQ construction stormwater (OKR10)**, active + pending | Statewide, every site disturbing 1+ acre | Project name, permittee / site operator (usually the GC or developer), county, GPS, SIC code, dates. Pending notices of intent are the earliest signal a job is about to start. |
 | **ODOT notices of contract award** | Statewide road, bridge and city-street work | Prime contractor and home city, contract amount, counties, description, all bidders when ODOT posts the bid report. |
+| **ODOT lettings**: advertised list, bid opening report, award notice | Statewide highway, bridge, turnpike and county-road work | Projects out for bid weeks ahead, engineer's estimate, **every bidder and their bid**, planholders who didn't bid, design firm, prime contractor, award amount. Award totals are reconciled against each PDF's printed total. |
 | **City / county permit feeds** (`config/sources.yml`) | Any jurisdiction that publishes permits as ArcGIS, CSV or JSON | Permit type, valuation, address, owner, contractor, trade subs. |
 
 There is no statewide building-permit database in Oklahoma. Each city runs its own
-system, and most only offer a lookup screen. Add a city here once it publishes an export.
+system. As of December 2026:
+
+* **Tulsa** (Tyler EnerGov self-service) and **Oklahoma City** (Accela; GIS behind an Incapsula firewall)
+  refuse requests from cloud servers such as GitHub's runners, so their permits can't be pulled from here.
+  Options: run a connector from an office PC (for example, a self-hosted GitHub runner), or
+  file an open-records request for a recurring permit export and drop the CSV into a `csv` feed.
+* Norman, Edmond and Broken Arrow publish no permit layers on their public GIS servers.
 
 ## How it runs
 
@@ -25,7 +32,10 @@ system, and most only offer a lookup screen. Add a city here once it publishes a
   * `meta.json`: per-source counts and any errors
 * `.github/workflows/probe-sources.yml` checks candidate URLs and saves raw responses
   to the `probe-results` branch. Use it when adding a source.
-* `web/index.html` is the map page. Claude publishes it, along with `data/`, as a private artifact.
+* `web/index.html` is the map page. `scripts/stage_site.py` assembles it with the data into `site/`.
+  Claude publishes that as a private artifact (Oklahoma Construction Leads), and a daily
+  Claude scheduled task (about 6:49am Central) republishes the fresh data after the morning pull.
+  Lead status and notes on the page are stored in the artifact's shared database, not in this repo.
 
 ## Lead score
 
