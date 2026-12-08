@@ -211,7 +211,7 @@ const normCo=s=>String(s||'').toUpperCase().replace(/&/g,' AND ').replace(/\(.*?
 
 const CATS=[['Commercial building','#2563eb'],['Multifamily & subdivisions','#e0521b'],['Public works & roads','#0d8a7a'],['Energy & industrial','#7a4fd6'],['Single-family residential','#9a9a94'],['Other','#59595a']];
 const CATC=Object.fromEntries(CATS);
-const STAGES=[['advertised','Out for bid','#c2410c'],['bid','Bids opened','#e0861b'],['pending','Pending NOI (not yet started)','#e0521b'],['applied','City permit filed','#b45309'],['awarded','Contract awarded','#0d8a7a'],['issued','Permit issued','#2563eb'],['active','Active site','#7a4fd6'],['closed','Closed / terminated','#9a9a94']];
+const STAGES=[['advertised','Out for bid','#c2410c'],['bid','Bids opened','#d9a400'],['pending','Pending NOI (not yet started)','#be185d'],['applied','City permit filed','#0891b2'],['awarded','Contract awarded','#0d8a7a'],['issued','Permit issued','#2563eb'],['active','Active site','#7a4fd6'],['closed','Closed / terminated','#9a9a94']];
 const STAGEC=Object.fromEntries(STAGES.map(s=>[s[0],s[2]])), STAGEL=Object.fromEntries(STAGES.map(s=>[s[0],s[1]]));
 const SRCL=s=>s==='deq_okr10'?'DEQ stormwater (active)':s==='deq_okr10_pending'?'DEQ stormwater (pending)':s==='odot_award'?'ODOT lettings':s.startsWith('city:')?s.slice(5)+' city permits':s;
 const STATUSES=['New','Contacted','Quoting','Bound / won','Pass'];
