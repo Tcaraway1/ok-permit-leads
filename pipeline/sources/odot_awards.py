@@ -163,8 +163,8 @@ def parse_award(text):
             "jp": (re.search(r"J/P No\.?:\s*([\w()\-]+)", b) or [None, ""])[1],
             "counties": [c.strip().title() for c in tidy(cty).split(",") if c.strip()],
             "desc_raw": (re.search(r"Contract Description:\s*(.+?)\n\s*(?:PROJECT LENGTH|Contract Amt)", b, re.S) or [None, ""])[1]}
-    total = re.search(r"Total of Awarded Contracts:\s*\$([\d,]+\.\d\d)", text)
-    return out, money(total.group(1)) if total else None
+    totals = [money(t) for t in re.findall(r"Total of Awarded Contracts:\s*\$([\d,]+\.\d\d)", text)]
+    return out, (sum(totals) if totals else None)
 
 
 # ------------------------------------------------------------------ locations
@@ -192,7 +192,7 @@ def fetch(since: date, until: date | None = None, log=print):
     until = until or (date.today() + timedelta(days=75))  # include advertised, not-yet-bid lettings
     codes = discover(since, until, log)
     locs = jp_locations(log)
-    projects = []
+    merged: dict[str, dict] = {}  # contract id -> pieces, since an award PDF can cover an earlier letting
     for code in codes:
         y = 2000 + int(code[:2])
         let = date(y, int(code[2:4]), int(code[4:6])).isoformat()
@@ -208,8 +208,20 @@ def fetch(since: date, until: date | None = None, log=print):
             got = sum(a["amount"] or 0 for a in awards.values())
             msg += f" (PDF total ${total:,.2f}" + (")" if abs(got - total) < 1 else f", parsed ${got:,.2f} MISMATCH)")
         log(msg)
-        for cid in sorted(set(sheet) | set(bids) | set(awards)):
-            s, b, a = sheet.get(cid, {}), bids.get(cid, {}), awards.get(cid, {})
+        for cid in set(sheet) | set(bids) | set(awards):
+            m = merged.setdefault(cid, {"s": {}, "b": {}, "a": {}, "let": let, "folder": folder})
+            if cid in sheet:
+                m["s"], m["let"], m["folder"] = sheet[cid], let, folder
+            if cid in bids:
+                m["b"] = bids[cid]
+                m["bfolder"] = folder
+            if cid in awards:
+                m["a"] = awards[cid]
+                m["afolder"] = folder
+    projects = []
+    for cid, m in sorted(merged.items()):
+        s, b, a, let, folder = m["s"], m["b"], m["a"], m["let"], m["folder"]
+        if True:
             raw = s.get("desc") or b.get("desc_raw") or a.get("desc_raw") or ""
             name, work, desc, city = _split_desc(raw)
             jp = s.get("jp") or b.get("jp") or a.get("jp")
@@ -233,11 +245,11 @@ def fetch(since: date, until: date | None = None, log=print):
                 links=[{"label": "ODOT letting folder", "url": folder + "/"}],
                 extra={"jp": jp, "project_no": s.get("project_no") or b.get("project_no", ""), "letting_date": let,
                        "engineer_estimate": b.get("estimate"), "designer": b.get("designer"),
-                       "planholders": ", ".join(b.get("planholders", [])), "calendar_days": s.get("days", "")},
+                       "planholders": "; ".join(b.get("planholders", [])), "calendar_days": s.get("days", "")},
             )
             if a:
-                p.links.append({"label": "Award notice (PDF)", "url": folder + "/award.pdf"})
+                p.links.append({"label": "Award notice (PDF)", "url": m["afolder"] + "/award.pdf"})
             if b:
-                p.links.append({"label": "Bid opening report (PDF)", "url": folder + "/lowbid.pdf"})
+                p.links.append({"label": "Bid opening report (PDF)", "url": m["bfolder"] + "/lowbid.pdf"})
             projects.append(p)
     return projects

@@ -211,9 +211,9 @@ const normCo=s=>String(s||'').toUpperCase().replace(/&/g,' AND ').replace(/\(.*?
 
 const CATS=[['Commercial building','#2563eb'],['Multifamily & subdivisions','#e0521b'],['Public works & roads','#0d8a7a'],['Energy & industrial','#7a4fd6'],['Single-family residential','#9a9a94'],['Other','#59595a']];
 const CATC=Object.fromEntries(CATS);
-const STAGES=[['pending','Pending (NOI filed)','#e0521b'],['issued','Permit issued','#2563eb'],['awarded','Contract awarded','#0d8a7a'],['active','Active site','#7a4fd6'],['closed','Closed / terminated','#9a9a94']];
+const STAGES=[['advertised','Out for bid','#c2410c'],['bid','Bids opened','#e0861b'],['pending','Pending NOI (not yet started)','#e0521b'],['awarded','Contract awarded','#0d8a7a'],['issued','Permit issued','#2563eb'],['active','Active site','#7a4fd6'],['closed','Closed / terminated','#9a9a94']];
 const STAGEC=Object.fromEntries(STAGES.map(s=>[s[0],s[2]])), STAGEL=Object.fromEntries(STAGES.map(s=>[s[0],s[1]]));
-const SRCL=s=>s==='deq_okr10'?'DEQ stormwater (active)':s==='deq_okr10_pending'?'DEQ stormwater (pending)':s==='odot_award'?'ODOT contract awards':s.startsWith('city:')?s.slice(5)+' permits':s;
+const SRCL=s=>s==='deq_okr10'?'DEQ stormwater (active)':s==='deq_okr10_pending'?'DEQ stormwater (pending)':s==='odot_award'?'ODOT lettings':s.startsWith('city:')?s.slice(5)+' permits':s;
 const STATUSES=['New','Contacted','Quoting','Bound / won','Pass'];
 const scoreColor=s=>s>=70?'#c2410c':s>=50?'#e0861b':s>=30?'#7f8c3d':'#9a9a94';
 const DEFAULT_CATS=new Set(['Commercial building','Multifamily & subdivisions','Public works & roads','Energy & industrial','Other']);
@@ -367,6 +367,7 @@ function companyAgg(){
     if(p.owner&&normCo(p.owner)!==normCo(p.contractor)&&!p.source.startsWith('odot'))roles.push([p.owner,'Owner / developer']);
     (p.subs||[]).forEach(s=>roles.push([s.name,'Sub · '+s.trade]));
     (p.bidders||[]).forEach(b=>{if(normCo(b.name)!==normCo(p.contractor))roles.push([b.name,'Bidder'])});
+    (p.extra?.planholders||'').split('; ').filter(Boolean).forEach(n=>roles.push([n,'Planholder']));
     for(const [nm,role] of roles){const k=normCo(nm);if(!k||k.length<3)continue;const a=m[k]??={k,name:nm,n:0,v:0,roles:new Set(),cats:{},last:''};a.n++;if(role.startsWith('Prime'))a.v+=p.value||0;a.roles.add(role.startsWith('Sub')?'Sub':role);a.cats[p.category]=(a.cats[p.category]||0)+1;if((p.date||'')>a.last)a.last=p.date||'';if(nm.length>a.name.length)a.name=nm}
   }
   return Object.values(m);
@@ -413,19 +414,21 @@ function openDetail(id){
       ${kv('Disturbed area',p.acres?esc(p.acres)+' acres':'')}
       ${kv('Description',esc(p.description))}
       ${kv('Work type',esc(p.work_type))}
-      ${kv(p.source==='odot_award'?'Awarded':p.stage==='pending'?'Filed':'Date',esc(fmtD(p.date)))}
+      ${kv({awarded:'Awarded',bid:'Bids opened',advertised:'Bid date',pending:'Filed'}[p.stage]||'Effective',esc(fmtD(p.date)))}
       ${kv('Expires',esc(fmtD(p.end_date)))}
       ${kv('First seen here',esc(fmtD(p.first_seen)))}
       ${kv('Location',esc(loc)+(p.geo_quality&&p.geo_quality!=='exact'&&p.geo_quality!=='address'?` <span class="m">(map pin is approximate: ${esc(p.geo_quality)} centre)</span>`:''))}
       ${kv('Permit / contract #',esc(p.source_id))}
       ${kv('Source',esc(SRCL(p.source)))}
-      ${Object.entries(ex).filter(([k,v])=>v&&!['letting_date'].includes(k)).map(([k,v])=>kv(esc({sic:'SIC code',jp:'ODOT J/P no.',project_no:'Federal project no.',length_mi:'Length (mi)',sensitive_waters:'Sensitive waters'}[k]||k),esc(v))).join('')}
+      ${kv('Letting date',esc(fmtD(ex.letting_date)))}${kv("Engineer's estimate",ex.engineer_estimate?'<span class="num">$'+esc(Math.round(ex.engineer_estimate).toLocaleString('en-US'))+'</span>':'')}${Object.entries(ex).filter(([k,v])=>v&&!['letting_date','engineer_estimate','planholders','deq_list','call_order'].includes(k)).map(([k,v])=>kv(esc({sic:'SIC code',jp:'ODOT J/P no.',project_no:'Federal project no.',length_mi:'Length (mi)',sensitive_waters:'Sensitive waters',designer:'Design firm',calendar_days:'Contract time'}[k]||k),esc(v))).join('')}
     </dl>
     <h4>Who's involved</h4>
     ${coBtn(p.contractor,p.source.startsWith('deq')?'Permittee / site operator':'Prime contractor',p.contractor_city)}
     ${p.owner&&normCo(p.owner)!==normCo(p.contractor)?coBtn(p.owner,'Owner / developer'):''}
     ${(p.subs||[]).map(s=>coBtn(s.name,'Subcontractor · '+s.trade)).join('')}
     ${!p.contractor&&!p.owner?'<div class="m">No company named in this source.</div>':''}
+    ${p.stage==='bid'&&p.contractor?'<div class="m">Apparent low bidder; award not yet posted.</div>':''}
+    ${ex.planholders?`<h4>Took plans but didn't bid</h4><div>${ex.planholders.split('; ').map(n=>`<button class="co" style="display:inline-block;width:auto;margin:3px 4px 3px 0;padding:3px 8px" data-co="${esc(normCo(n))}">${esc(n)}</button>`).join('')}</div>`:''}
     ${(p.bidders||[]).length?`<h4>Bidders</h4><table class="t2"><tbody>${p.bidders.map((b,i)=>`<tr><td>${i+1}</td><td><button class="co" style="margin:0;padding:3px 6px" data-co="${esc(normCo(b.name))}">${esc(b.name)}</button></td><td class="n num">${b.amount?'$'+esc(Math.round(b.amount).toLocaleString('en-US')):''}</td></tr>`).join('')}</tbody></table>`:''}
     <h4>Look up</h4><div class="links">
       <a href="${gm}" target="_blank" rel="noopener">Map it</a>
@@ -537,7 +540,7 @@ new MutationObserver(()=>{drawBase();drawPoints()}).observe(document.documentEle
     const [pr,meta]=await Promise.all([loadJSON('data/projects.json','projects'),fetch('data/meta.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]);
     P=pr;META=meta;
   }catch(e){$('#fresh').textContent='Could not load project data ('+e.message+').';return}
-  for(const p of P){p._cos=[p.contractor,p.owner,...(p.subs||[]).map(s=>s.name),...(p.bidders||[]).map(b=>b.name)].filter(Boolean).map(normCo);p._txt=[p.name,p.description,p.contractor,p.owner,p.address,p.city,p.county,p.source_id,...(p.subs||[]).map(s=>s.name),...(p.bidders||[]).map(b=>b.name)].join(' ').toLowerCase()}
+  for(const p of P){p._cos=[p.contractor,p.owner,...(p.subs||[]).map(s=>s.name),...(p.bidders||[]).map(b=>b.name),...(p.extra?.planholders||'').split('; ')].filter(Boolean).map(normCo);p._txt=[p.name,p.description,p.contractor,p.owner,p.address,p.city,p.county,p.source_id,...(p.subs||[]).map(s=>s.name),...(p.bidders||[]).map(b=>b.name)].join(' ').toLowerCase()}
   ALLC=[...new Set(P.flatMap(p=>(p.county||'').split(',').map(c=>c.trim()).filter(Boolean)))].sort();
   const t=META.totals||{};
   $('#fresh').textContent=`Updated ${fmtD(META.run_at)||'—'} · ${fmtN(P.length)} projects statewide${t.new_7d!=null?' · '+fmtN(t.new_7d)+' new this week':''}`;

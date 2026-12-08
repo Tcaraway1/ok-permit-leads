@@ -1,15 +1,12 @@
 """Shared schema, HTTP, name cleanup, classification and lead scoring."""
 from __future__ import annotations
 
-import csv
 import hashlib
-import io
 import json
 import math
 import os
 import re
 import time
-import zipfile
 from dataclasses import asdict, dataclass, field
 from datetime import date, datetime
 
@@ -218,50 +215,36 @@ def money(s):
 # --------------------------------------------------------------------------
 # Reference geography: Census gazetteer centroids for OK counties & places
 # --------------------------------------------------------------------------
-GAZ_COUNTY = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_counties_national.zip"
-GAZ_PLACE = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_place_40.zip"
+BASEMAP = os.path.join(os.path.dirname(__file__), "..", "data", "basemap")
+_CENT: dict = {}
 
 
-def _gaz(url, cache):
-    path = os.path.join(REF_DIR, cache)
-    if os.path.exists(path):
-        return json.load(open(path))
-    os.makedirs(REF_DIR, exist_ok=True)
-    z = zipfile.ZipFile(io.BytesIO(get(url).content))
-    txt = z.read(z.namelist()[0]).decode("latin-1")
-    rows = list(csv.DictReader(io.StringIO(txt), delimiter="\t"))
-    out = {}
-    for r in rows:
-        r = {k.strip(): (v or "").strip() for k, v in r.items()}
-        if r.get("USPS") != "OK":
-            continue
-        nm = r["NAME"]
-        key = re.sub(r"\s+(county|city|town|cdp)$", "", nm, flags=re.I).upper()
-        out[key] = [float(r["INTPTLAT"]), float(r["INTPTLONG"])]
-    json.dump(out, open(path, "w"))
-    return out
+def _centroids(layer):
+    """Name -> [lat, lon] from the Census layers built by scripts/build_basemap.py."""
+    if layer not in _CENT:
+        from shapely.geometry import shape
+        out = {}
+        try:
+            gj = json.load(open(os.path.join(BASEMAP, f"{layer}.geojson")))
+            for f in gj["features"]:
+                pt = shape(f["geometry"]).representative_point()
+                out.setdefault(f["properties"]["NAME"].upper(), [round(pt.y, 5), round(pt.x, 5)])
+        except Exception as e:  # noqa
+            print(f"  centroids for {layer} unavailable: {e}")
+        _CENT[layer] = out
+    return _CENT[layer]
 
 
-_COUNTIES = _PLACES = None
+ALIASES = {"OKC": "OKLAHOMA CITY", "MIDWEST CITY": "MIDWEST CITY", "DEL CITY": "DEL CITY", "MCALESTER": "MCALESTER"}
 
 
 def county_centroid(county):
-    global _COUNTIES
-    if _COUNTIES is None:
-        _COUNTIES = _gaz(GAZ_COUNTY, "ok_counties.json")
-    return _COUNTIES.get(re.sub(r"\s+county$", "", tidy(county), flags=re.I).upper())
+    return _centroids("counties").get(re.sub(r"\s+county$", "", tidy(county), flags=re.I).upper())
 
 
 def place_centroid(city):
-    global _PLACES
-    if _PLACES is None:
-        _PLACES = _gaz(GAZ_PLACE, "ok_places.json")
-    return _PLACES.get(tidy(city).upper())
-
-
-def ok_counties():
-    county_centroid("Tulsa")
-    return sorted(k.title() for k in _COUNTIES)
+    c = tidy(city).upper()
+    return _centroids("places").get(ALIASES.get(c, c))
 
 
 def fill_geo(p: Project):
