@@ -32,15 +32,57 @@
     "  odot 27012101: 20 advertised, 0 bid, 0 awarded"
    ]
   },
-  "City permit feeds": {
+  "Oklahoma City permits (Accela search)": {
+   "count": 985,
+   "ok": true,
+   "log": [
+    "  okc Building - Demolish-Remove: 85 rows over 8 page(s) (site says 77)",
+    "  okc Building - Demolish-Remove: 28 rows over 3 page(s) (site says 25)",
+    "  okc Building - Demolish-Remove: 2 rows over 1 page(s) (site says 2)",
+    "  okc Pool - Commercial: 0 rows over 1 page(s)",
+    "  okc Pool - Commercial: 1 rows over 1 page(s) (site says 1)",
+    "  okc Pool - Commercial: 0 rows over 1 page(s)",
+    "  okc Pool - Commercial: 0 rows over 1 page(s)",
+    "  okc Elevator - Install: 3 rows over 1 page(s) (site says 3)",
+    "  okc Elevator - Install: 0 rows over 1 page(s)",
+    "  okc Elevator - Install: 3 rows over 1 page(s) (site says 3)",
+    "  okc Elevator - Install: 0 rows over 1 page(s)",
+    "  okc Fire Suppression: 41 rows over 4 page(s) (site says 37)",
+    "  okc Fire Suppression: 37 rows over 4 page(s) (site says 33)",
+    "  okc Fire Suppression: 29 rows over 3 page(s) (site says 26)",
+    "  okc Fire Suppression: 0 rows over 1 page(s)"
+   ]
+  },
+  "Norman monthly permit reports": {
+   "count": 1490,
+   "ok": true,
+   "log": [
+    "  norman March 2026 non-residential: 11",
+    "  norman April 2026 residential: 103",
+    "  norman April 2026 non-residential: 11",
+    "  norman May 2026 residential: 98",
+    "  norman May 2026 non-residential: 22",
+    "  norman June 2026 residential: 70",
+    "  norman June 2026 non-residential: 31",
+    "  norman July 2026 residential: 104",
+    "  norman July 2026 non-residential: 11",
+    "  norman August 2026 residential: 94",
+    "  norman August 2026 non-residential: 13",
+    "  norman September 2026 residential: 89",
+    "  norman September 2026 non-residential: 10",
+    "  norman October 2026 residential: 72",
+    "  norman October 2026 non-residential: 7"
+   ]
+  },
+  "Other city permit feeds": {
    "count": 0,
    "ok": true,
    "log": []
   }
  },
  "totals": {
-  "projects": 4077,
-  "contractors": 2164,
-  "new_7d": 259
+  "projects": 6552,
+  "contractors": 2999,
+  "new_7d": 2734
  }
 }
