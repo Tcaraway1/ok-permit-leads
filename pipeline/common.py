@@ -115,6 +115,8 @@ STRONG = [
      r"water ?line|waterline|runway|taxiway|airport|levee|dam\b|reservoir|bike (and|&) ped)", "Public works & roads"),
     (r"\b(wind (farm|project|energy|facility)|wind\b|solar|substation|transmission line|pipeline|compressor station|"
      r"battery (energy )?storage|bess\b|data center|gas plant|refinery|power plant|generating station)", "Energy & industrial"),
+    (r"\b(school|elementary|university|college|hospital|medical center|clinic|church|hotel|courthouse|fire station|"
+     r"police station|library|stadium|arena)\b", "Commercial building"),
 ]
 # Used only when there is no usable SIC code
 WEAK = [

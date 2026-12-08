@@ -75,7 +75,7 @@ def main():
     # ---- merge with history (keeps first_seen; keeps records that dropped off a live list) ----
     hist = {p["id"]: p for p in load_json(os.path.join(DATA, "projects.json"), [])}
     pulled_sources = {p.source for p in fresh}
-    bootstrap = not hist  # first ever run: date records by their own date, not "today"
+    known_sources = {d["source"] for d in hist.values()}
     # street-level pins for anything with an address but no coordinates
     views = [p.to_dict() for p in fresh]
     try:
@@ -91,7 +91,7 @@ def main():
         old = hist.get(d["id"])
         if old:
             d["first_seen"] = old.get("first_seen", today)
-        elif bootstrap:
+        elif p.source not in known_sources:  # a source's first load: date records by their own date
             d["first_seen"] = min(d["date"], today) if d.get("date") else today
         else:
             d["first_seen"] = today
