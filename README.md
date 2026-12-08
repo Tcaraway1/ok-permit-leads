@@ -13,14 +13,18 @@ in Claude for prospecting commercial insurance accounts.
 | **ODOT lettings**: advertised list, bid opening report, award notice | Statewide highway, bridge, turnpike and county-road work | Projects out for bid weeks ahead, engineer's estimate, **every bidder and their bid**, planholders who didn't bid, design firm, prime contractor, award amount. Award totals are reconciled against each PDF's printed total. |
 | **City / county permit feeds** (`config/sources.yml`) | Any jurisdiction that publishes permits as ArcGIS, CSV or JSON | Permit type, valuation, address, owner, contractor, trade subs. |
 
+| **Oklahoma City permits** (Accela Citizen Access public search) | OKC city limits | Commercial building, demolition, commercial pool, fire suppression and elevator permits: date, permit #, project name, address, and a link to the record. Applicant, licensed contractor and job value are on each record's page, which blocks automated reads, so the map links to it instead. |
+| **Norman monthly permit reports** (PDF) | Norman city limits | Every residential and non-residential permit: date, address, square feet, subdivision, **contractor**, tenant, **valuation**. |
+
 There is no statewide building-permit database in Oklahoma. Each city runs its own
 system. As of December 2026:
 
-* **Tulsa** (Tyler EnerGov self-service) and **Oklahoma City** (Accela; GIS behind an Incapsula firewall)
-  refuse requests from cloud servers such as GitHub's runners, so their permits can't be pulled from here.
-  Options: run a connector from an office PC (for example, a self-hosted GitHub runner), or
-  file an open-records request for a recurring permit export and drop the CSV into a `csv` feed.
-* Norman, Edmond and Broken Arrow publish no permit layers on their public GIS servers.
+* **Tulsa** (Tyler EnerGov self-service) refused both cloud servers and a regular browser (HTTP 403),
+  and its open-data portal has no permit dataset. Options: an open-records request for a recurring
+  permit export (drop the CSV into a `csv` feed in `config/sources.yml`), or revisit if the portal opens up.
+* **Oklahoma City** record pages (contractor, value) sit behind a Cloudflare bot check. The pipeline
+  does not try to get past it.
+* Edmond and Broken Arrow publish no permit data on their public GIS servers.
 
 ## How it runs
 
