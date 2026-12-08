@@ -86,7 +86,10 @@ def _split_desc(raw):
     where = " ".join(lines[1:])
     near = re.search(r"\b(?:NEAR|IN|CITY OF)\s+(?:THE CITY OF\s+|THE TOWN OF\s+)?(?!DISTRICT)([A-Z][A-Z .']+?)(?:\.|,|$| AND )",
                      where.upper())
-    route = where.split(":")[0].strip().title() if ":" in where else ""
+    segs = [x.strip() for x in where.split(":")] if ":" in where else []
+    if segs and segs[0].upper().startswith("OTA ACCESS") and len(segs) > 2:
+        segs = segs[1:]  # turnpike jobs: "OTA ACCESS: JOHN KILPATRICK TURNPIKE (I-344): ..."
+    route = segs[0].title() if segs else ""
     name = f"{work.capitalize()} – {route}" if route else work.capitalize()
     return name[:110], work.title(), " ".join(lines), (near.group(1).strip().title() if near else "")
 
