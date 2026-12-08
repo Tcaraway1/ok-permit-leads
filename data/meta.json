@@ -1,0 +1,46 @@
+{
+ "run_at": "2026-12-08",
+ "since": "2025-06-08",
+ "sources": {
+  "DEQ construction stormwater (OKR10)": {
+   "count": 3544,
+   "ok": true,
+   "log": [
+    "  deq map: Permitted and Pending OKR10, OKR05, and NEC Stormwater Sites as of November 9, 2026",
+    "  In Effect OKR10 Sites: 3356",
+    "  Pending OKR10 Sites: 188"
+   ]
+  },
+  "ODOT contract awards": {
+   "count": 533,
+   "ok": true,
+   "log": [
+    "  odot 26061101: 11 advertised, 11 bid, 9 awarded (PDF total $55,675,831.48)",
+    "  odot 26061801: 13 advertised, 13 bid, 13 awarded (PDF total $139,676,287.97)",
+    "  odot 26070901: 9 advertised, 9 bid, 9 awarded (PDF total $110,791,010.22)",
+    "  odot 26071601: 6 advertised, 6 bid, 6 awarded (PDF total $135,669,457.78)",
+    "  odot 26081301: 12 advertised, 12 bid, 11 awarded (PDF total $40,217,253.13)",
+    "  odot 26082001: 10 advertised, 9 bid, 9 awarded (PDF total $64,085,708.44)",
+    "  odot 26091001: 19 advertised, 19 bid, 19 awarded (PDF total $105,280,826.09)",
+    "  odot 26091701: 18 advertised, 18 bid, 18 awarded (PDF total $99,262,261.18)",
+    "  odot 26101501: 15 advertised, 15 bid, 15 awarded (PDF total $56,888,071.23)",
+    "  odot 26102201: 15 advertised, 13 bid, 15 awarded (PDF total $80,178,005.05)",
+    "  odot 26111201: 11 advertised, 11 bid, 11 awarded (PDF total $41,584,419.33)",
+    "  odot 26111901: 11 advertised, 11 bid, 10 awarded (PDF total $41,758,495.91)",
+    "  odot 26121701: 4 advertised, 0 bid, 0 awarded",
+    "  odot 27011401: 26 advertised, 0 bid, 0 awarded",
+    "  odot 27012101: 20 advertised, 0 bid, 0 awarded"
+   ]
+  },
+  "City permit feeds": {
+   "count": 0,
+   "ok": true,
+   "log": []
+  }
+ },
+ "totals": {
+  "projects": 4077,
+  "contractors": 2164,
+  "new_7d": 4077
+ }
+}
