@@ -7,7 +7,7 @@
 <meta name="claude:search" content="An interactive map and lead list of construction projects across Oklahoma, built from state stormwater permits, ODOT contract awards and city permit feeds. Filter by category, county, value, date, stage and contractor, open any project for its contractor and owner, and track lead status with notes. Works like a plan-room or project-lead database such as Dodge or ConstructConnect.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
 <style>
 /* VOICE: a working plan-room tool for a producer, calm and exact, newspaper-graphics clarity.
    IDEA: a county plat map of Oklahoma pinned with job sites, like the wall map in a contractor's office.
@@ -195,7 +195,7 @@ table.t2 td.n{text-align:right}
   <details><summary>Data status by source</summary><div id="srcStatus"></div></details>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="vendor/leaflet.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -236,6 +236,7 @@ const dark=()=>document.documentElement.dataset.theme==='dark'||(!document.docum
 const MC=()=>dark()?{state:'#262625',county:'#4a4a46',place:'#33332f',road:'#6b6b63',lab:'#a3a39c',stroke:'#1a1a19'}:{state:'#ffffff',county:'#c9c9c3',place:'#ecece7',road:'#a8a8a0',lab:'#5d5d58',stroke:'#ffffff'};
 let base={};
 function initMap(){
+  if(!window.L){$('#map').innerHTML='<div class="empty">The map could not load. The lists and filters still work.</div>';return}
   map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:5,zoomControl:false,maxZoom:16,attributionControl:false,maxBounds:[[32.5,-104.5],[38.2,-93]]});
   const OKB=[[33.62,-103.0],[37.0,-94.43]];let touched=false;map.fitBounds(OKB,{padding:[12,12]});
   map.on('zoomstart dragstart',e=>{if(e.originalEvent||e.type==='dragstart')touched=true});
@@ -245,12 +246,14 @@ function initMap(){
   map.createPane('basePane').style.zIndex=200;
 }
 async function loadBase(){
+  if(!map)return;
   const names=['state','counties','places','roads'];
-  const res=await Promise.allSettled(names.map(n=>fetch(`data/basemap/${n}.geojson`).then(r=>r.ok?r.json():null)));
+  const res=await Promise.allSettled(names.map(n=>fetch(`data/basemap/${n}.json`).then(r=>r.ok?r.json():null)));
   res.forEach((r,i)=>{if(r.status==='fulfilled'&&r.value)base[names[i]]=r.value});
   drawBase();
 }
 function drawBase(){
+  if(!map)return;
   const c=MC();
   Object.values(base).forEach(g=>g._layer&&map.removeLayer(g._layer));
   if(base.state)base.state._layer=L.geoJSON(base.state,{pane:'basePane',interactive:false,style:{color:c.lab,weight:1.5,fillColor:c.state,fillOpacity:1}}).addTo(map);
@@ -262,6 +265,7 @@ function drawBase(){
 let countyAgg={};
 const countyTip=n=>{const a=countyAgg[n];return `<b>${esc(n)} County</b><br>${a?fmtN(a.n)+' jobs · '+fmt$(a.v)+' known value':'No matching jobs'}`};
 function drawPoints(){
+  if(!map){legend();return}
   if(ptsLayer)map.removeLayer(ptsLayer);
   const c=MC();
   if(F.mapMode==='county'){
@@ -444,16 +448,17 @@ function openDetail(id){
     <h4>Your lead tracking</h4>
     <div class="lead"><select id="ldStatus" aria-label="Lead status"><option value="">Not started</option>${STATUSES.map(s=>`<option ${L0.status===s?'selected':''}>${s}</option>`).join('')}</select>
       <textarea id="ldNote" placeholder="Notes: who you called, renewal dates, carriers, next step">${esc(L0.note||'')}</textarea>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn solid" id="ldSave">Save</button><button class="btn" id="ldCopy">Copy summary</button><span class="m" id="ldMeta">${L0.at?'Saved '+esc(new Date(L0.at).toLocaleString())+(L0.by?' by '+esc(L0.by):''):db?'Shared with everyone who can open this page':'Saving needs Claude sign-in; notes stay in this browser'}</span></div></div>`;
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn solid" id="ldSave">Save</button><button class="btn" id="ldCopy">Copy summary</button><span class="m" id="ldMeta">${L0.at?'Saved '+esc(new Date(L0.at).toLocaleString()):db?'Shared with everyone who can open this page':'Notes are kept in this browser until the shared list connects'}</span></div></div>`;
   $('#drawer').classList.add('open');$('#drawer').setAttribute('aria-hidden','false');$('#scrim').classList.add('on');
   $('#ldSave').addEventListener('click',()=>saveLead(p.id));
+  if(L0.by&&userApi){userApi.profiles([L0.by]).then(ps=>{const n=(ps&&ps[L0.by]&&ps[L0.by].name)||'';if(n&&selId===id)$('#ldMeta').textContent+=' by '+n}).catch(()=>{})}
   $('#ldCopy').addEventListener('click',async()=>{const t=[p.name,p.category,p.value?'Value: $'+Math.round(p.value).toLocaleString('en-US'):'',p.acres?'Acres: '+p.acres:'','Contractor: '+(p.contractor||'n/a'),p.owner&&p.owner!==p.contractor?'Owner: '+p.owner:'','Location: '+loc,'Date: '+fmtD(p.date),'Source: '+SRCL(p.source)+' #'+p.source_id].filter(Boolean).join('\n');try{await navigator.clipboard.writeText(t);toast('Copied')}catch(e){toast('Copy was blocked by the browser')}});
   if(p.lat!=null&&map)map.panTo([p.lat,p.lon]);
 }
 function closeDetail(){$('#drawer').classList.remove('open');$('#drawer').setAttribute('aria-hidden','true');$('#scrim').classList.remove('on')}
 
 /* ---------- lead tracking storage (shared db, else this browser) ---------- */
-let me='';
+let me='',userApi=null;
 async function saveLead(id){
   const rec={status:$('#ldStatus').value,note:$('#ldNote').value.slice(0,4000),at:Date.now(),by:me};
   LEADS[id]=rec;
@@ -466,10 +471,9 @@ async function connectDb(){
   try{const l=JSON.parse(localStorage.getItem('okleads.leads')||'{}');Object.assign(LEADS,l)}catch(e){}
   if(!window.claude?.use)return;
   try{
-    const u=await claude.use('user');if(u){try{const who=await u.me?.();me=who?.name||''}catch(e){}}
+    userApi=await claude.use('user');if(userApi){try{me=await userApi.id()||''}catch(e){}}
     db=await claude.use('db');if(!db)return;
-    const timer=setTimeout(()=>{},10000);
-    db.collection('leads').onSnapshot(snap=>{clearTimeout(timer);for(const d of snap.docs){LEADS[d.id]=d.data()}refresh(false)},()=>clearTimeout(timer));
+    db.collection('leads').onSnapshot(snap=>{for(const d of snap.docs){LEADS[d.id]=d.data()}refresh(false)},()=>{});
   }catch(e){db=null}
 }
 
