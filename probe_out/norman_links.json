@@ -1,0 +1,310 @@
+[
+ {
+  "year": 2025,
+  "month": "January 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-02/Residential Full Report January 2025.pdf",
+  "ym": "2025-01"
+ },
+ {
+  "year": 2025,
+  "month": "January 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-02/Commercial Full Report January 2025.pdf",
+  "ym": "2025-01"
+ },
+ {
+  "year": 2025,
+  "month": "February 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-03/February 2025 Residential Combined .pdf",
+  "ym": "2025-02"
+ },
+ {
+  "year": 2025,
+  "month": "February 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-03/FEBRUARY 2025 COMMERICAL COMPLETE REPORT.pdf",
+  "ym": "2025-02"
+ },
+ {
+  "year": 2025,
+  "month": "March 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-04/MARCH 2025 RESIDENTIAL.pdf",
+  "ym": "2025-03"
+ },
+ {
+  "year": 2025,
+  "month": "March 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-04/MARCH 2025 COMMERCIAL.pdf",
+  "ym": "2025-03"
+ },
+ {
+  "year": 2025,
+  "month": "April 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-05/April 2025-Residential report-final.pdf",
+  "ym": "2025-04"
+ },
+ {
+  "year": 2025,
+  "month": "April 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-05/April 2025-Commercial-final.pdf",
+  "ym": "2025-04"
+ },
+ {
+  "year": 2025,
+  "month": "May 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-06/May 2025-Residential-final.pdf",
+  "ym": "2025-05"
+ },
+ {
+  "year": 2025,
+  "month": "May 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-06/May 2025-Commercial-final.pdf",
+  "ym": "2025-05"
+ },
+ {
+  "year": 2025,
+  "month": "June 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-07/June 2025-residential final.pdf",
+  "ym": "2025-06"
+ },
+ {
+  "year": 2025,
+  "month": "June 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-07/June 2025-commercial final.pdf",
+  "ym": "2025-06"
+ },
+ {
+  "year": 2025,
+  "month": "July 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-08/July 2025- Residential-FINAL.pdf",
+  "ym": "2025-07"
+ },
+ {
+  "year": 2025,
+  "month": "July 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-08/July 2025-Commercial-FINAL.pdf",
+  "ym": "2025-07"
+ },
+ {
+  "year": 2025,
+  "month": "August 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-09/August 2025 Residential Report_FINAL BW.pdf",
+  "ym": "2025-08"
+ },
+ {
+  "year": 2025,
+  "month": "August 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-09/AUGUST 2025 COMMERCIAL FINAL.pdf",
+  "ym": "2025-08"
+ },
+ {
+  "year": 2025,
+  "month": "September 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-10/September 2025 Residential-Final.pdf",
+  "ym": "2025-09"
+ },
+ {
+  "year": 2025,
+  "month": "September 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-10/September 2025-Commercial-Final.pdf",
+  "ym": "2025-09"
+ },
+ {
+  "year": 2025,
+  "month": "October 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-11/October 2025-Residential-Final.pdf",
+  "ym": "2025-10"
+ },
+ {
+  "year": 2025,
+  "month": "October 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-11/October 2025-Commercial-Final.pdf",
+  "ym": "2025-10"
+ },
+ {
+  "year": 2025,
+  "month": "November 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-12/November 2025-Residential-FINAL.pdf",
+  "ym": "2025-11"
+ },
+ {
+  "year": 2025,
+  "month": "November 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2025-12/November 2025-Commercial-FINAL.pdf",
+  "ym": "2025-11"
+ },
+ {
+  "year": 2025,
+  "month": "December 2025",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-01/December-Residential Final.pdf",
+  "ym": "2025-12"
+ },
+ {
+  "year": 2025,
+  "month": "December 2025",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-01/December 2025-Commercial Final.pdf",
+  "ym": "2025-12"
+ },
+ {
+  "year": 2026,
+  "month": "January 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/January 2026-Residential-FINAL.pdf",
+  "ym": "2026-01"
+ },
+ {
+  "year": 2026,
+  "month": "January 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-02/January 2026-Commercial-FINAL.pdf",
+  "ym": "2026-01"
+ },
+ {
+  "year": 2026,
+  "month": "February 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-03/February 2026-Residential-FINAL.pdf",
+  "ym": "2026-02"
+ },
+ {
+  "year": 2026,
+  "month": "February 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-03/February 2026-Commercial-Final.pdf",
+  "ym": "2026-02"
+ },
+ {
+  "year": 2026,
+  "month": "March 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-04/March 2026-Residential-Final.pdf",
+  "ym": "2026-03"
+ },
+ {
+  "year": 2026,
+  "month": "March 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-04/March 2026-Commercial-Final.pdf",
+  "ym": "2026-03"
+ },
+ {
+  "year": 2026,
+  "month": "April 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-05/APRIL 2026-RESIDENTIAL-FINAL.pdf",
+  "ym": "2026-04"
+ },
+ {
+  "year": 2026,
+  "month": "April 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-05/APRIL 2026-COMMERCIAL-FINAL.pdf",
+  "ym": "2026-04"
+ },
+ {
+  "year": 2026,
+  "month": "May 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-06/May 2026 Residential Final.pdf",
+  "ym": "2026-05"
+ },
+ {
+  "year": 2026,
+  "month": "May 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-06/May 2026 Commercial Report Final.pdf",
+  "ym": "2026-05"
+ },
+ {
+  "year": 2026,
+  "month": "June 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-07/June 2026-Residential-Final.pdf",
+  "ym": "2026-06"
+ },
+ {
+  "year": 2026,
+  "month": "June 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-07/June 2026-Commercial-Final.pdf",
+  "ym": "2026-06"
+ },
+ {
+  "year": 2026,
+  "month": "July 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-08/July 2026-Residential-Final.pdf",
+  "ym": "2026-07"
+ },
+ {
+  "year": 2026,
+  "month": "July 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-08/July 2026-Commercial-Final.pdf",
+  "ym": "2026-07"
+ },
+ {
+  "year": 2026,
+  "month": "August 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-09/August 2026-Residential-Final.pdf",
+  "ym": "2026-08"
+ },
+ {
+  "year": 2026,
+  "month": "August 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-09/August 2026-Commercial-Final.pdf",
+  "ym": "2026-08"
+ },
+ {
+  "year": 2026,
+  "month": "September 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-10/September 2026-Residential-Final.pdf",
+  "ym": "2026-09"
+ },
+ {
+  "year": 2026,
+  "month": "September 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-10/September 2026-Commercial-Final.pdf",
+  "ym": "2026-09"
+ },
+ {
+  "year": 2026,
+  "month": "October 2026",
+  "kind": "residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-11/October 2026-Residential-Final.pdf",
+  "ym": "2026-10"
+ },
+ {
+  "year": 2026,
+  "month": "October 2026",
+  "kind": "non-residential",
+  "url": "https://www.normanok.gov/sites/default/files/documents/2026-11/October 2026-Commercial-Final.pdf",
+  "ym": "2026-10"
+ }
+]
