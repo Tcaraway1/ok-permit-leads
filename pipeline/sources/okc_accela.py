@@ -152,7 +152,7 @@ def fetch(since: date, log=print, debug_dir=None, types=None):
                 return out
             for rec in rows:
                 num = _pick(rec, "Number", "Record Number", "Permit Number")
-                if not num or num in seen:
+                if not num or num in seen or not re.match(r"^[A-Z0-9]{2,6}-\d{2,4}-?\d+$|^\d{2}[A-Z]{2,4}-\d+$", num):
                     continue
                 seen.add(num)
                 name = _pick(rec, "Application Name", "Project Name", "Description")
@@ -172,8 +172,6 @@ def fetch(since: date, log=print, debug_dir=None, types=None):
                 p.category = classify(p.name, "", "", typ, p.source)
                 if p.category == "Other":
                     p.category = hint
-                if t == "Building - Residential" and p.category == "Single-family residential":
-                    p.category = "Single-family residential"
                 out.append(p)
             d0 = d1 + timedelta(days=1)
     return out
