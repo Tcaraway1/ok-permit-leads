@@ -12,7 +12,7 @@ import os
 import re
 import sys
 from datetime import date
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, unquote, urljoin, urlparse
 
 import pdfplumber
 from bs4 import BeautifulSoup
@@ -39,9 +39,23 @@ def report_links(years, log=print):
             for a in row.find_all("a", href=True):
                 kind = tidy(a.get_text(" "))
                 if re.search(r"residential", kind, re.I):
-                    links.append({"year": y, "month": month, "kind": "non-residential" if re.search("non", kind, re.I) else "residential",
-                                  "url": urljoin(r.url, a["href"])})
+                    url = urljoin(r.url, a["href"])
+                    doc = parse_qs(urlparse(url).query).get("document")
+                    if doc:  # "archival-document?document=<real pdf url>" wrapper
+                        url = unquote(doc[0])
+                    links.append({"year": y, "month": month, "kind": "non-residential" if re.search("non|commercial", kind + url, re.I) else "residential",
+                                  "url": url, "ym": _ym(month, y)})
+    links.sort(key=lambda l: l["ym"])
     return links
+
+
+MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+
+
+def _ym(label, y):
+    m = next((i + 1 for i, n in enumerate(MONTHS) if n in label.lower()), 0)
+    yy = re.search(r"(20\d\d)", label)
+    return f"{yy.group(1) if yy else y}-{m:02d}"
 
 
 def _pdf(url):
