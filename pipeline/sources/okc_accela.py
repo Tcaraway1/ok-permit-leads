@@ -30,13 +30,10 @@ GRID = "ctl00$PlaceHolderMain$dgvPermitList$gdvPermitList"
 # Permit types worth pulling for a commercial lines producer -> our category hint
 TYPES = {
     "Building - Commercial": "Commercial building",
-    "Building - Residential": "Single-family residential",   # homebuilders; subdivisions re-classified below
     "Building - Demolish-Remove": "Other",
-    "Building Move": "Other",
     "Pool - Commercial": "Commercial building",
     "Elevator - Install": "Commercial building",
     "Fire Suppression": "Commercial building",
-    "Sign Permit": "Commercial building",
 }
 
 

@@ -211,9 +211,9 @@ const normCo=s=>String(s||'').toUpperCase().replace(/&/g,' AND ').replace(/\(.*?
 
 const CATS=[['Commercial building','#2563eb'],['Multifamily & subdivisions','#e0521b'],['Public works & roads','#0d8a7a'],['Energy & industrial','#7a4fd6'],['Single-family residential','#9a9a94'],['Other','#59595a']];
 const CATC=Object.fromEntries(CATS);
-const STAGES=[['advertised','Out for bid','#c2410c'],['bid','Bids opened','#e0861b'],['pending','Pending NOI (not yet started)','#e0521b'],['awarded','Contract awarded','#0d8a7a'],['issued','Permit issued','#2563eb'],['active','Active site','#7a4fd6'],['closed','Closed / terminated','#9a9a94']];
+const STAGES=[['advertised','Out for bid','#c2410c'],['bid','Bids opened','#e0861b'],['pending','Pending NOI (not yet started)','#e0521b'],['applied','City permit filed','#b45309'],['awarded','Contract awarded','#0d8a7a'],['issued','Permit issued','#2563eb'],['active','Active site','#7a4fd6'],['closed','Closed / terminated','#9a9a94']];
 const STAGEC=Object.fromEntries(STAGES.map(s=>[s[0],s[2]])), STAGEL=Object.fromEntries(STAGES.map(s=>[s[0],s[1]]));
-const SRCL=s=>s==='deq_okr10'?'DEQ stormwater (active)':s==='deq_okr10_pending'?'DEQ stormwater (pending)':s==='odot_award'?'ODOT lettings':s.startsWith('city:')?s.slice(5)+' permits':s;
+const SRCL=s=>s==='deq_okr10'?'DEQ stormwater (active)':s==='deq_okr10_pending'?'DEQ stormwater (pending)':s==='odot_award'?'ODOT lettings':s.startsWith('city:')?s.slice(5)+' city permits':s;
 const STATUSES=['New','Contacted','Quoting','Bound / won','Pass'];
 const scoreColor=s=>s>=70?'#c2410c':s>=50?'#e0861b':s>=30?'#7f8c3d':'#9a9a94';
 const DEFAULT_CATS=new Set(['Commercial building','Multifamily & subdivisions','Public works & roads','Energy & industrial','Other']);
@@ -422,13 +422,13 @@ function openDetail(id){
       ${kv('Disturbed area',p.acres?esc(p.acres)+' acres':'')}
       ${kv('Description',esc(p.description))}
       ${kv('Work type',esc(p.work_type))}
-      ${kv({awarded:'Awarded',bid:'Bids opened',advertised:'Bid date',pending:'Filed'}[p.stage]||'Effective',esc(fmtD(p.date)))}
+      ${kv({awarded:'Awarded',bid:'Bids opened',advertised:'Bid date',pending:'Filed',applied:'Filed',issued:'Issued'}[p.stage]||'Effective',esc(fmtD(p.date)))}
       ${kv('Expires',esc(fmtD(p.end_date)))}
       ${kv('First seen here',esc(fmtD(p.first_seen)))}
       ${kv('Location',esc(loc)+(p.geo_quality&&p.geo_quality!=='exact'&&p.geo_quality!=='address'?` <span class="m">(map pin is approximate: ${esc(p.geo_quality)} centre)</span>`:''))}
       ${kv('Permit / contract #',esc(p.source_id))}
       ${kv('Source',esc(SRCL(p.source)))}
-      ${kv('Letting date',esc(fmtD(ex.letting_date)))}${kv("Engineer's estimate",ex.engineer_estimate?'<span class="num">$'+esc(Math.round(ex.engineer_estimate).toLocaleString('en-US'))+'</span>':'')}${Object.entries(ex).filter(([k,v])=>v&&!['letting_date','engineer_estimate','planholders','deq_list','call_order'].includes(k)).map(([k,v])=>kv(esc({sic:'SIC code',jp:'ODOT J/P no.',project_no:'Federal project no.',length_mi:'Length (mi)',sensitive_waters:'Sensitive waters',designer:'Design firm',calendar_days:'Contract time'}[k]||k),esc(v))).join('')}
+      ${kv('Letting date',esc(fmtD(ex.letting_date)))}${kv("Engineer's estimate",ex.engineer_estimate?'<span class="num">$'+esc(Math.round(ex.engineer_estimate).toLocaleString('en-US'))+'</span>':'')}${p.source==='city:Oklahoma City'?'<dt>Contractor &amp; value</dt><dd>Open the OKC permit record below for the applicant, licensed contractor and job value.</dd>':''}${Object.entries(ex).filter(([k,v])=>v&&!['letting_date','engineer_estimate','planholders','deq_list','call_order','okc_type'].includes(k)).map(([k,v])=>kv(esc({sq_ft:'Square feet',zoning:'Zoning',subdivision:'Subdivision',ward:'Ward',status:'City status',sic:'SIC code',jp:'ODOT J/P no.',project_no:'Federal project no.',length_mi:'Length (mi)',sensitive_waters:'Sensitive waters',designer:'Design firm',calendar_days:'Contract time'}[k]||k),esc(v))).join('')}
     </dl>
     <h4>Who's involved</h4>
     ${coBtn(p.contractor,p.source.startsWith('deq')?'Permittee / site operator':'Prime contractor',p.contractor_city)}

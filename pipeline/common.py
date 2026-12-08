@@ -284,6 +284,6 @@ def score(p: dict, today: date | None = None) -> dict:
         parts["fresh"] = round(max(0, 25 - age / 14))  # loses ~1 pt every two weeks
     else:
         parts["fresh"] = 5
-    parts["stage"] = {"advertised": 15, "pending": 15, "bid": 14, "awarded": 12, "issued": 10, "active": 10}.get(p.get("stage"), 2)
+    parts["stage"] = {"advertised": 15, "pending": 15, "applied": 13, "bid": 14, "awarded": 12, "issued": 10, "active": 10}.get(p.get("stage"), 2)
     total = min(100, sum(parts.values()))
     return {"score": total, "score_parts": parts}

@@ -22,7 +22,8 @@ from datetime import date, timedelta
 import yaml
 
 from .common import Project, fill_geo, norm_company, score
-from .sources import city_feeds, deq_okr10, odot_awards
+from .geocode import geocode
+from .sources import city_feeds, deq_okr10, norman, odot_awards, okc_accela
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "data")
@@ -63,12 +64,27 @@ def main():
 
     run("deq", "DEQ construction stormwater (OKR10)", lambda log: deq_okr10.fetch(log=log))
     run("odot", "ODOT contract awards", lambda log: odot_awards.fetch(since, log=log))
-    run("city", "City permit feeds", lambda log: city_feeds.fetch(cfg.get("city_feeds"), since.isoformat(), log=log))
+    # city searches are incremental once a city is in the history (first run looks back further)
+    hist_sources = {d.get("source") for d in load_json(os.path.join(DATA, "projects.json"), [])}
+    os.environ.setdefault("OKC_DAYS", "12" if "city:Oklahoma City" in hist_sources else "90")
+    run("okc", "Oklahoma City permits (Accela search)", lambda log: okc_accela.fetch(since, log=log))
+    nsince = since if "city:Norman" not in hist_sources else date.today() - timedelta(days=70)
+    run("norman", "Norman monthly permit reports", lambda log: norman.fetch(nsince, log=log))
+    run("city", "Other city permit feeds", lambda log: city_feeds.fetch(cfg.get("city_feeds"), since.isoformat(), log=log))
 
     # ---- merge with history (keeps first_seen; keeps records that dropped off a live list) ----
     hist = {p["id"]: p for p in load_json(os.path.join(DATA, "projects.json"), [])}
     pulled_sources = {p.source for p in fresh}
     bootstrap = not hist  # first ever run: date records by their own date, not "today"
+    # street-level pins for anything with an address but no coordinates
+    views = [p.to_dict() for p in fresh]
+    try:
+        geocode(views, log=print)
+    except Exception as e:  # noqa
+        print(f"  geocoding skipped: {e}")
+    for p, v in zip(fresh, views):
+        if v.get("geo_quality") == "address":
+            p.lat, p.lon, p.geo_quality = v["lat"], v["lon"], "address"
     for p in fresh:
         fill_geo(p)
         d = p.to_dict()
@@ -82,7 +98,7 @@ def main():
         d["last_seen"] = today
         hist[d["id"]] = d
     for d in hist.values():  # anything a refreshed source no longer lists is closed/terminated
-        if d["source"] in pulled_sources and d["last_seen"] != today and d["stage"] in ("active", "pending"):
+        if d["source"].startswith("deq") and d["source"] in pulled_sources and d["last_seen"] != today and d["stage"] in ("active", "pending"):
             d["stage"] = "closed"
     projects = sorted(hist.values(), key=lambda d: (d.get("date") or "", d["id"]), reverse=True)
     for d in projects:
