@@ -80,6 +80,8 @@ def discover(since: date, until: date, log=print):
 def _split_desc(raw):
     lines = [tidy(x) for x in re.split(r"<br>|\n", raw or "") if tidy(x)]
     lines = [l for l in lines if not l.upper().startswith("PROJECT LENGTH")]
+    lines = [tidy(re.sub(r"(?i)there will be a (mandatory )?pre-?bid (meeting|conference)[^.]*\.?", "", l)) for l in lines]
+    lines = [l for l in lines if l]
     work = lines[0] if lines else ""
     where = " ".join(lines[1:])
     near = re.search(r"\b(?:NEAR|IN|CITY OF)\s+(?:THE CITY OF\s+|THE TOWN OF\s+)?(?!DISTRICT)([A-Z][A-Z .']+?)(?:\.|,|$| AND )",

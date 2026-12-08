@@ -68,11 +68,17 @@ def main():
     # ---- merge with history (keeps first_seen; keeps records that dropped off a live list) ----
     hist = {p["id"]: p for p in load_json(os.path.join(DATA, "projects.json"), [])}
     pulled_sources = {p.source for p in fresh}
+    bootstrap = not hist  # first ever run: date records by their own date, not "today"
     for p in fresh:
         fill_geo(p)
         d = p.to_dict()
         old = hist.get(d["id"])
-        d["first_seen"] = old.get("first_seen", today) if old else today
+        if old:
+            d["first_seen"] = old.get("first_seen", today)
+        elif bootstrap:
+            d["first_seen"] = min(d["date"], today) if d.get("date") else today
+        else:
+            d["first_seen"] = today
         d["last_seen"] = today
         hist[d["id"]] = d
     for d in hist.values():  # anything a refreshed source no longer lists is closed/terminated

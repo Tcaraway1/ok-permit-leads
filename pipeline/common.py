@@ -277,10 +277,10 @@ def score(p: dict, today: date | None = None) -> dict:
     elif p.get("acres"):
         parts["size"] = round(min(25, 5 + p["acres"] * 0.5))
     else:
-        parts["size"] = 8
-    d = p.get("date")
+        parts["size"] = 14  # size not published (most DEQ sites): score it as a mid-size job
+    d = p.get("date") or p.get("first_seen")
     if d:
-        age = (today - date.fromisoformat(d)).days
+        age = max(0, (today - date.fromisoformat(d)).days)  # future bid dates count as brand new
         parts["fresh"] = round(max(0, 25 - age / 14))  # loses ~1 pt every two weeks
     else:
         parts["fresh"] = 5
