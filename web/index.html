@@ -191,7 +191,7 @@ table.t2 td.n{text-align:right}
 </aside>
 <div class="toast" id="toast" role="status"></div>
 <div class="foot" id="foot">
-  Sources: Oklahoma DEQ construction stormwater authorizations (every site disturbing 1+ acre, with pending notices of intent), ODOT notices of contract award, and the city permit feeds listed in the pipeline's settings. Locations marked "approximate" sit at the city or county centre. Lead score adds up line-of-business fit, job size, freshness and stage.
+  Sources: Oklahoma DEQ construction stormwater authorizations (every site disturbing 1+ acre, with pending notices of intent), ODOT lettings (advertised projects, bid results, awards), Oklahoma City permit search, and Norman monthly permit reports. Locations marked "approximate" sit at the city or county centre. Lead score adds up line-of-business fit, job size, freshness and stage.
   <details><summary>Data status by source</summary><div id="srcStatus"></div></details>
 </div>
 
@@ -362,7 +362,7 @@ function rowHTML(p){
   return `<div class="row${p.id===selId?' sel':''}" tabindex="0" data-id="${esc(p.id)}">
     <div class="sc num" style="color:${scoreColor(p.score)}" title="Lead score">${p.score||0}</div>
     <div><div class="t">${esc(p.name)}</div>
-      <div class="m">${esc(p.contractor||p.owner||'Contractor not listed')}${loc?' · '+esc(loc):''}</div>
+      <div class="m">${esc(p.contractor||p.owner||(p.source==='city:Oklahoma City'?'Contractor on the city record':'Contractor not listed'))}${loc?' · '+esc(loc):''}</div>
       <div style="margin-top:4px;display:flex;gap:4px;flex-wrap:wrap"><span class="tag"><i style="background:${CATC[p.category]}"></i>${esc(p.category)}</span><span class="tag">${esc(STAGEL[p.stage]||p.stage)}</span>${st?`<span class="tag" style="background:var(--ink);color:var(--bg)">${esc(st)}</span>`:''}${p.first_seen>=daysAgo(7)?'<span class="tag" style="background:#ffe600;color:#151515">New</span>':''}</div></div>
     <div class="v"><div class="num">${p.value?fmt$(p.value):p.acres?esc(p.acres)+' ac':''}</div><div class="m num">${esc(fmtD(p.date))}</div></div></div>`;
 }
