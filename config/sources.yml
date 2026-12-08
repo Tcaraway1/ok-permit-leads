@@ -1,0 +1,4 @@
+# City / county permit feeds. Statewide sources (DEQ, ODOT) are built in.
+# Add a jurisdiction here once it publishes permits as ArcGIS, CSV or JSON.
+# See pipeline/sources/city_feeds.py for every option.
+city_feeds: []

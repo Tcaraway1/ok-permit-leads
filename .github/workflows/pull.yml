@@ -1,0 +1,41 @@
+name: pull-permits
+on:
+  schedule:
+    - cron: "17 11 * * *"   # every day, ~5-6am Central
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Look-back start date (YYYY-MM-DD). Blank = 18 months."
+        required: false
+      only:
+        description: "Limit to sources: deq,odot,city (blank = all)"
+        required: false
+permissions:
+  contents: write
+concurrency: pull-permits
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build base map layers (first run only)
+        run: test -f data/basemap/counties.geojson || python scripts/build_basemap.py
+      - name: Pull all sources
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.since }}" ]; then ARGS="$ARGS --since ${{ github.event.inputs.since }}"; fi
+          if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="$ARGS --only ${{ github.event.inputs.only }}"; fi
+          python -m pipeline.run $ARGS
+      - name: Commit data
+        run: |
+          git config user.name "permit-bot"
+          git config user.email "permit-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -qm "data: $(date -u +%F)"
+          git push

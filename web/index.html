@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oklahoma Construction Leads</title>
+<meta name="claude:search" content="An interactive map and lead list of construction projects across Oklahoma, built from state stormwater permits, ODOT contract awards and city permit feeds. Filter by category, county, value, date, stage and contractor, open any project for its contractor and owner, and track lead status with notes. Works like a plan-room or project-lead database such as Dodge or ConstructConnect.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+/* VOICE: a working plan-room tool for a producer, calm and exact, newspaper-graphics clarity.
+   IDEA: a county plat map of Oklahoma pinned with job sites, like the wall map in a contractor's office.
+   PICTURE: the state map itself, large, points sized by job value, coloured by line of business.
+   COLOUR and TYPE: white and concrete planes, black ink, safety yellow only on the selected job; Hanken Grotesk.
+   LAYOUT: filters left, map centre, ranked leads right; stacks map > leads > filters on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--plane:light-dark(#f1f1ee,#232322);--plane2:light-dark(#e4e4df,#2d2d2b);--ink:light-dark(#151515,#ececea);--mute:light-dark(#5d5d58,#a3a39c);--line:light-dark(#d8d8d4,#3a3a37);--hi:#ffe600;--hiink:#151515;--link:light-dark(#1f4fb5,#8db3ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+a{color:var(--link)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;padding:18px max(2vw,14px) 12px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(24px,3vw,34px);line-height:1.05;margin:0;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.sub{color:var(--mute);font-size:14px;margin-top:4px}
+.kpis{display:flex;flex-wrap:wrap;gap:6px 22px}
+.kpi b{display:block;font-size:22px;line-height:1.1;font-weight:700}
+.kpi span{font-size:13px;color:var(--mute)}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+.btn{min-height:40px;padding:6px 14px;border:1px solid var(--ink);background:var(--bg);border-radius:4px;font-weight:600}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.small{min-height:32px;padding:3px 10px;font-size:13px;font-weight:500;border-color:var(--line)}
+</style>
+<header>
+  <div>
+    <h1 id="title">Oklahoma construction leads</h1>
+    <div class="sub" id="fresh">Loading project data…</div>
+  </div>
+  <div class="kpis" id="kpis" aria-live="polite"></div>
+  <div class="tools">
+    <button class="btn" id="toggleFilters" aria-expanded="false">Filters</button>
+    <button class="btn solid" id="exportBtn">Export CSV</button>
+  </div>
+</header>
+
+<style>
+.app{display:grid;grid-template-columns:270px minmax(0,1fr) 430px;height:calc(100vh - 90px);min-height:620px}
+.filters{border-right:1px solid var(--line);overflow:auto;padding:14px 16px 40px;background:var(--plane)}
+.filters h3{font-size:13px;font-weight:700;margin:18px 0 6px;color:var(--mute)}
+.filters h3:first-child{margin-top:0}
+.filters input[type=search],.filters select{width:100%;min-height:40px;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.chk{display:flex;align-items:center;gap:8px;min-height:32px;font-size:14px}
+.chk input{width:18px;height:18px;accent-color:var(--ink)}
+.chk .dot{width:11px;height:11px;border-radius:50%;flex:none}
+.chk .c{margin-left:auto;color:var(--mute);font-size:13px}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+.seg button{min-height:34px;padding:2px 10px;border:1px solid var(--line);background:var(--bg);border-radius:4px;font-size:13px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.reset{margin-top:18px;width:100%}
+.counties{max-height:190px;overflow:auto;border:1px solid var(--line);border-radius:4px;background:var(--bg);padding:2px 8px}
+.mapwrap{position:relative;background:var(--plane)}
+#map{position:absolute;inset:0;background:var(--plane)}
+.leaflet-container{font:inherit;background:var(--plane)}
+.legend{position:absolute;left:12px;bottom:12px;z-index:500;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:13px;max-width:240px}
+.legend div{display:flex;align-items:center;gap:7px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.mapbar{position:absolute;top:10px;right:10px;z-index:500;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.mapbar .seg{background:var(--bg);padding:3px;border-radius:5px;border:1px solid var(--line)}
+.mapbar .seg button{border:0}
+.leaflet-tooltip{font:13px/1.35 "Hanken Grotesk",system-ui,sans-serif;background:var(--bg);color:var(--ink);border-color:var(--line)}
+.side{border-left:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden}
+.tabs{display:flex;border-bottom:1px solid var(--line)}
+.tabs button{flex:1;min-height:44px;border:0;background:none;font-weight:600;font-size:14px;border-bottom:3px solid transparent}
+.tabs button[aria-selected=true]{border-bottom-color:var(--ink)}
+.pane{overflow:auto;flex:1}
+.sortbar{display:flex;gap:6px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute);flex-wrap:wrap}
+.sortbar select{min-height:32px;border:1px solid var(--line);border-radius:4px;background:var(--bg);font-size:14px}
+</style>
+<div class="app" id="app">
+  <aside class="filters" id="filters" aria-label="Filters">
+    <h3>Search</h3>
+    <input type="search" id="q" placeholder="Project, company, address, permit #" autocomplete="off">
+    <h3>Line of business</h3><div id="cats"></div>
+    <h3>When</h3>
+    <div class="seg" id="when">
+      <button data-v="30">30 days</button><button data-v="90">90 days</button><button data-v="180">6 mo</button><button data-v="365" aria-pressed="true">1 yr</button><button data-v="0">All</button>
+    </div>
+    <label class="chk" style="margin-top:6px"><input type="checkbox" id="newOnly"> New to the system this week</label>
+    <h3>Job size</h3>
+    <div class="seg" id="size">
+      <button data-v="0" aria-pressed="true">Any</button><button data-v="250000">$250k+</button><button data-v="1000000">$1M+</button><button data-v="5000000">$5M+</button><button data-v="25000000">$25M+</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="bigSites"> Sites of 5+ acres (DEQ)</label>
+    <h3>Stage</h3><div id="stages"></div>
+    <h3>Source</h3><div id="sources"></div>
+    <h3>Lead status</h3>
+    <select id="status"><option value="">Any status</option></select>
+    <h3>Counties</h3>
+    <input type="search" id="countyQ" placeholder="Find a county" style="margin-bottom:6px">
+    <div class="counties" id="counties"></div>
+    <label class="chk" style="margin-top:8px"><input type="checkbox" id="inView"> Only what's in the map view</label>
+    <button class="btn reset" id="reset">Clear all filters</button>
+  </aside>
+
+  <section class="mapwrap" aria-label="Map">
+    <div id="map"></div>
+    <div class="mapbar">
+      <div class="seg" id="mapMode"><button data-v="points" aria-pressed="true">Jobs</button><button data-v="county">County totals</button></div>
+      <div class="seg" id="colorBy"><button data-v="category" aria-pressed="true">Business</button><button data-v="stage">Stage</button><button data-v="score">Score</button></div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section class="side" aria-label="Results">
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-t="leads">Leads</button>
+      <button role="tab" aria-selected="false" data-t="companies">Companies</button>
+      <button role="tab" aria-selected="false" data-t="counties">Counties</button>
+      <button role="tab" aria-selected="false" data-t="trend">Trend</button>
+    </div>
+    <div class="pane" id="pane"></div>
+  </section>
+</div>
+
+<style>
+.row{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:4px 10px;padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer;align-items:start}
+.row:hover,.row:focus-visible{background:var(--plane)}
+.row.sel{background:var(--hi);color:var(--hiink)}
+.row.sel .m{color:#3b3b36}
+.sc{font-weight:700;font-size:15px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid currentColor}
+.t{font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.m{font-size:13px;color:var(--mute);line-height:1.35;overflow-wrap:anywhere}
+.v{text-align:right;font-weight:600;font-size:14px}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:1px 7px;border-radius:10px;background:var(--plane2);color:var(--ink);white-space:nowrap}
+.tag i{width:8px;height:8px;border-radius:50%}
+.more{display:block;margin:12px auto 24px}
+.bars .b{display:grid;grid-template-columns:120px minmax(0,1fr) 64px;gap:8px;align-items:center;padding:5px 12px;font-size:13px;cursor:pointer}
+.bars .b:hover{background:var(--plane)}
+.bars .track{height:14px;background:var(--plane2);border-radius:2px;overflow:hidden;display:flex}
+.bars .track span{height:100%}
+.empty{padding:30px 16px;color:var(--mute);text-align:center}
+.note{font-size:12px;color:var(--mute);padding:10px 12px}
+.trend{padding:12px}
+.trend .cols{display:flex;align-items:flex-end;gap:2px;height:220px;border-bottom:1px solid var(--line)}
+.trend .col{flex:1;display:flex;flex-direction:column-reverse;height:100%}
+.trend .col span{display:block;width:100%}
+.trend .axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:4px}
+</style>
+
+<style>
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100vw);background:var(--bg);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(0,0,0,.15);z-index:2000;transform:translateX(105%);transition:transform .22s ease;display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.dhead{display:flex;gap:10px;align-items:start;justify-content:space-between;padding:16px 18px 10px;border-bottom:1px solid var(--line)}
+.dhead h2{font-size:22px;line-height:1.15;margin:4px 0 0;text-wrap:balance;overflow-wrap:anywhere}
+.dbody{overflow:auto;padding:6px 18px 40px}
+.dbody h4{font-size:13px;color:var(--mute);margin:18px 0 6px;font-weight:700}
+dl.kv{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 12px;margin:0;font-size:14px}
+dl.kv dt{color:var(--mute)}dl.kv dd{margin:0;overflow-wrap:anywhere}
+.co{display:block;text-align:left;width:100%;border:1px solid var(--line);background:var(--plane);border-radius:4px;padding:8px 10px;margin:4px 0}
+.co b{display:block}
+table.t2{width:100%;border-collapse:collapse;font-size:13px}
+table.t2 td,table.t2 th{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t2 td.n{text-align:right}
+.lead{display:grid;gap:8px;background:var(--plane);padding:12px;border-radius:4px}
+.lead select,.lead textarea{width:100%;font-size:16px;border:1px solid var(--line);border-radius:4px;background:var(--bg);padding:6px 10px}
+.lead textarea{min-height:84px;resize:vertical}
+.parts{display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;margin:2px 12px 2px 0}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.25);z-index:1900;display:none}
+.scrim.on{display:block}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:4px;z-index:3000;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.foot{padding:14px max(2vw,14px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+.foot details{margin-top:6px}
+@media (max-width:1180px){.app{grid-template-columns:minmax(0,1fr) 400px}.filters{position:fixed;left:0;top:0;bottom:0;width:min(320px,88vw);z-index:1800;transform:translateX(-105%);transition:transform .2s;box-shadow:12px 0 30px rgba(0,0,0,.15)}.filters.open{transform:none}}
+@media (min-width:1181px){#toggleFilters{display:none}}
+@media (max-width:760px){.app{display:block;height:auto}.mapwrap{height:62vh;min-height:380px}.side{border-left:0;border-top:1px solid var(--line);max-height:none}.pane{overflow:visible}dl.kv{grid-template-columns:105px minmax(0,1fr)}.legend{font-size:12px;padding:6px 8px}}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Project detail" aria-hidden="true">
+  <div class="dhead"><div id="dTitle"></div><button class="btn small" id="dClose" aria-label="Close detail">Close</button></div>
+  <div class="dbody" id="dBody"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<div class="foot" id="foot">
+  Sources: Oklahoma DEQ construction stormwater authorizations (every site disturbing 1+ acre, with pending notices of intent), ODOT notices of contract award, and the city permit feeds listed in the pipeline's settings. Locations marked "approximate" sit at the city or county centre. Lead score adds up line-of-business fit, job size, freshness and stage.
+  <details><summary>Data status by source</summary><div id="srcStatus"></div></details>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//i.test(String(u||''))?esc(u):null;
+const fmt$=v=>v==null?'':v>=1e9?'$'+(v/1e9).toFixed(1)+'B':v>=1e6?'$'+(v/1e6).toFixed(v>=1e7?0:1)+'M':v>=1e3?'$'+Math.round(v/1e3)+'k':'$'+Math.round(v);
+const fmtN=n=>Number(n||0).toLocaleString('en-US');
+const todayStr=(()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`})();
+const daysAgo=n=>{const d=new Date();d.setDate(d.getDate()-n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const fmtD=s=>{if(!s)return '';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),2200)};
+const normCo=s=>String(s||'').toUpperCase().replace(/&/g,' AND ').replace(/\(.*?\)/g,' ').replace(/\b(L\.?L\.?C|INC|INCORPORATED|CO|COMPANY|CORP|CORPORATION|LTD|L\.?P|LLP|PLLC|PLC|THE|DBA|OF OKLAHOMA|OK)\b\.?/g,' ').replace(/[^A-Z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+
+const CATS=[['Commercial building','#2563eb'],['Multifamily & subdivisions','#e0521b'],['Public works & roads','#0d8a7a'],['Energy & industrial','#7a4fd6'],['Single-family residential','#9a9a94'],['Other','#59595a']];
+const CATC=Object.fromEntries(CATS);
+const STAGES=[['pending','Pending (NOI filed)','#e0521b'],['issued','Permit issued','#2563eb'],['awarded','Contract awarded','#0d8a7a'],['active','Active site','#7a4fd6'],['closed','Closed / terminated','#9a9a94']];
+const STAGEC=Object.fromEntries(STAGES.map(s=>[s[0],s[2]])), STAGEL=Object.fromEntries(STAGES.map(s=>[s[0],s[1]]));
+const SRCL=s=>s==='deq_okr10'?'DEQ stormwater (active)':s==='deq_okr10_pending'?'DEQ stormwater (pending)':s==='odot_award'?'ODOT contract awards':s.startsWith('city:')?s.slice(5)+' permits':s;
+const STATUSES=['New','Contacted','Quoting','Bound / won','Pass'];
+const scoreColor=s=>s>=70?'#c2410c':s>=50?'#e0861b':s>=30?'#7f8c3d':'#9a9a94';
+const DEFAULT_CATS=new Set(['Commercial building','Multifamily & subdivisions','Public works & roads','Energy & industrial','Other']);
+
+let P=[],META={},F,LEADS={},db=null,downloadsApi=null,map,ptsLayer,countyLayer,selId=null,tab='leads',sortBy='score',shown=100,view=[];
+const initF=()=>({q:'',cats:new Set(DEFAULT_CATS),when:365,newOnly:false,minVal:0,bigSites:false,stages:new Set(),sources:new Set(),status:'',counties:new Set(),inView:false,company:'',mapMode:'points',colorBy:'category'});
+F=initF();
+try{const s=JSON.parse(localStorage.getItem('okleads.f')||'null');if(s){Object.assign(F,s,{cats:new Set(s.cats),stages:new Set(s.stages),sources:new Set(s.sources),counties:new Set(s.counties),company:''})}}catch(e){}
+const saveF=()=>{try{localStorage.setItem('okleads.f',JSON.stringify({...F,cats:[...F.cats],stages:[...F.stages],sources:[...F.sources],counties:[...F.counties]}))}catch(e){}};
+
+async function loadJSON(path,label){
+  const r=await fetch(path);if(!r.ok)throw new Error(path+' '+r.status);
+  const rd=r.body.getReader();let n=0,chunks=[];
+  for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);n+=value.length;$('#fresh').textContent=`Loading ${label}… ${(n/1048576).toFixed(1)} MB`}
+  return JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));
+}
+
+/* ---------- map ---------- */
+const dark=()=>document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
+const MC=()=>dark()?{state:'#262625',county:'#4a4a46',place:'#33332f',road:'#6b6b63',lab:'#a3a39c',stroke:'#1a1a19'}:{state:'#ffffff',county:'#c9c9c3',place:'#ecece7',road:'#a8a8a0',lab:'#5d5d58',stroke:'#ffffff'};
+let base={};
+function initMap(){
+  map=L.map('map',{preferCanvas:true,zoomSnap:.25,minZoom:6,maxZoom:16,attributionControl:false,maxBounds:[[32.5,-104.5],[38.2,-93]]}).fitBounds([[33.62,-103.0],[37.0,-94.43]]);
+  map.on('moveend',()=>{if(F.inView)refresh(false)});
+  map.createPane('basePane').style.zIndex=200;
+}
+async function loadBase(){
+  const names=['state','counties','places','roads'];
+  const res=await Promise.allSettled(names.map(n=>fetch(`data/basemap/${n}.geojson`).then(r=>r.ok?r.json():null)));
+  res.forEach((r,i)=>{if(r.status==='fulfilled'&&r.value)base[names[i]]=r.value});
+  drawBase();
+}
+function drawBase(){
+  const c=MC();
+  Object.values(base).forEach(g=>g._layer&&map.removeLayer(g._layer));
+  if(base.state)base.state._layer=L.geoJSON(base.state,{pane:'basePane',interactive:false,style:{color:c.lab,weight:1.5,fillColor:c.state,fillOpacity:1}}).addTo(map);
+  if(base.places)base.places._layer=L.geoJSON(base.places,{pane:'basePane',interactive:false,style:{stroke:false,fillColor:c.place,fillOpacity:1}}).addTo(map);
+  if(base.counties){countyLayer=base.counties._layer=L.geoJSON(base.counties,{pane:'basePane',style:()=>({color:c.county,weight:.8,fillOpacity:0}),onEachFeature:(f,l)=>{l.on('click',()=>{if(F.mapMode!=='county')return;const n=f.properties.NAME;F.counties.has(n)?F.counties.delete(n):F.counties.add(n);buildCounties();refresh()});l.bindTooltip(()=>countyTip(f.properties.NAME),{sticky:true})}}).addTo(map)}
+  if(base.roads)base.roads._layer=L.geoJSON(base.roads,{pane:'basePane',interactive:false,style:{color:c.road,weight:1.2}}).addTo(map);
+  if(!base.state&&!base.counties)$('#legend').insertAdjacentHTML('beforeend','<div style="margin-top:4px;color:var(--mute)">Base map files not found yet</div>');
+}
+let countyAgg={};
+const countyTip=n=>{const a=countyAgg[n];return `<b>${esc(n)} County</b><br>${a?fmtN(a.n)+' jobs · '+fmt$(a.v)+' known value':'No matching jobs'}`};
+function drawPoints(){
+  if(ptsLayer)map.removeLayer(ptsLayer);
+  const c=MC();
+  if(F.mapMode==='county'){
+    const max=Math.max(1,...Object.values(countyAgg).map(a=>a.n));
+    countyLayer&&countyLayer.setStyle(f=>{const a=countyAgg[f.properties.NAME];const t=a?Math.sqrt(a.n/max):0;const sel=F.counties.has(f.properties.NAME);return{color:sel?'#151515':c.county,weight:sel?2.5:.8,fillColor:'#2563eb',fillOpacity:t*.75}});
+    ptsLayer=null;legend();return;
+  }
+  countyLayer&&countyLayer.setStyle(f=>({color:F.counties.has(f.properties.NAME)?'#151515':c.county,weight:F.counties.has(f.properties.NAME)?2:.8,fillOpacity:0}));
+  const pts=view.filter(p=>p.lat!=null);
+  ptsLayer=L.layerGroup();
+  const ordered=pts.slice().sort((a,b)=>(a.score||0)-(b.score||0));
+  for(const p of ordered){
+    const col=F.colorBy==='stage'?(STAGEC[p.stage]||'#9a9a94'):F.colorBy==='score'?scoreColor(p.score):(CATC[p.category]||'#59595a');
+    const size=p.value?Math.log10(Math.max(p.value,1e4))-3:p.acres?Math.log10(Math.max(p.acres,1))+1:1;
+    const sel=p.id===selId;
+    const m=L.circleMarker([p.lat,p.lon],{radius:sel?11:Math.max(3.5,Math.min(13,2.4*size+1)),color:sel?'#151515':c.stroke,weight:sel?3:1,fillColor:sel?'#ffe600':col,fillOpacity:p.geo_quality==='exact'||p.geo_quality==='address'?.88:.45,dashArray:null});
+    m.bindTooltip(`<b>${esc(p.name)}</b><br>${esc(p.contractor||p.owner||'')}${p.value?' · '+fmt$(p.value):''}`,{direction:'top'});
+    m.on('click',()=>openDetail(p.id));
+    ptsLayer.addLayer(m);
+  }
+  ptsLayer.addTo(map);legend();
+}
+function legend(){
+  let h='';
+  if(F.mapMode==='county')h='<div><i style="background:#2563eb;opacity:.7"></i>Darker = more matching jobs</div><div style="color:var(--mute)">Click counties to filter</div>';
+  else if(F.colorBy==='stage')h=STAGES.map(s=>`<div><i style="background:${s[2]}"></i>${s[1]}</div>`).join('');
+  else if(F.colorBy==='score')h=[['70+','#c2410c'],['50–69','#e0861b'],['30–49','#7f8c3d'],['under 30','#9a9a94']].map(s=>`<div><i style="background:${s[1]}"></i>Score ${s[0]}</div>`).join('');
+  else h=CATS.filter(c=>F.cats.has(c[0])).map(c=>`<div><i style="background:${c[1]}"></i>${esc(c[0])}</div>`).join('');
+  if(F.mapMode==='points')h+='<div style="color:var(--mute);margin-top:3px">Bigger dot = bigger job · faded = approximate location</div>';
+  $('#legend').innerHTML=h;
+}
+
+/* ---------- filtering ---------- */
+function match(p,skip){
+  if(skip!=='cat'&&!F.cats.has(p.category))return false;
+  if(F.when&&(p.date||p.first_seen)<daysAgo(F.when))return false;
+  if(F.newOnly&&p.first_seen<daysAgo(7))return false;
+  if(F.minVal&&!(p.value>=F.minVal))return false;
+  if(F.bigSites&&!(p.acres>=5))return false;
+  if(skip!=='stage'&&F.stages.size&&!F.stages.has(p.stage))return false;
+  if(skip!=='src'&&F.sources.size&&!F.sources.has(p.source))return false;
+  if(F.counties.size&&!(p.county||'').split(',').some(c=>F.counties.has(c.trim())))return false;
+  if(F.status){const s=(LEADS[p.id]||{}).status||'';if(F.status==='__any'?!s:s!==F.status)return false}
+  if(F.company&&!p._cos.includes(F.company))return false;
+  if(F.q){const q=F.q.toLowerCase();if(!p._txt.includes(q))return false}
+  return true;
+}
+function refresh(redrawMap=true){
+  let v=P.filter(p=>match(p));
+  if(F.inView&&map){const b=map.getBounds();v=v.filter(p=>p.lat!=null&&b.contains([p.lat,p.lon]))}
+  view=v;
+  countyAgg={};for(const p of v)for(const c of (p.county||'').split(',')){const k=c.trim();if(!k)continue;(countyAgg[k]??={n:0,v:0}).n++;countyAgg[k].v+=p.value||0}
+  facetCounts();kpis();
+  if(redrawMap)drawPoints();
+  shown=100;renderPane();saveF();
+}
+function facetCounts(){
+  const cc={},sc={},src={};
+  for(const p of P){if(match(p,'cat'))cc[p.category]=(cc[p.category]||0)+1;if(match(p,'stage'))sc[p.stage]=(sc[p.stage]||0)+1;if(match(p,'src'))src[p.source]=(src[p.source]||0)+1}
+  $$('#cats .c').forEach(e=>e.textContent=fmtN(cc[e.dataset.k]||0));
+  $$('#stages .c').forEach(e=>e.textContent=fmtN(sc[e.dataset.k]||0));
+  $$('#sources .c').forEach(e=>e.textContent=fmtN(src[e.dataset.k]||0));
+}
+function kpis(){
+  const val=view.reduce((s,p)=>s+(p.value||0),0);
+  const cos=new Set();view.forEach(p=>p._cos.forEach(c=>cos.add(c)));
+  const nw=view.filter(p=>p.first_seen>=daysAgo(7)).length;
+  const pend=view.filter(p=>p.stage==='pending').length;
+  $('#kpis').innerHTML=[[fmtN(view.length),'jobs shown'],[fmt$(val)||'$0','known contract value'],[fmtN(cos.size),'companies'],[fmtN(nw),'new this week'],[fmtN(pend),'pending NOIs']].map(k=>`<div class="kpi"><b class="num">${k[0]}</b><span>${k[1]}</span></div>`).join('');
+}
+
+/* ---------- side panes ---------- */
+function renderPane(){
+  const el=$('#pane');
+  if(!P.length){el.innerHTML='<div class="empty">No project data loaded yet.</div>';return}
+  if(tab==='leads')return renderLeads(el);
+  if(tab==='companies')return renderCompanies(el);
+  if(tab==='counties')return renderCounties(el);
+  return renderTrend(el);
+}
+const sorters={score:(a,b)=>(b.score||0)-(a.score||0),date:(a,b)=>(b.date||'').localeCompare(a.date||''),value:(a,b)=>(b.value||0)-(a.value||0),acres:(a,b)=>(b.acres||0)-(a.acres||0),new:(a,b)=>(b.first_seen||'').localeCompare(a.first_seen||'')||(b.score-a.score)};
+function renderLeads(el){
+  const rows=view.slice().sort(sorters[sortBy]);
+  const head=`<div class="sortbar">${fmtN(rows.length)} jobs · sort <select id="sortSel">${[['score','Lead score'],['new','Newest to system'],['date','Permit / award date'],['value','Contract value'],['acres','Site acres']].map(o=>`<option value="${o[0]}" ${o[0]===sortBy?'selected':''}>${o[1]}</option>`).join('')}</select>${F.company?`<button class="btn small" id="clrCo">Company: ${esc(coName(F.company))} ✕</button>`:''}</div>`;
+  if(!rows.length){el.innerHTML=head+'<div class="empty">Nothing matches these filters. Try a longer time window or more lines of business.</div>';bindSort();return}
+  el.innerHTML=head+rows.slice(0,shown).map(rowHTML).join('')+(rows.length>shown?`<button class="btn small more" id="moreBtn">Show ${Math.min(100,rows.length-shown)} more</button>`:'');
+  bindSort();
+  $('#moreBtn')?.addEventListener('click',()=>{shown+=100;renderPane()});
+}
+function bindSort(){$('#sortSel')?.addEventListener('change',e=>{sortBy=e.target.value;shown=100;renderPane()});$('#clrCo')?.addEventListener('click',()=>{F.company='';refresh()})}
+function rowHTML(p){
+  const st=(LEADS[p.id]||{}).status;
+  const loc=[p.city,p.county&&p.county+' Co.'].filter(Boolean).join(', ');
+  return `<div class="row${p.id===selId?' sel':''}" tabindex="0" data-id="${esc(p.id)}">
+    <div class="sc num" style="color:${scoreColor(p.score)}" title="Lead score">${p.score||0}</div>
+    <div><div class="t">${esc(p.name)}</div>
+      <div class="m">${esc(p.contractor||p.owner||'Contractor not listed')}${loc?' · '+esc(loc):''}</div>
+      <div style="margin-top:4px;display:flex;gap:4px;flex-wrap:wrap"><span class="tag"><i style="background:${CATC[p.category]}"></i>${esc(p.category)}</span><span class="tag">${esc(STAGEL[p.stage]||p.stage)}</span>${st?`<span class="tag" style="background:var(--ink);color:var(--bg)">${esc(st)}</span>`:''}${p.first_seen>=daysAgo(7)?'<span class="tag" style="background:#ffe600;color:#151515">New</span>':''}</div></div>
+    <div class="v"><div class="num">${p.value?fmt$(p.value):p.acres?esc(p.acres)+' ac':''}</div><div class="m num">${esc(fmtD(p.date))}</div></div></div>`;
+}
+let COS={};
+const coName=k=>(COS[k]||{}).name||k;
+function companyAgg(){
+  const m={};
+  for(const p of view){
+    const roles=[[p.contractor,p.source.startsWith('deq')?'Site operator':'Prime / GC']];
+    if(p.owner&&normCo(p.owner)!==normCo(p.contractor)&&!p.source.startsWith('odot'))roles.push([p.owner,'Owner / developer']);
+    (p.subs||[]).forEach(s=>roles.push([s.name,'Sub · '+s.trade]));
+    (p.bidders||[]).forEach(b=>{if(normCo(b.name)!==normCo(p.contractor))roles.push([b.name,'Bidder'])});
+    for(const [nm,role] of roles){const k=normCo(nm);if(!k||k.length<3)continue;const a=m[k]??={k,name:nm,n:0,v:0,roles:new Set(),cats:{},last:''};a.n++;if(role.startsWith('Prime'))a.v+=p.value||0;a.roles.add(role.startsWith('Sub')?'Sub':role);a.cats[p.category]=(a.cats[p.category]||0)+1;if((p.date||'')>a.last)a.last=p.date||'';if(nm.length>a.name.length)a.name=nm}
+  }
+  return Object.values(m);
+}
+let coSort='n';
+function renderCompanies(el){
+  const list=companyAgg().sort(coSort==='v'?(a,b)=>b.v-a.v||b.n-a.n:coSort==='last'?(a,b)=>b.last.localeCompare(a.last):(a,b)=>b.n-a.n||b.v-a.v);
+  el.innerHTML=`<div class="sortbar">${fmtN(list.length)} companies in these jobs · sort <select id="coSort"><option value="n" ${coSort==='n'?'selected':''}>Most jobs</option><option value="v" ${coSort==='v'?'selected':''}>Most contract value won</option><option value="last" ${coSort==='last'?'selected':''}>Most recent activity</option></select></div>`+
+  (list.length?list.slice(0,shown).map(a=>{const top=Object.entries(a.cats).sort((x,y)=>y[1]-x[1])[0][0];return `<div class="row" tabindex="0" data-co="${esc(a.k)}"><div class="sc num" style="color:var(--ink);font-size:13px" title="Jobs">${a.n}</div><div><div class="t">${esc(a.name)}</div><div class="m">${esc([...a.roles].join(' · '))}</div><div style="margin-top:4px"><span class="tag"><i style="background:${CATC[top]}"></i>${esc(top)}</span></div></div><div class="v"><div class="num">${a.v?fmt$(a.v):''}</div><div class="m num">${esc(fmtD(a.last))}</div></div></div>`}).join('')+(list.length>shown?`<button class="btn small more" id="moreBtn">Show more</button>`:''):'<div class="empty">No companies in the current filter.</div>');
+  $('#coSort').addEventListener('change',e=>{coSort=e.target.value;renderPane()});
+  $('#moreBtn')?.addEventListener('click',()=>{shown+=100;renderPane()});
+  list.forEach(a=>COS[a.k]=a);
+}
+function renderCounties(el){
+  const rows=Object.entries(countyAgg).sort((a,b)=>b[1].n-a[1].n);
+  const max=Math.max(1,...rows.map(r=>r[1].n));
+  el.innerHTML=`<div class="sortbar">${rows.length} counties · click one to filter</div><div class="bars">`+rows.map(([k,a])=>`<div class="b" tabindex="0" data-county="${esc(k)}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${F.counties.has(k)?'■ ':''}${esc(k)}</span><span class="track"><span style="width:${(a.n/max*100).toFixed(1)}%;background:#2563eb"></span></span><span class="num" style="text-align:right">${fmtN(a.n)}</span></div>`).join('')+'</div>';
+}
+function renderTrend(el){
+  const months=[];const d=new Date();d.setDate(1);for(let i=23;i>=0;i--){const x=new Date(d.getFullYear(),d.getMonth()-i,1);months.push(`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}`)}
+  const agg=Object.fromEntries(months.map(m=>[m,{}]));
+  const all=P.filter(p=>match(p)&&p.date);
+  for(const p of all){const m=p.date.slice(0,7);if(agg[m])agg[m][p.category]=(agg[m][p.category]||0)+1}
+  const max=Math.max(1,...months.map(m=>Object.values(agg[m]).reduce((s,x)=>s+x,0)));
+  el.innerHTML=`<div class="trend"><div class="m" style="margin-bottom:8px">New jobs per month by line of business, last 24 months (ignores the time filter)</div><div class="cols">${months.map(m=>`<div class="col" title="${m}: ${Object.values(agg[m]).reduce((s,x)=>s+x,0)} jobs">${CATS.map(c=>agg[m][c[0]]?`<span style="height:${agg[m][c[0]]/max*100}%;background:${c[1]}"></span>`:'').join('')}</div>`).join('')}</div><div class="axis"><span>${months[0]}</span><span>${months[12]}</span><span>${months[23]}</span></div><div class="m" style="margin-top:10px">Tallest month: ${fmtN(max)} jobs. Dates are the permit, authorization or award date in each source.</div></div>`;
+}
+
+/* ---------- detail drawer ---------- */
+function openDetail(id){
+  const p=P.find(x=>x.id===id);if(!p)return;
+  selId=id;drawPoints();
+  $$('#pane .row').forEach(r=>r.classList.toggle('sel',r.dataset.id===id));
+  const L0=LEADS[id]||{};
+  const loc=[p.address,p.city,p.county&&p.county+' County',p.zip].filter(Boolean).join(', ');
+  const gm=p.lat!=null?`https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(loc+' Oklahoma')}`;
+  const kv=(k,v)=>v?`<dt>${k}</dt><dd>${v}</dd>`:'';
+  const ex=p.extra||{};
+  $('#dTitle').innerHTML=`<span class="tag"><i style="background:${CATC[p.category]}"></i>${esc(p.category)}</span> <span class="tag">${esc(STAGEL[p.stage]||p.stage)}</span><h2>${esc(p.name)}</h2>`;
+  const coBtn=(nm,role,city)=>nm?`<button class="co" data-co="${esc(normCo(nm))}"><b>${esc(nm)}</b><span class="m">${esc(role)}${city?' · based in '+esc(city):''} · see all their jobs</span></button>`:'';
+  $('#dBody').innerHTML=`
+    <h4>Lead score ${p.score||0}</h4><div class="parts">${Object.entries(p.score_parts||{}).map(([k,v])=>`<span class="tag">${esc({focus:'Business fit',size:'Size',fresh:'Freshness',stage:'Stage'}[k]||k)} +${esc(v)}</span>`).join('')}</div>
+    <h4>Project</h4><dl class="kv">
+      ${kv('Value',p.value?`<span class="num">$${esc(Math.round(p.value).toLocaleString('en-US'))}</span>`:'')}
+      ${kv('Disturbed area',p.acres?esc(p.acres)+' acres':'')}
+      ${kv('Description',esc(p.description))}
+      ${kv('Work type',esc(p.work_type))}
+      ${kv(p.source==='odot_award'?'Awarded':p.stage==='pending'?'Filed':'Date',esc(fmtD(p.date)))}
+      ${kv('Expires',esc(fmtD(p.end_date)))}
+      ${kv('First seen here',esc(fmtD(p.first_seen)))}
+      ${kv('Location',esc(loc)+(p.geo_quality&&p.geo_quality!=='exact'&&p.geo_quality!=='address'?` <span class="m">(map pin is approximate: ${esc(p.geo_quality)} centre)</span>`:''))}
+      ${kv('Permit / contract #',esc(p.source_id))}
+      ${kv('Source',esc(SRCL(p.source)))}
+      ${Object.entries(ex).filter(([k,v])=>v&&!['letting_date'].includes(k)).map(([k,v])=>kv(esc({sic:'SIC code',jp:'ODOT J/P no.',project_no:'Federal project no.',length_mi:'Length (mi)',sensitive_waters:'Sensitive waters'}[k]||k),esc(v))).join('')}
+    </dl>
+    <h4>Who's involved</h4>
+    ${coBtn(p.contractor,p.source.startsWith('deq')?'Permittee / site operator':'Prime contractor',p.contractor_city)}
+    ${p.owner&&normCo(p.owner)!==normCo(p.contractor)?coBtn(p.owner,'Owner / developer'):''}
+    ${(p.subs||[]).map(s=>coBtn(s.name,'Subcontractor · '+s.trade)).join('')}
+    ${!p.contractor&&!p.owner?'<div class="m">No company named in this source.</div>':''}
+    ${(p.bidders||[]).length?`<h4>Bidders</h4><table class="t2"><tbody>${p.bidders.map((b,i)=>`<tr><td>${i+1}</td><td><button class="co" style="margin:0;padding:3px 6px" data-co="${esc(normCo(b.name))}">${esc(b.name)}</button></td><td class="n num">${b.amount?'$'+esc(Math.round(b.amount).toLocaleString('en-US')):''}</td></tr>`).join('')}</tbody></table>`:''}
+    <h4>Look up</h4><div class="links">
+      <a href="${gm}" target="_blank" rel="noopener">Map it</a>
+      ${p.contractor?`<a href="https://www.google.com/search?q=${encodeURIComponent('"'+p.contractor+'" Oklahoma')}" target="_blank" rel="noopener">Search the contractor</a>`:''}
+      <a href="https://www.sos.ok.gov/corp/corpInquiryFind.aspx" target="_blank" rel="noopener">OK Secretary of State business search</a>
+      <a href="https://oklahoma.gov/cib/licensing-search.html" target="_blank" rel="noopener">CIB license search</a>
+      ${(p.links||[]).map(l=>safeUrl(l.url)?`<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`:'').join('')}
+    </div>
+    <h4>Your lead tracking</h4>
+    <div class="lead"><select id="ldStatus" aria-label="Lead status"><option value="">Not started</option>${STATUSES.map(s=>`<option ${L0.status===s?'selected':''}>${s}</option>`).join('')}</select>
+      <textarea id="ldNote" placeholder="Notes: who you called, renewal dates, carriers, next step">${esc(L0.note||'')}</textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn solid" id="ldSave">Save</button><button class="btn" id="ldCopy">Copy summary</button><span class="m" id="ldMeta">${L0.at?'Saved '+esc(new Date(L0.at).toLocaleString())+(L0.by?' by '+esc(L0.by):''):db?'Shared with everyone who can open this page':'Saving needs Claude sign-in; notes stay in this browser'}</span></div></div>`;
+  $('#drawer').classList.add('open');$('#drawer').setAttribute('aria-hidden','false');$('#scrim').classList.add('on');
+  $('#ldSave').addEventListener('click',()=>saveLead(p.id));
+  $('#ldCopy').addEventListener('click',async()=>{const t=[p.name,p.category,p.value?'Value: $'+Math.round(p.value).toLocaleString('en-US'):'',p.acres?'Acres: '+p.acres:'','Contractor: '+(p.contractor||'n/a'),p.owner&&p.owner!==p.contractor?'Owner: '+p.owner:'','Location: '+loc,'Date: '+fmtD(p.date),'Source: '+SRCL(p.source)+' #'+p.source_id].filter(Boolean).join('\n');try{await navigator.clipboard.writeText(t);toast('Copied')}catch(e){toast('Copy was blocked by the browser')}});
+  if(p.lat!=null&&map)map.panTo([p.lat,p.lon]);
+}
+function closeDetail(){$('#drawer').classList.remove('open');$('#drawer').setAttribute('aria-hidden','true');$('#scrim').classList.remove('on')}
+
+/* ---------- lead tracking storage (shared db, else this browser) ---------- */
+let me='';
+async function saveLead(id){
+  const rec={status:$('#ldStatus').value,note:$('#ldNote').value.slice(0,4000),at:Date.now(),by:me};
+  LEADS[id]=rec;
+  if(db){try{await db.doc('leads/'+id).set(rec);toast('Saved for your team')}catch(e){toast('Could not save to the shared list; kept in this browser');stashLocal()}}
+  else{stashLocal();toast('Saved in this browser')}
+  $('#ldMeta').textContent='Saved just now';renderPane();
+}
+const stashLocal=()=>{try{localStorage.setItem('okleads.leads',JSON.stringify(LEADS))}catch(e){}};
+async function connectDb(){
+  try{const l=JSON.parse(localStorage.getItem('okleads.leads')||'{}');Object.assign(LEADS,l)}catch(e){}
+  if(!window.claude?.use)return;
+  try{
+    const u=await claude.use('user');if(u){try{const who=await u.me?.();me=who?.name||''}catch(e){}}
+    db=await claude.use('db');if(!db)return;
+    const timer=setTimeout(()=>{},10000);
+    db.collection('leads').onSnapshot(snap=>{clearTimeout(timer);for(const d of snap.docs){LEADS[d.id]=d.data()}refresh(false)},()=>clearTimeout(timer));
+  }catch(e){db=null}
+}
+
+/* ---------- export ---------- */
+async function exportCSV(){
+  const cols=['score','category','name','contractor','contractor_city','owner','value','acres','date','first_seen','stage','address','city','county','zip','lat','lon','source','source_id','lead_status','lead_note'];
+  const q=v=>{v=v==null?'':String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  const rows=view.slice().sort(sorters[sortBy]).map(p=>cols.map(c=>q(c==='lead_status'?(LEADS[p.id]||{}).status:c==='lead_note'?(LEADS[p.id]||{}).note:p[c])).join(','));
+  const csv=[cols.join(','),...rows].join('\n');
+  if(downloadsApi){try{await downloadsApi.save({filename:`ok-construction-leads-${todayStr}.csv`,data:csv});return}catch(e){}}
+  try{await navigator.clipboard.writeText(csv);toast(`Copied ${fmtN(rows.length)} rows as CSV — paste into Excel`)}catch(e){toast('Export was blocked by the browser')}
+}
+
+/* ---------- filter UI ---------- */
+function buildFilters(){
+  $('#cats').innerHTML=CATS.map(c=>`<label class="chk"><input type="checkbox" data-cat="${esc(c[0])}" ${F.cats.has(c[0])?'checked':''}><span class="dot" style="background:${c[1]}"></span>${esc(c[0])}<span class="c num" data-k="${esc(c[0])}"></span></label>`).join('');
+  const st=[...new Set(P.map(p=>p.stage))];
+  $('#stages').innerHTML=STAGES.filter(s=>st.includes(s[0])).map(s=>`<label class="chk"><input type="checkbox" data-stage="${s[0]}" ${F.stages.has(s[0])?'checked':''}>${esc(s[1])}<span class="c num" data-k="${s[0]}"></span></label>`).join('');
+  const srcs=[...new Set(P.map(p=>p.source))].sort();
+  $('#sources').innerHTML=srcs.map(s=>`<label class="chk"><input type="checkbox" data-src="${esc(s)}" ${F.sources.has(s)?'checked':''}>${esc(SRCL(s))}<span class="c num" data-k="${esc(s)}"></span></label>`).join('');
+  $('#status').innerHTML='<option value="">Any status</option><option value="__any">Any I\'ve worked</option>'+STATUSES.map(s=>`<option ${F.status===s?'selected':''}>${s}</option>`).join('');
+  $('#status').value=F.status;
+  $('#q').value=F.q;$('#newOnly').checked=F.newOnly;$('#bigSites').checked=F.bigSites;$('#inView').checked=F.inView;
+  setSeg('#when',F.when);setSeg('#size',F.minVal);setSeg('#mapMode',F.mapMode);setSeg('#colorBy',F.colorBy);
+  buildCounties();
+}
+let ALLC=[];
+function buildCounties(){
+  const q=($('#countyQ').value||'').toLowerCase();
+  $('#counties').innerHTML=ALLC.filter(c=>c.toLowerCase().includes(q)).map(c=>`<label class="chk"><input type="checkbox" data-county="${esc(c)}" ${F.counties.has(c)?'checked':''}>${esc(c)}</label>`).join('')||'<div class="m">No match</div>';
+}
+const setSeg=(sel,v)=>$$(sel+' button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===String(v))));
+
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.dataset.cat){t.checked?F.cats.add(t.dataset.cat):F.cats.delete(t.dataset.cat);refresh()}
+  else if(t.dataset.stage){t.checked?F.stages.add(t.dataset.stage):F.stages.delete(t.dataset.stage);refresh()}
+  else if(t.dataset.src){t.checked?F.sources.add(t.dataset.src):F.sources.delete(t.dataset.src);refresh()}
+  else if(t.dataset.county&&t.type==='checkbox'){t.checked?F.counties.add(t.dataset.county):F.counties.delete(t.dataset.county);refresh()}
+  else if(t.id==='newOnly'){F.newOnly=t.checked;refresh()}
+  else if(t.id==='bigSites'){F.bigSites=t.checked;refresh()}
+  else if(t.id==='inView'){F.inView=t.checked;refresh(false)}
+  else if(t.id==='status'){F.status=t.value;refresh()}
+});
+let qT;$('#q').addEventListener('input',e=>{clearTimeout(qT);qT=setTimeout(()=>{F.q=e.target.value.trim();refresh()},200)});
+$('#countyQ').addEventListener('input',buildCounties);
+const segHandler=(sel,fn)=>$(sel).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setSeg(sel,b.dataset.v);fn(b.dataset.v)});
+segHandler('#when',v=>{F.when=+v;refresh()});
+segHandler('#size',v=>{F.minVal=+v;refresh()});
+segHandler('#mapMode',v=>{F.mapMode=v;drawPoints();saveF()});
+segHandler('#colorBy',v=>{F.colorBy=v;drawPoints();saveF()});
+$('#reset').addEventListener('click',()=>{F=initF();buildFilters();refresh()});
+$('#exportBtn').addEventListener('click',exportCSV);
+$('#toggleFilters').addEventListener('click',()=>{const o=$('#filters').classList.toggle('open');$('#toggleFilters').setAttribute('aria-expanded',String(o));$('#scrim').classList.toggle('on',o)});
+$('#scrim').addEventListener('click',()=>{closeDetail();$('#filters').classList.remove('open')});
+$('#dClose').addEventListener('click',closeDetail);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDetail();if(e.key==='Enter'&&e.target.matches('.row,.b'))e.target.click()});
+$$('.tabs button').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.t;shown=100;$$('.tabs button').forEach(x=>x.setAttribute('aria-selected',String(x===b)));renderPane()}));
+$('#pane').addEventListener('click',e=>{
+  const r=e.target.closest('[data-id]');if(r)return openDetail(r.dataset.id);
+  const c=e.target.closest('[data-co]');if(c){F.company=c.dataset.co;tab='leads';$$('.tabs button').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.t==='leads')));return refresh()}
+  const k=e.target.closest('[data-county]');if(k){const n=k.dataset.county;F.counties.has(n)?F.counties.delete(n):F.counties.add(n);buildCounties();refresh()}
+});
+$('#dBody').addEventListener('click',e=>{const c=e.target.closest('[data-co]');if(c){F.company=c.dataset.co;closeDetail();tab='leads';$$('.tabs button').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.t==='leads')));refresh()}});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{drawBase();drawPoints()});
+new MutationObserver(()=>{drawBase();drawPoints()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+/* ---------- boot ---------- */
+(async()=>{
+  initMap();loadBase();
+  try{
+    const [pr,meta]=await Promise.all([loadJSON('data/projects.json','projects'),fetch('data/meta.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]);
+    P=pr;META=meta;
+  }catch(e){$('#fresh').textContent='Could not load project data ('+e.message+').';return}
+  for(const p of P){p._cos=[p.contractor,p.owner,...(p.subs||[]).map(s=>s.name),...(p.bidders||[]).map(b=>b.name)].filter(Boolean).map(normCo);p._txt=[p.name,p.description,p.contractor,p.owner,p.address,p.city,p.county,p.source_id,...(p.subs||[]).map(s=>s.name),...(p.bidders||[]).map(b=>b.name)].join(' ').toLowerCase()}
+  ALLC=[...new Set(P.flatMap(p=>(p.county||'').split(',').map(c=>c.trim()).filter(Boolean)))].sort();
+  const t=META.totals||{};
+  $('#fresh').textContent=`Updated ${fmtD(META.run_at)||'—'} · ${fmtN(P.length)} projects statewide${t.new_7d!=null?' · '+fmtN(t.new_7d)+' new this week':''}`;
+  $('#srcStatus').innerHTML=Object.entries(META.sources||{}).map(([k,v])=>`<div>${v.ok?'✓':'✕'} ${esc(k)}: ${fmtN(v.count)} records${v.error?' — '+esc(v.error):''}</div>`).join('')||'No run information.';
+  buildFilters();refresh();
+  connectDb();
+  try{if(window.claude?.use)downloadsApi=await claude.use('downloads')}catch(e){}
+})();
+}
+</script>
+</body>
+</html>
