@@ -1,57 +1,24 @@
-# --- DEQ construction stormwater (statewide, sites >= 1 acre) ---
-deq_page | https://oklahoma.gov/deq/divisions/water-quality/wastewater-stormwater/stormwater/construction-stormwater.html
-deq_okr10_csv | https://oklahoma.gov/content/dam/ok/en/deq/documents/water-division/OKR1010102024.csv
-deq_okr10_pending_csv | https://oklahoma.gov/content/dam/ok/en/deq/documents/water-division/OKR10PENDING10102024.csv
-deq_webmap_data | https://www.arcgis.com/sharing/rest/content/items/01c0cd1b3252412d881c2fe772924dcc/data?f=json
-deq_webmap_item | https://www.arcgis.com/sharing/rest/content/items/01c0cd1b3252412d881c2fe772924dcc?f=json
-deq_gis_services | https://gis.deq.ok.gov/arcgis/rest/services?f=json
-deq_gis_maps | https://gis.deq.ok.gov/maps/
-# --- ArcGIS Online discovery: permit layers published by OK cities/counties ---
-agol_permits_ok | https://www.arcgis.com/sharing/rest/search?q=permits%20Oklahoma&num=100&f=json
-agol_building_permits_ok | https://www.arcgis.com/sharing/rest/search?q=%22building%20permits%22%20(Tulsa%20OR%20Oklahoma%20OR%20Norman%20OR%20Edmond%20OR%20%22Broken%20Arrow%22%20OR%20Moore%20OR%20Lawton%20OR%20Owasso%20OR%20Stillwater%20OR%20Enid)&num=100&f=json
-agol_construction_ok | https://www.arcgis.com/sharing/rest/search?q=construction%20projects%20Oklahoma%20type%3A%22Feature%20Service%22&num=100&f=json
-hub_permits_ok | https://hub.arcgis.com/api/v3/datasets?filter%5Bq%5D=building%20permits%20oklahoma&page%5Bsize%5D=50
-# --- Oklahoma City ---
-okc_catalog_api | https://data.okc.gov/services/portal/api/catalog
-okc_catalog_page | https://data.okc.gov/portal/page/catalog
-okc_permits_page | https://www.okc.gov/departments/development-services/development-center/permits
-okc_devcenter | https://www.okc.gov/departments/development-services/development-center
-okc_private_dev | https://www.okc.gov/Infrastructure-Development/Public-Works/Private-Development
-okc_gis_rest | https://gis.okc.gov/arcgis/rest/services?f=json
-# --- Tulsa ---
-tulsa_permits | https://www.cityoftulsa.org/permits
-tulsa_permitting | https://cityoftulsa.org/permitting
-tulsa_selfservice_faq | https://cityoftulsa.org/government/departments/development-services/permit-center/self-service-portal-faq/
-tulsa_gis_rest | https://maps.cityoftulsa.org/gis/rest/services?f=json
-tulsa_gis_rest2 | https://gis.cityoftulsa.org/arcgis/rest/services?f=json
-incog_rest | https://gis.incog.org/arcgis/rest/services?f=json
-# --- Norman / Edmond / Broken Arrow / others ---
-norman_rest | https://maps.normanok.gov/arcgis/rest/services?f=json
-norman_cityview | https://maps.normanok.gov/arcgis/rest/services/CityviewPortal/MapServer?f=json
-edmond_permits | https://www.edmondok.gov/1167/Building-Permits
-edmond_rest | https://gis.edmondok.gov/arcgis/rest/services?f=json
-ba_permits | https://www.brokenarrowok.gov/government/departments/development-services/permits
-ba_rest | https://gis.brokenarrowok.gov/arcgis/rest/services?f=json
-moore_permits | https://www.cityofmoore.com/departments/community-development/building-permits
-lawton_rest | https://gis.lawtonok.gov/arcgis/rest/services?f=json
-owasso_permits | https://www.cityofowasso.com/176/Permits
-# --- ODOT lettings / awards (statewide public works) ---
-odot_award_2510 | https://www.odot.org/contracts/2025/25100901/award.pdf
-odot_dir_2510 | https://www.odot.org/contracts/2025/25100901/
-odot_contracts_root | https://www.odot.org/contracts/
-odot_contracts_2026 | https://www.odot.org/contracts/2026/
-odot_lettings_page | https://oklahoma.gov/odot/business-center/construction-contracts.html
-odot_bid_results | https://oklahoma.gov/odot/business-center/construction-contracts/bid-results.html
-odot_awards_pdf | https://oklahoma.gov/content/dam/ok/en/odot/web-files/Awards.pdf
-# --- State agency construction (OMES) ---
-omes_cap | https://oklahoma.gov/omes/services/construction-and-properties.html
-omes_bids | https://oklahoma.gov/omes/services/construction-and-properties/construction-bids.html
-# --- Contractor licensing ---
-cib_home | https://oklahoma.gov/cib.html
-cib_verify | https://okcibv7prod.glsuite.us/GLSuiteWeb/Clients/OKCIB/Public/LicenseeSearch.aspx
-cib_roofing | https://verifyroofing.cib.ok.gov
-# --- EPA ECHO (federal mirror of state stormwater permits) ---
-echo_okr10 | https://echodata.epa.gov/echo/cwa_rest_services.get_facilities?output=JSON&p_st=OK&p_permit_type=GPC&responseset=5
-echo_okr10_b | https://echodata.epa.gov/echo/cwa_rest_services.get_facilities?output=JSON&p_st=OK&p_pid=OKR10&responseset=5
-# --- Census reference (geocoding & basemap) ---
-census_geocoder | https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=420+W+Main+St,+Oklahoma+City,+OK&benchmark=Public_AR_Current&format=json
+# round 2
+okc_gis_accela | https://gis.okc.gov/arcgis/rest/services/Accela?f=json
+okc_gis_public | https://gis.okc.gov/arcgis/rest/services/Public?f=json
+okc_access_portal | https://www.okc.gov/Infrastructure-Development/Development-Planning/Development-Center/Access-Portal
+edmond_planning | https://gis.edmondok.gov/arcgis/rest/services/Planning?f=json
+edmond_engineering | https://gis.edmondok.gov/arcgis/rest/services/Engineering?f=json
+norman_opendata | https://maps.normanok.gov/arcgis/rest/services/OpenData?f=json
+odot_lowbid_2510 | https://www.odot.org/contracts/2025/25100901/lowbid.pdf
+odot_sheet_2510 | https://www.odot.org/contracts/2025/25100901/letting-spreadsheet.csv
+odot_dir_2025 | https://www.odot.org/contracts/2025/
+odot_dir_2612a | https://www.odot.org/contracts/2026/26121701/
+odot_dir_2612b | https://www.odot.org/contracts/2026/26111901/
+odot_dir_2701 | https://www.odot.org/contracts/2027/27011401/
+odot_dir_2701b | https://www.odot.org/contracts/2027/27012101/
+odot_active_meta | https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/Active_Projects/FeatureServer?f=json
+odot_active_l0 | https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/Active_Projects/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=3&f=json
+odot_projcon_l0 | https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/ProjectConstruction/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=3&f=json
+omes_bidding | https://oklahoma.gov/omes/divisions/capital-assets-management/construction-and-properties/biddding-process.html
+tulsa_ess_home | https://tulsaok-energovweb.tylerhost.net/apps/selfservice
+tulsa_ess_tenants | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/tenants/gettenantslist
+tulsa_ess_settings | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/settings/selfservicesettings
+tulsa_ess_criteria | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/search/criteria
+tulsa_ess_search2 | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/search/search | {"Keyword":"","ExactMatch":true,"SearchModule":2,"FilterModule":2,"SearchMainAddress":false,"PermitCriteria":{"PermitTypeId":"none","PermitWorkclassId":"none","PermitStatusId":"none","IssueDateFrom":"2026-11-15T00:00:00","IssueDateTo":"2026-12-08T00:00:00","SearchMainAddress":false,"EnableDescriptionSearch":false,"PageNumber":0,"PageSize":0,"SortAscending":false},"PageNumber":1,"PageSize":20,"SortBy":"IssueDate","SortAscending":false} | {"tenantId":"1","tenantName":"TulsaOKProd","Tyler-TenantUrl":"TulsaOKProd","Tyler-Tenant-Culture":"en-US"}
+tulsa_ess_search1 | https://tulsaok-energovweb.tylerhost.net/apps/selfservice/api/energov/search/search | {"Keyword":"","ExactMatch":true,"SearchModule":1,"FilterModule":1,"SearchMainAddress":false,"PermitCriteria":{"PermitTypeId":"none","PermitWorkclassId":"none","PermitStatusId":"none","IssueDateFrom":"2026-11-15T00:00:00","IssueDateTo":"2026-12-08T00:00:00","SearchMainAddress":false,"EnableDescriptionSearch":false,"PageNumber":0,"PageSize":0,"SortAscending":false},"PageNumber":1,"PageSize":20,"SortBy":"IssueDate","SortAscending":false} | {"tenantId":"1","Tyler-Tenant-Culture":"en-US"}

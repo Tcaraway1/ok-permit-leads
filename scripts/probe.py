@@ -28,14 +28,20 @@ def main(path="config/probe_urls.txt"):
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
-        if " | " in line:
-            name, url = [x.strip() for x in line.split(" | ", 1)]
-        else:
-            name, url = slug(line), line
+        parts = [x.strip() for x in line.split(" | ")]
+        name, url = (parts[0], parts[1]) if len(parts) > 1 else (slug(line), line)
+        body_json, headers = None, {"User-Agent": UA}
+        if len(parts) > 2:  # name | url | {"json": "body"} | {"Header": "value"}
+            body_json = json.loads(parts[2]) if parts[2] else None
+            if len(parts) > 3:
+                headers.update(json.loads(parts[3]))
         rec = {"name": name, "url": url}
         t0 = time.time()
         try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=45, allow_redirects=True)
+            if body_json is not None:
+                r = requests.post(url, json=body_json, headers=headers, timeout=45)
+            else:
+                r = requests.get(url, headers=headers, timeout=45, allow_redirects=True)
             rec.update(status=r.status_code, final_url=r.url, ctype=r.headers.get("content-type", ""),
                        bytes=len(r.content), secs=round(time.time() - t0, 1))
             body = r.content
