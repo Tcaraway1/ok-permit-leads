@@ -1,22 +1,26 @@
 score,category,name,contractor,owner,value,acres,date,stage,city,county,address,source,source_id
 97,Public works & roads,Bridge and approaches – Sh-142,"OBC, INC.",Oklahoma Department of Transportation,19490278.52,,2026-12-07,awarded,Ardmore,Carter,,odot_award,260288
-97,Public works & roads,Bridge rehabilitation – Indian Nation Turnpike/Sh-375 (Ota Access),"BRIDGECO CONTRACTORS, INC.",Oklahoma Department of Transportation,9103023.46,,2026-12-02,awarded,Vernon,"Mcintosh, Pittsburg",,odot_award,260303
-97,Public works & roads,Bridge rehabilitation – Ota Access Indian Nation Turnpike (Sh-375),"Frontier Bridge, Inc.",Oklahoma Department of Transportation,10424597.07,,2026-12-02,awarded,Vernon,Mcintosh,,odot_award,260287
-97,Public works & roads,"Grade, drain and bridge – Toby Keith Expressway Turnpike(Ota Access) / Indian Hills Road/ 36Th Avenue Nw","RPM xConstruction, LLC",Oklahoma Department of Transportation,12822210.3,,2026-12-02,awarded,Norman,Cleveland,,odot_award,260302
-96,Public works & roads,Bridge rehabilitation – Ota Access Muskogee Turnpike (Sh-351)/ County Road (E0770),"BECCO CONTRACTORS, INC.",Oklahoma Department of Transportation,8137000.0,,2026-12-02,awarded,Muskogee,Wagoner,,odot_award,260305
 95,Public works & roads,Bridge rehabilitation – City Streets (Lewis Avenue/Utica Avenue),"BECCO CONTRACTORS, INC.",Oklahoma Department of Transportation,6587000.0,,2026-12-07,awarded,Tulsa,Tulsa,,odot_award,260315
+92,Multifamily & subdivisions,New Multi-Unit Residential – 1703 E Imhoff Rd,SHREVE LAND CONSTRUCTORS LLC,,9000000.0,,2026-11-18,issued,Norman,Cleveland,1703 E Imhoff Rd,city:Norman,PRMU202601410
+92,Multifamily & subdivisions,New Multi-Unit Residential – 1705 E Imhoff Rd,SHREVE LAND CONSTRUCTORS LLC,,9000000.0,,2026-11-18,issued,Norman,Cleveland,1705 E Imhoff Rd,city:Norman,PRMU202601358
+92,Multifamily & subdivisions,New Multi-Unit Residential – 1713 E Imhoff Rd,GILBANE DEVELOPMENT COMPANY,,9000000.0,,2026-11-09,issued,Norman,Cleveland,1713 E Imhoff Rd,city:Norman,PRMU202601408
+92,Multifamily & subdivisions,New Multi-Unit Residential – 1709 E Imhoff Rd,GILBANE DEVELOPMENT COMPANY,,9000000.0,,2026-11-09,issued,Norman,Cleveland,1709 E Imhoff Rd,city:Norman,PRMU202601118
 90,Public works & roads,Bridge rehabilitation – Us-270,"B & B CONSTRUCTION SERVICE J.T., INC.",Oklahoma Department of Transportation,2374764.82,,2026-12-07,awarded,Shawnee,Pottawatomie,,odot_award,260296
 89,Public works & roads,Resurface (asphalt) – City Streets (Sheridan Road/Mingo Road),"BECCO CONTRACTORS, INC.",Oklahoma Department of Transportation,2217000.0,,2026-12-07,awarded,Tulsa,Tulsa,,odot_award,260299
 88,Public works & roads,Bridge and approaches – County Road (Ew 15),"K & R BUILDERS, INC.",Oklahoma Department of Transportation,1929192.09,,2026-12-07,awarded,Medford,Grant,,odot_award,260291
+87,Commercial building,Imhoff Apartments- Clubhouse,GILBANE DEVELOPMENT COMPANY,IMHOFF APARTMENTS- CLUBHOUSE,3000000.0,,2026-11-09,issued,Norman,Cleveland,1707 E Imhoff Rd,city:Norman,PRNR202601309
 86,Public works & roads,Pedestrian and bike improvements – City Street (South Muskogee Avenue / Us-62),"R & L Construction, LLC",Oklahoma Department of Transportation,1171624.9,,2026-12-07,awarded,Tahlequah,Cherokee,,odot_award,260289
 86,Public works & roads,Pavement rehabilitation (asphalt) – City Street (West 21St Street),"BECCO CONTRACTORS, INC.",Oklahoma Department of Transportation,1278000.0,,2026-12-07,awarded,Tulsa,Tulsa,,odot_award,260301
 86,Public works & roads,Bridge and approaches – County Road (N 4000 Road),"BRIGHT LIGHTING, INC. DBA BL TOWER",Oklahoma Department of Transportation,1300750.19,,2026-12-07,awarded,Vera,Washington,,odot_award,260316
 86,Public works & roads,Bridge rehabilitation – Us-75,"Built Right Construction, LLC",Oklahoma Department of Transportation,1199048.0,,2026-12-07,awarded,Calvin,Hughes,,odot_award,260309
 86,Public works & roads,Pedestrian improvements (sidewalks) – Sh-39,Wyatt Contracting,Oklahoma Department of Transportation,1191057.6,,2026-12-07,awarded,Lexington,Cleveland,,odot_award,260270
 85,Public works & roads,Emergency relief – Sh-11,"BRIDGECO CONTRACTORS, INC.",Oklahoma Department of Transportation,999698.12,,2026-12-07,awarded,Blackwell,Kay,,odot_award,260310
+85,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,1750000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602304
+85,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,1750000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602303
+85,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,1750000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602302
 84,Public works & roads,Resurface (asphalt) – Sh-54,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Snyder,Kiowa,,odot_award,270038
 84,Public works & roads,Bridge rehabilitation – Sh-32,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Kingston,Marshall,,odot_award,270042
-84,Public works & roads,ODOT contract 270044,,Oklahoma Department of Transportation,,,2027-01-21,advertised,,Washita,,odot_award,270044
+84,Public works & roads,Resurface (utbwc) – Us-183,,Oklahoma Department of Transportation,,,2027-01-21,advertised,New Cordell,Washita,,odot_award,270044
 84,Public works & roads,Bridge rehabilitation – Us-56,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Keyes,Cimarron,,odot_award,270031
 84,Public works & roads,Pavement reconstruction – Cimarron Turnpike,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Keystone Lake,Pawnee,,odot_award,270027
 84,Public works & roads,Pavement rehabilitation – Will Rogers Turnpike,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Peoria,Ottawa,,odot_award,270026
@@ -30,7 +34,7 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 84,Public works & roads,Traffic signals – City Street (36Th Avenue Nw),,Oklahoma Department of Transportation,,,2027-01-21,advertised,Norman,Cleveland,,odot_award,260307
 84,Public works & roads,Pedestrian improvements (sidewalk and trail) – City Street (East Gore Boulevard),,Oklahoma Department of Transportation,,,2027-01-21,advertised,Lawton,Comanche,,odot_award,260308
 84,Public works & roads,Pedestrian improvements (sidewalks) – Sh-20,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Pryor Creek,Mayes,,odot_award,260253
-84,Public works & roads,"Ewc(ew-x)-i35 interchange ramps, fr rds & bridges, ser. rds.",,Oklahoma Department of Transportation,,,2027-01-21,advertised,,Cleveland,,odot_award,270024
+84,Public works & roads,"Grade, drain, bridge and surface – Toby Keith Expressway Turnpike (Ota Access)/I-35",,Oklahoma Department of Transportation,,,2027-01-21,advertised,Norman,Cleveland,,odot_award,270024
 84,Public works & roads,Pedestrian improvements and sidewalks – Sh-76,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Healdton,Carter,,odot_award,270030
 84,Public works & roads,Resurface (asphalt) – Sh-66,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Chandler,Lincoln,,odot_award,270039
 84,Public works & roads,Resurface (asphalt) – Sh-20,,Oklahoma Department of Transportation,,,2027-01-21,advertised,Jay,Delaware,,odot_award,270036
@@ -39,8 +43,8 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 84,Public works & roads,Bridge and approaches and bridge rehabilitation – I-40,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Muldrow,Sequoyah,,odot_award,260318
 84,Public works & roads,Interchange – I-35,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Purcell,Mcclain,,odot_award,260254
 84,Public works & roads,Resurface (asphalt and utbwc) – I-40,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Hinton,"Caddo, Canadian",,odot_award,270003
-84,Public works & roads,Resurace (asphalt and utbwc) – I-40,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Hydro,Caddo,,odot_award,270004
-84,Public works & roads,Resurface (asphalt and utbwc) – I-40,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Hydro,,,odot_award,270005
+84,Public works & roads,Resurace (asphalt and utbwc) and bridge rehabilitation – I-40,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Hydro,Caddo,,odot_award,270004
+84,Public works & roads,Resurface (asphalt and utbwc) and bridge rehabilitation – I-40,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Hydro,"Caddo, Canadian",,odot_award,270005
 84,Public works & roads,Pedestrian improvements (sidewalks) – City Streets (Randy Rutherford Boulevard And James Butler Drive),,Oklahoma Department of Transportation,,,2027-01-14,advertised,Broken Bow,Mccurtain,,odot_award,270017
 84,Public works & roads,"Grade, drain, and surface – City Streets (South 113Th West Avenue/W. 35Th Street/W. 34Th Street)",,Oklahoma Department of Transportation,,,2027-01-14,advertised,Sand Springs,Tulsa,,odot_award,270046
 84,Public works & roads,Resurface (asphalt) – Sh-22,,Oklahoma Department of Transportation,,,2027-01-14,advertised,Ravia,Johnston,,odot_award,270014
@@ -65,6 +69,7 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 84,Public works & roads,Bridge and approaches – Toby Keith Expressway (Ota Access),,Oklahoma Department of Transportation,,,2026-12-17,advertised,Oklahoma City,Cleveland,,odot_award,260286
 84,Public works & roads,"Grade, drain, bridge and surface – Tpk",,Oklahoma Department of Transportation,,,2026-12-17,advertised,Oklahoma City,Cleveland,,odot_award,260285
 84,Public works & roads,Bridge and approaches – County Road (Ew-094),"SEWELL BROS., INC.",Oklahoma Department of Transportation,907058.1,,2026-12-07,awarded,Butler,Custer,,odot_award,260290
+84,Commercial building,Overlook Clubhouse,RC CONTRACTORS,OVERLOOK CLUBHOUSE,1500000.0,,2026-11-25,issued,Norman,Cleveland,1111 Oak Tree Ave,city:Norman,PRAD202604375
 84,Public works & roads,Berryhill Waterline Replacement,McGuire Brothers Construction Inc,McGuire Brothers Construction Inc,,,,pending,Tulsa,Tulsa,2599 S 57th W Ave,deq_okr10_pending,OKR1037188
 84,Commercial building,State of Oklahoma OBN,Oklahoma Bureau of Narcotics,Oklahoma Bureau of Narcotics,,,,pending,Oklahoma City,Oklahoma,315 NW Grand Blvd,deq_okr10_pending,OKR1037558
 84,Public works & roads,HEFNER-EASLEY AIRPORT ACCESS ROAD PHASE 2,YOUNG'S LAND MANAGEMENT,YOUNG'S LAND MANAGEMENT,,,,pending,Wagoner,Wagoner,1 MI. EAST OF WAGONER AT H-E AIRPORT,deq_okr10_pending,OKR1038371
@@ -205,25 +210,42 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 84,Public works & roads,Pottawatomie Co RWD No 3 - 12 in Raw Water Line to Dale WTP,M&T Septic & Backhoe Service Inc,M&T Septic & Backhoe Service Inc,,,,pending,Shawnee,Pottawatomie,831 Grand Casino Blvd,deq_okr10_pending,OKR1037301
 83,Public works & roads,Bridge rehabilitation – Sh-22,"B & B CONSTRUCTION SERVICE J.T., INC.",Oklahoma Department of Transportation,669053.68,,2026-12-07,awarded,Tishomingo,Johnston,,odot_award,260292
 83,Public works & roads,"Pedestrian improvements (sidewalks) – City Streets (E. 31St, E. 41St, E. 61St Streets, And South Memorial Driv","R & L Construction, LLC",Oklahoma Department of Transportation,702257.9,,2026-12-07,awarded,Tulsa,Tulsa,,odot_award,260300
+83,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,1250000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602307
+83,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,1250000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602305
+83,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,1250000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602308
+82,Commercial building,13905 S Western Ave,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,13905 S Western Ave,city:Oklahoma City,26TMP-101967
+82,Commercial building,Will Roger's Court,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,1681 Heyman St,city:Oklahoma City,FIRS-2026-00512
+82,Commercial building,Demolition,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,13433 Nw 10Th St,city:Oklahoma City,26TMP-101702
+82,Commercial building,Armacell oil storage room,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,Ok 73099,city:Oklahoma City,BLDC-2026-08362
+82,Commercial building,Removal of Manufactured Home,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,11900 Coyote Creek Rd,city:Oklahoma City,BLDD-2026-08354
+82,Commercial building,Complete West Health & Performance,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,1232 N Sara Rd,city:Oklahoma City,BLDC-2026-08359
+82,Commercial building,3117 Nw 137Th St,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,3117 Nw 137Th St,city:Oklahoma City,26TMP-101929
+82,Commercial building,Equipment Share Wash Bay,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,3108 W Reno Ave,city:Oklahoma City,BLDC-2026-08342
+82,Commercial building,Pappadeaux - Supplemental Permit,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,13600 Memorial Park Dr,city:Oklahoma City,BLDC-2026-08364
+82,Commercial building,Chipotle 178 TI,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,3632 Nw 178Th St,city:Oklahoma City,BLDC-2026-08360
+82,Commercial building,26-104 Culvers,,,,,2026-12-09,applied,Oklahoma City,Oklahoma,5101 N May Ave,city:Oklahoma City,26TMP-101685
 82,Commercial building,DA 2909 S Harvey Ave.,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,2909 S Harvey Ave,city:Oklahoma City,BLDD-2026-08319
-82,Commercial building,THP_Suite 202,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08330
+82,Commercial building,THP_Suite 202,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 202",city:Oklahoma City,BLDC-2026-08330
+82,Commercial building,Hampel Oil,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,8001 Pole Rd,city:Oklahoma City,FIRS-2026-00511
 82,Commercial building,Cam Cabin Suite A,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"3934 Nw 36Th St, A",city:Oklahoma City,BLDC-2026-08318
 82,Commercial building,We Host Alliance PV Install (3/4),,,,,2026-12-08,applied,Oklahoma City,Oklahoma,1645 Nw 4Th St,city:Oklahoma City,BLDC-2026-08335
 82,Commercial building,12101 Holland St,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,12101 Holland St,city:Oklahoma City,26TMP-101396
-82,Commercial building,THP_Suite 104,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08327
+82,Commercial building,THP_Suite 104,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 104",city:Oklahoma City,BLDC-2026-08327
 82,Commercial building,Garage Demo,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,2615 Nw 27Th St,city:Oklahoma City,BLDD-2026-08332
-82,Commercial building,THP_Suite 301,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08328
-82,Commercial building,THP_Suite 102,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08325
-82,Commercial building,THP_Suite 103,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08326
+82,Commercial building,THP_Suite 301,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 301",city:Oklahoma City,BLDC-2026-08328
+82,Commercial building,THP_Suite 102,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 102",city:Oklahoma City,BLDC-2026-08325
+82,Commercial building,THP_Suite 103,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 103",city:Oklahoma City,BLDC-2026-08326
 82,Commercial building,THCH New Office,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,1 Nw 102Nd St,city:Oklahoma City,26TMP-073044
-82,Commercial building,THP_Suite 101,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08324
+82,Commercial building,THP_Suite 101,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 101",city:Oklahoma City,BLDC-2026-08324
 82,Commercial building,GolfTRK Edmond OK,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,16000 Ironstone Pl,city:Oklahoma City,26TMP-101393
 82,Commercial building,Suite B,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"1639 Nw 5Th St, Suite B",city:Oklahoma City,BLDC-2026-08322
 82,Commercial building,We Host Alliance PV Install (2/4),,,,,2026-12-08,applied,Oklahoma City,Oklahoma,1645 Nw 4Th St,city:Oklahoma City,BLDC-2026-08334
 82,Commercial building,Suite C,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"1639 Nw 5Th St, Suite C",city:Oklahoma City,BLDC-2026-08323
 82,Commercial building,Zumiez,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"1901 Nw Expressway, Suite 2090",city:Oklahoma City,BLDC-2026-08337
-82,Commercial building,THP_Suite 201,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08329
-82,Commercial building,THP_Suite 203,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08331
+82,Commercial building,2501 W Memorial Rd,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,2501 W Memorial Rd,city:Oklahoma City,26TMP-101653
+82,Commercial building,Spiral Staircase Installation,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,11 Ne 3Rd St,city:Oklahoma City,BLDC-2026-08341
+82,Commercial building,THP_Suite 201,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 201",city:Oklahoma City,BLDC-2026-08329
+82,Commercial building,THP_Suite 203,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,"4516 Grant Blvd, Suite 203",city:Oklahoma City,BLDC-2026-08331
 82,Commercial building,We Host Alliance PV Install (4/4),,,,,2026-12-08,applied,Oklahoma City,Oklahoma,1645 Nw 4Th St,city:Oklahoma City,BLDC-2026-08336
 82,Multifamily & subdivisions,Texas Roadhouse Cooler Addition,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,6200 Sw 3Rd St,city:Oklahoma City,FIRS-2026-00510
 82,Commercial building,14901 N Rockwell Ave,,,,,2026-12-08,applied,Oklahoma City,Oklahoma,14901 N Rockwell Ave,city:Oklahoma City,26TMP-101367
@@ -255,70 +277,54 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Commercial building,3538 SW 37th Demo,,,,,2026-12-04,applied,Oklahoma City,Oklahoma,3538 Sw 37Th St,city:Oklahoma City,26TMP-100615
 82,Commercial building,SUPPLEMENT TO BLDC-2026-05095 Building 16,,,,,2026-12-04,applied,Oklahoma City,Oklahoma,6000 N Shartel Ave,city:Oklahoma City,BLDC-2026-08268
 82,Commercial building,TNC HQ,,,,,2026-12-04,applied,Oklahoma City,Oklahoma,12 Ne 8Th St,city:Oklahoma City,BLDC-2026-08277
-82,Commercial building,Sam's Club 8117 Fuel Canopy,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,1900 W Memorial Rd,city:Oklahoma City,BLDC-2026-08264
-82,Commercial building,Supplement to BLDC-2026-04118 Suite 360 (East High Bay),,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"7725 W Reno Ave, Suite 360",city:Oklahoma City,BLDC-2026-08240
-82,Commercial building,Chage of Use,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"601 N Mustang Rd, B",city:Oklahoma City,BLDC-2026-08265
-82,Commercial building,Northrup Grumman Sentinel Lab,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,6421 S Air Depot Blvd,city:Oklahoma City,FIRS-2026-00506
-82,Commercial building,Supplement to BLDC-2025-04388 LAND OF CARS,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,2815 N May Ave,city:Oklahoma City,BLDC-2026-08254
-82,Commercial building,Shelton gardens,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,4020 S Douglas Ave,city:Oklahoma City,BLDC-2026-08253
-82,Commercial building,Remington Park - 2nd Floor Casino Renovations,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,1 Remington Pl,city:Oklahoma City,BLDC-2026-08266
-82,Commercial building,10940 NW Expressway SUITE A,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"10940 Nw Expressway, Suite A",city:Oklahoma City,BLDC-2026-08252
-82,Commercial building,10940 NW Expressway SUITE C,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"10940 Nw Expressway, Suite C",city:Oklahoma City,BLDC-2026-08262
-82,Commercial building,10940 NW Expressway SUITE B,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"10940 Nw Expressway, Suite B",city:Oklahoma City,BLDC-2026-08261
-82,Commercial building,Mobile Home,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,4309 Se 59Th St,city:Oklahoma City,26TMP-100262
-82,Commercial building,7725 W Reno Building 1 and EHB Suite 360,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,7725 W Reno Ave,city:Oklahoma City,BLDC-2026-08239
-82,Commercial building,5100 Brookline Suite 900,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,"5100 N Brookline Ave, 900",city:Oklahoma City,BLDC-2026-08218
-82,Commercial building,"5700 N Portland Ave, Suite 100",,,,,2026-12-02,applied,Oklahoma City,Oklahoma,"5700 N Portland Ave, Suite 100",city:Oklahoma City,BLDC-2026-08223
-82,Commercial building,Vincit HQ - Tenant Improvement,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,"13 Nw 13Th St, Tenant B",city:Oklahoma City,BLDC-2026-08231
-82,Commercial building,OKL01955 - AT&T Generator Replacement,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,1603 Se 22Nd St,city:Oklahoma City,BLDC-2026-08232
-82,Commercial building,BancFirst Tower,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,100 N Broadway Ave,city:Oklahoma City,FIRS-2026-00505
-82,Commercial building,FAITH BIBLE CHURCH NORTH OKC RENOVATION,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,3201 Quail Springs Pkwy,city:Oklahoma City,BLDC-2026-08215
-82,Commercial building,100 x 100 Metal Building,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,2624 W Reno Ave,city:Oklahoma City,BLDC-2026-08224
-82,Commercial building,501 nw 30th TI,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,501 Nw 30Th St,city:Oklahoma City,BLDC-2026-08237
-82,Commercial building,4316 youngs blvd,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,4316 S Youngs Blvd,city:Oklahoma City,BLDC-2026-08212
-82,Commercial building,26-699,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,200 S May Ave,city:Oklahoma City,BLDD-2026-08211
-82,Commercial building,Outdoor Walk In,,,,,2026-12-02,applied,Oklahoma City,Oklahoma,1100 N Walker Ave,city:Oklahoma City,BLDC-2026-08234
-81,Commercial building,1522 N Rockwell Ave,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,1522 N Rockwell Ave,city:Oklahoma City,25TMP-028371
-81,Commercial building,Big Ink LLC,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"4836 Nw 23Rd St, Suite D",city:Oklahoma City,BLDC-2026-08181
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 417",city:Oklahoma City,BLDC-2026-08178
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 421",city:Oklahoma City,BLDC-2026-08184
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 331",city:Oklahoma City,BLDC-2026-08203
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 524",city:Oklahoma City,BLDC-2026-08188
-81,Commercial building,15120 Traditions_Suite A,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,15120 Traditions Blvd,city:Oklahoma City,BLDC-2026-08207
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 423",city:Oklahoma City,BLDC-2026-08185
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 336",city:Oklahoma City,BLDC-2026-08201
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 530",city:Oklahoma City,BLDC-2026-08192
-81,Commercial building,1307 N Meridian - Laundry Mat,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,1307 N Meridian Ave,city:Oklahoma City,BLDC-2026-08161
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 334",city:Oklahoma City,BLDC-2026-08200
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 337",city:Oklahoma City,BLDC-2026-08193
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 333",city:Oklahoma City,BLDC-2026-08195
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 335",city:Oklahoma City,BLDC-2026-08196
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 338",city:Oklahoma City,BLDC-2026-08198
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 528",city:Oklahoma City,BLDC-2026-08191
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 325",city:Oklahoma City,BLDC-2026-08204
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 339",city:Oklahoma City,BLDC-2026-08194
-81,Commercial building,8904 Silver Hill Dr,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,8904 Silver Hill Dr,city:Oklahoma City,BLDC-2026-08190
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 340",city:Oklahoma City,BLDC-2026-08199
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 526",city:Oklahoma City,BLDC-2026-08189
-81,Commercial building,World of Smoke & Vape,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,4440 Nw Expressway,city:Oklahoma City,26TMP-099718
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 329",city:Oklahoma City,BLDC-2026-08202
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit Cp 205/207",city:Oklahoma City,BLDC-2026-08176
-81,Commercial building,MB-1473,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,8161 S Midwest Blvd,city:Oklahoma City,26TMP-098270
-81,Commercial building,15120 Traditions,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,15120 Traditions Blvd,city:Oklahoma City,BLDC-2026-08206
-81,Commercial building,1307 N Meridian - Bldg Demo,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,1307 N Meridian Ave,city:Oklahoma City,26TMP-093967
-81,Commercial building,"MERCY -McAULEY BEHAVIORAL HEALTH CLINIC AND INFUSION CLINIC RENOVATION OKLAHOMA CITY, OKLAHOMA",,,,,2026-12-01,applied,Oklahoma City,Oklahoma,4205 Mcauley Blvd,city:Oklahoma City,BLDC-2026-08187
-81,Commercial building,2215 Bar,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,2215 Nw 39Th St,city:Oklahoma City,BLDC-2026-08197
-81,Commercial building,15120 Traditions_Suite B,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,15120 Traditions Blvd,city:Oklahoma City,BLDC-2026-08208
-81,Commercial building,SA.Studio Tenant Improvements,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"6225 N Classen Blvd, Suite 150",city:Oklahoma City,BLDC-2026-08173
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit Cp 210/212",city:Oklahoma City,BLDC-2026-08175
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 419",city:Oklahoma City,BLDC-2026-08182
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-01,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 327",city:Oklahoma City,BLDC-2026-08205
+81,Commercial building,Sam's Club 8117 Fuel Canopy,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,1900 W Memorial Rd,city:Oklahoma City,BLDC-2026-08264
+81,Commercial building,Supplement to BLDC-2026-04118 Suite 360 (East High Bay),,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"7725 W Reno Ave, Suite 360",city:Oklahoma City,BLDC-2026-08240
+81,Commercial building,Chage of Use,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"601 N Mustang Rd, B",city:Oklahoma City,BLDC-2026-08265
+81,Commercial building,Northrup Grumman Sentinel Lab,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,6421 S Air Depot Blvd,city:Oklahoma City,FIRS-2026-00506
+81,Commercial building,Supplement to BLDC-2025-04388 LAND OF CARS,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,2815 N May Ave,city:Oklahoma City,BLDC-2026-08254
+81,Commercial building,Shelton gardens,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,4020 S Douglas Ave,city:Oklahoma City,BLDC-2026-08253
+81,Commercial building,Remington Park - 2nd Floor Casino Renovations,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,1 Remington Pl,city:Oklahoma City,BLDC-2026-08266
+81,Commercial building,10940 NW Expressway SUITE A,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"10940 Nw Expressway, Suite A",city:Oklahoma City,BLDC-2026-08252
+81,Commercial building,10940 NW Expressway SUITE C,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"10940 Nw Expressway, Suite C",city:Oklahoma City,BLDC-2026-08262
+81,Commercial building,10940 NW Expressway SUITE B,,,,,2026-12-03,applied,Oklahoma City,Oklahoma,"10940 Nw Expressway, Suite B",city:Oklahoma City,BLDC-2026-08261
+81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602318
+81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602315
+81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602319
+81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602321
+81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602313
+81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602320
+81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602317
 80,Public works & roads,Pedestrian improvements (sidewalk) – City Street (North Macarthur Boulevard/ Nw Expressway),Wyatt Contracting,Oklahoma Department of Transportation,420592.25,,2026-12-07,awarded,Warr Acres,Oklahoma,,odot_award,260295
-79,Commercial building,OKC NATIONAL MEMORIAL MUSEUM,,,,,2026-12-02,issued,Oklahoma City,Oklahoma,620 N Harvey Ave,city:Oklahoma City,ELVI-2026-01358
-79,Commercial building,26-099 City House,,,,,2026-12-02,issued,Oklahoma City,Oklahoma,1512 N Mckinley Ave,city:Oklahoma City,BLDD-2026-08229
+80,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,650000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602311
+79,Commercial building,November 2026 Residential Activity – 4500 Las Colinas Ln,LANDMARK FINE HOMES LP,,560000.0,,2026-11-19,issued,Norman,Cleveland,4500 Las Colinas Ln,city:Norman,PRSF202605147
+79,Commercial building,36Th North Apartments,BG ROOFING & CONST LLC,36TH NORTH APARTMENTS,750000.0,,2026-11-04,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRNR202602310
+79,Commercial building,November 2026 Residential Activity – 1943 Burning Tree,BIRD DOG CONSTRUCTION,,845000.0,,2026-11-02,issued,Norman,Cleveland,1943 Burning Tree,city:Norman,PRSF202604764
 78,Public works & roads,"Grade, drain and surface – County Roads (Ns 2520/Ew 0940)",Wyatt Contracting,Oklahoma Department of Transportation,240260.24,,2026-12-07,awarded,American Horse Lake,Blaine,,odot_award,260306
-78,Commercial building,3109 S Broadway Ave,,,,,2026-12-01,issued,Oklahoma City,Oklahoma,3109 S Broadway Ave,city:Oklahoma City,BLDD-2026-08174
+77,Commercial building,November 2026 Residential Activity – 1104 Black Mesa Dr,IDEAL HOMES OF NORMAN LP,,385460.0,,2026-11-20,issued,Norman,Cleveland,1104 Black Mesa Dr,city:Norman,PRSF202604893
+77,Commercial building,November 2026 Residential Activity – 1107 Carolyn Ridge Ct,IDEAL HOMES OF NORMAN LP,,355460.0,,2026-11-20,issued,Norman,Cleveland,1107 Carolyn Ridge Ct,city:Norman,PRSF202604902
+77,Multifamily & subdivisions,New Single Family Dwelling – 4001 48Th Ave Ne,JLAKER HOMES LLC,,500000.0,,2026-11-09,issued,Norman,Cleveland,4001 48Th Ave Ne,city:Norman,PRSF202604573
 76,Public works & roads,Bridge repair – City Street (North 129Th West Avenue),"B & B CONSTRUCTION SERVICE J.T., INC.",Oklahoma Department of Transportation,178448.0,,2026-12-07,awarded,Sand Springs,Tulsa,,odot_award,260314
+76,Commercial building,November 2026 Residential Activity – 1111 Black Mesa Dr,IDEAL HOMES OF NORMAN LP,,345000.0,,2026-11-25,issued,Norman,Cleveland,1111 Black Mesa Dr,city:Norman,PRSF202605263
+76,Commercial building,November 2026 Residential Activity – 1103 Carolyn Ridge Ct,IDEAL HOMES OF NORMAN LP,,328000.0,,2026-11-25,issued,Norman,Cleveland,1103 Carolyn Ridge Ct,city:Norman,PRSF202605261
+76,Commercial building,November 2026 Residential Activity – 1017 Black Mesa Dr,IDEAL HOMES OF NORMAN LP,,344000.0,,2026-11-25,issued,Norman,Cleveland,1017 Black Mesa Dr,city:Norman,PRSF202605266
+76,Commercial building,November 2026 Residential Activity – 1100 Black Mesa Dr,IDEAL HOMES OF NORMAN LP,,299180.0,,2026-11-20,issued,Norman,Cleveland,1100 Black Mesa Dr,city:Norman,PRSF202605115
+76,Commercial building,November 2026 Residential Activity – 1023 Carolyn Ridge Ct,IDEAL HOMES OF NORMAN LP,,309540.0,,2026-11-20,issued,Norman,Cleveland,1023 Carolyn Ridge Ct,city:Norman,PRSF202605096
+76,Commercial building,November 2026 Residential Activity – 9615 Moa Cir S,MCLAIN PROPERTIES LLC,,414050.0,,2026-11-16,issued,Norman,Cleveland,9615 Moa Cir S,city:Norman,PRSF202605051
+76,Commercial building,November 2026 Residential Activity – 125 W Himes St,PATRIOT CUSTOM HOMES,,350000.0,,2026-11-09,issued,Norman,Cleveland,125 W Himes St,city:Norman,PRSF202604677
+75,Commercial building,November 2026 Residential Activity – 3509 Lyric St,R & R HOMES LLC,,254000.0,,2026-11-30,issued,Norman,Cleveland,3509 Lyric St,city:Norman,PRSF202605231
+75,Commercial building,November 2026 Residential Activity – 2042 Shadow St,R & R HOMES LLC,,254000.0,,2026-11-30,issued,Norman,Cleveland,2042 Shadow St,city:Norman,PRSF202605235
+75,Commercial building,Branch Towers Vi - Verizon,B-C WALKER INC,BRANCH TOWERS VI - VERIZON,275000.0,,2026-11-30,issued,Norman,Cleveland,3022 Classen Blvd,city:Norman,PRNR202604915
+75,Commercial building,November 2026 Residential Activity – 2041 Fountain St,R & R HOMES LLC,,254000.0,,2026-11-30,issued,Norman,Cleveland,2041 Fountain St,city:Norman,PRSF202605239
+75,Commercial building,November 2026 Residential Activity – 1022 Black Mesa Dr,IDEAL HOMES OF NORMAN LP,,256000.0,,2026-11-25,issued,Norman,Cleveland,1022 Black Mesa Dr,city:Norman,PRSF202605259
+75,Multifamily & subdivisions,New Two Family – 2909 Galapagos Dr,COLONY FINE HOMES,,334541.0,,2026-11-06,issued,Norman,Cleveland,2909 Galapagos Dr,city:Norman,PRDU202604882
+75,Multifamily & subdivisions,New Two Family – 2901 Galapagos Dr,COLONY FINE HOMES,,334541.0,,2026-11-06,issued,Norman,Cleveland,2901 Galapagos Dr,city:Norman,PRDU202604874
+74,Multifamily & subdivisions,New Single Family Dwelling – 2021 Jackson Dr,SHERIDAN HOMES LLC,,250740.0,,2026-11-10,issued,Norman,Cleveland,2021 Jackson Dr,city:Norman,PRSF202604583
+74,Multifamily & subdivisions,New Single Family Dwelling – 2017 Jackson Dr,SHERIDAN HOMES LLC,,245560.0,,2026-11-10,issued,Norman,Cleveland,2017 Jackson Dr,city:Norman,PRSF202604586
+73,Commercial building,November 2026 Residential Activity – 1550 48Th Ave Se,JEFF WITT WITT CONSTRUCTION INC,,193000.0,,2026-11-24,issued,Norman,Cleveland,1550 48Th Ave Se,city:Norman,PRSF202604975
+73,Commercial building,November 2026 Residential Activity – 3912 Alta Vista Dr,IDEAL HOMES OF NORMAN LP,,222740.0,,2026-11-09,issued,Norman,Cleveland,3912 Alta Vista Dr,city:Norman,PRSF202605011
+73,Multifamily & subdivisions,New Two Family – 1349 Tortoise Wood Rd,COLONY FINE HOMES,,234541.0,,2026-11-06,issued,Norman,Cleveland,1349 Tortoise Wood Rd,city:Norman,PRDU202604871
+72,Multifamily & subdivisions,Accessory Structure – 1300 Steamboat Way,DAVID BORNE / MDM CONTRACTING LLC,,175000.0,,2026-11-09,issued,Norman,Cleveland,1300 Steamboat Way,city:Norman,PRAB202604647
+72,Commercial building,Cook Feed & Outdoor,COOK FEED & OUTDOOR,COOK FEED & OUTDOOR,200000.0,,2026-11-02,issued,Norman,Cleveland,3200 Market Pl,city:Norman,PRAD202604689
 72,Energy & industrial,Greenheck Tulsa North,Greenheck Group,Greenheck Group,,,,pending,Owasso,Tulsa,7120 E. 76th Street North,deq_okr10_pending,OKR1038334
 72,Energy & industrial,Webber Falls Tainter Gate Replacement and Repair,"McMillen, Inc","McMillen, Inc",,,,pending,Webbers Falls,Muskogee,14300 S Power House Rd,deq_okr10_pending,OKR1038422
 72,Energy & industrial,Catalina Business Park,VTRN Construction,VTRN Construction,,,,pending,Edmond,Oklahoma,.2 miles South of E Waterloo and West of N Coltrane,deq_okr10_pending,OKR1038337
@@ -328,6 +334,9 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 72,Energy & industrial,Warner to Illinois River Transmission Line,Oklahoma Gas and Electric Company,Oklahoma Gas and Electric Company,,,,pending,Warner,Muskogee,Warner to Webbers Falls,deq_okr10_pending,OKR1038060
 72,Energy & industrial,Pratt & Whitney Oklahoma City Sustainment Center P&W OCSC,GreenShade Trees LLC,GreenShade Trees LLC,,,,pending,Oklahoma City,Oklahoma,8200 S Air Depot Blvd,deq_okr10_pending,OKR1036996
 72,Energy & industrial,Frontier Substation and Power Plant,Evolve Energy LLC,Evolve Energy LLC,,,,pending,Oklahoma City,Oklahoma,2300 South Council Rd,deq_okr10_pending,OKR1037661
+70,Commercial building,Norman Regional Health Foundation,"JOINER, JACK",NORMAN REGIONAL HEALTH FOUNDATION,125000.0,,2026-11-09,issued,Norman,Cleveland,3300 Healthplex Pkwy,city:Norman,PRAD202604953
+69,Commercial building,Norman Parks And Recreation,UNIVERSITY OF OKLAHOMA AMERICAN,NORMAN PARKS AND RECREATION,75000.0,,2026-11-20,issued,Norman,Cleveland,2501 Jenkins Ave,city:Norman,PRAB202605105
+69,Commercial building,Imhoff Apartments - Pool House,SHREVE LAND CONSTRUCTORS LLC,IMHOFF APARTMENTS - POOL HOUSE,100000.0,,2026-11-09,issued,Norman,Cleveland,1711 E Imhoff Rd,city:Norman,PRNR202601367
 66,Other,Amethyst Angelfish,Coulter Heavy Contractors LLC,Coulter Heavy Contractors LLC,,,,pending,Tulsa,Tulsa,5103 West 46th Street,deq_okr10_pending,OKR1037182
 66,Other,AEP Comanche CCGT,"Overland Contracting, Inc","Overland Contracting, Inc",,,,pending,Lawton,Comanche,6601 SE 60th Street,deq_okr10_pending,OKR1038429
 66,Other,1224 Clover Circle,SKH Capital LLC,SKH Capital LLC,,,,pending,Blanchard,Mcclain,1224 Clover Circle,deq_okr10_pending,OKR1037332
@@ -359,6 +368,10 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 66,Other,House Of Healing,Rigid Building Group,Rigid Building Group,,,,pending,El Reno,Canadian,7300 Britton Rd NE,deq_okr10_pending,OKR1038380
 66,Other,Millhub Development Early Site Package,Elite Star Construction,Elite Star Construction,,,,pending,Chickasha,Grady,North of Airport Road on Stanley Levine Drive,deq_okr10_pending,OKR1038324
 66,Other,Garvin Casino Too Expansion,Dustin Harris,Dustin Harris,,,,pending,Garvin,Garvin,10545 OK-37,deq_okr10_pending,OKR1038224
+64,Commercial building,Kaison Infusion Center,BRADY'S PROPERTIES,KAISON INFUSION CENTER,5000.0,,2026-11-25,issued,Norman,Cleveland,1308 N Interstate Dr,city:Norman,PRAD202604592
+64,Commercial building,Scott Family Properties - Tenant,CHARLES BODIKER ARCHITECTURAL,SCOTT FAMILY PROPERTIES - TENANT,20000.0,,2026-11-19,issued,Norman,Cleveland,2179 Industrial Blvd,city:Norman,PRAD202604967
+64,Single-family residential,New Single Family Dwelling – 2510 Brixton Dr,BYRD BUILDING- LORI RUSSELL,,2300000.0,,2026-11-18,issued,Norman,Cleveland,2510 Brixton Dr,city:Norman,PRSF202604550
+63,Commercial building,Brookhaven Office Park,TWIN OAKS DEVELOPMENT LLC,BROOKHAVEN OFFICE PARK,25000.0,,2026-11-10,issued,Norman,Cleveland,2240 36Th Ave Nw,city:Norman,PRAD202604963
 63,Single-family residential,Battiste Project,Brady Built Homes,Brady Built Homes,,,,pending,Edmond,Oklahoma,1700 Cambria Drive,deq_okr10_pending,OKR1038204
 63,Single-family residential,Esperanza Gardens - Seven Oaks Dev,Seven Oaks Development LLC,Seven Oaks Development LLC,,,,pending,Oklahoma City,Oklahoma,Along the north RW of NW 150th St,deq_okr10_pending,OKR1037157
 63,Single-family residential,The Eddie,The Eddie Building LLC,The Eddie Building LLC,,,,pending,Oklahoma City,Oklahoma,1111 Classen Drive,deq_okr10_pending,OKR1037146
@@ -369,4 +382,27 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 63,Single-family residential,TASM Expansion,Tulsa Air and Space Museum,Tulsa Air and Space Museum,,,,pending,Tulsa,Tulsa,3624 North 74th East Ave.,deq_okr10_pending,OKR1038427
 63,Single-family residential,kardokus residence,Katherine Custom Homes LLC,Katherine Custom Homes LLC,,,,pending,Norman,Cleveland,841 36th st,deq_okr10_pending,OKR1038207
 63,Single-family residential,Sierra Villas - Lennar Homes,"Lennar Homes of Oklahoma, LLC","Lennar Homes of Oklahoma, LLC",,,,pending,Nicoma Park,Oklahoma,2601 N Westminster Rd. Blk 1 lt 1-4; Blk 2 lt 1-27 Blk 3 lt,deq_okr10_pending,OKR1038375
-57,Single-family residential,WILLIAMS RESIDENCE,,,,,2026-12-01,issued,Oklahoma City,Oklahoma,14925 Gaillardia Ln,city:Oklahoma City,ELVI-2026-01351
+56,Single-family residential,Demolition – 812 W Comanche St,K&M DIRT SERVICES LLC DBA K&M WRECKING,,,,2026-11-17,issued,Norman,Cleveland,812 W Comanche St,city:Norman,PRDE202604957
+56,Single-family residential,Demolition – 12251 Gander Ln,DUST BOWL DISPOSAL CO LLC,,,,2026-11-17,issued,Norman,Cleveland,12251 Gander Ln,city:Norman,PRDE202605107
+56,Single-family residential,Demolition – 14105 E Deer Creek Rd,M & M WRECKING INC.,,,,2026-11-10,issued,Norman,Cleveland,14105 E Deer Creek Rd,city:Norman,PRDE202605049
+55,Single-family residential,Demolition – 142 Page St,OKIE DEMOLITION AND ROLLOFFS,,,,2026-11-02,issued,Norman,Cleveland,142 Page St,city:Norman,PRDE202604778
+51,Single-family residential,Addition / Alteration – 443 Chautauqua Ave,SWIFTCO DEVELOPMENT,,150000.0,,2026-11-19,issued,Norman,Cleveland,443 Chautauqua Ave,city:Norman,PRAD202604951
+50,Single-family residential,Repair – 520 Rosewood Dr,MILLENNIUM ROOFING AND CONSTRUCTION LLC,,195316.0,,2026-11-03,issued,Norman,Cleveland,520 Rosewood Dr,city:Norman,PRDB202605034
+48,Single-family residential,Pool – 3431 Blackbird Ln,AQUATIC DESIGNS POOL & SPA,,75000.0,,2026-11-30,issued,Norman,Cleveland,3431 Blackbird Ln,city:Norman,PRPO202605315
+48,Single-family residential,Pool – 1627 Hawthorne Ct,ROSE HILL BUILDERS,,105000.0,,2026-11-12,issued,Norman,Cleveland,1627 Hawthorne Ct,city:Norman,PRPO202605037
+48,Single-family residential,Pool – 4201 Shoreline Cir,TROPHY ELECTRIC,,100000.0,,2026-11-09,issued,Norman,Cleveland,4201 Shoreline Cir,city:Norman,PRPO202605022
+47,Single-family residential,Pool – 2100 Quail Creek Dr,SKYRIDGE HOMES INC,,80000.0,,2026-11-06,issued,Norman,Cleveland,2100 Quail Creek Dr,city:Norman,PRPO202605002
+46,Single-family residential,Addition / Alteration – 2421 S Berry Rd,VBD OUTDOOR LIVING,,80000.0,,2026-11-05,issued,Norman,Cleveland,2421 S Berry Rd,city:Norman,PRAD202604936
+44,Single-family residential,Pool – 3100 Trails Ct,MH POOLS LLC,,47700.0,,2026-11-09,issued,Norman,Cleveland,3100 Trails Ct,city:Norman,PRPO202605038
+43,Single-family residential,Accessory Structure – 2524 Osborne Dr,LIZETH MORENO,,10000.0,,2026-11-23,issued,Norman,Cleveland,2524 Osborne Dr,city:Norman,PRAB202604986
+43,Single-family residential,Accessory Structure – 535 Highland Hills Cir,DOUG ROGERS,,10000.0,,2026-11-19,issued,Norman,Cleveland,535 Highland Hills Cir,city:Norman,PRAB202602436
+43,Single-family residential,Storm Shelter – 700 48Th Ave Nw,GROUND ZERO SHELTERS,,3995.0,,2026-11-19,issued,Norman,Cleveland,700 48Th Ave Nw,city:Norman,PRSS202605247
+42,Single-family residential,Storm Shelter – 12 Rustic Hills,GROUND ZERO SHELTERS,,4895.0,,2026-11-12,issued,Norman,Cleveland,12 Rustic Hills,city:Norman,PRSS202605140
+42,Single-family residential,Addition / Alteration – 2805 Village Lake Dr,OASIS OUTDOOR LIVING CONSTRUCTION,,15000.0,,2026-11-10,issued,Norman,Cleveland,2805 Village Lake Dr,city:Norman,PRAD202605043
+42,Single-family residential,Accessory Structure – 4300 Pudner Dr,TEXWIN,,16044.0,,2026-11-06,issued,Norman,Cleveland,4300 Pudner Dr,city:Norman,PRAB202604931
+42,Single-family residential,Accessory Structure – 1001 Brookside Dr,JOHN TOAL,,2800.0,,2026-11-06,issued,Norman,Cleveland,1001 Brookside Dr,city:Norman,PRAB202605005
+41,Single-family residential,Accessory Structure – 3826 Bellwood Dr,TUFF SHED INC,,15040.1,,2026-11-05,issued,Norman,Cleveland,3826 Bellwood Dr,city:Norman,PRAB202604982
+41,Single-family residential,Addition / Alteration – 4520 E Franklin Rd,CALLAHAN STEEL BUILDINGS,,15000.0,,2026-11-05,issued,Norman,Cleveland,4520 E Franklin Rd,city:Norman,PRAD202604342
+41,Single-family residential,Storm Shelter – 505 Fenwick Ct,STORM SAFE SHELTERS,,5000.0,,2026-11-04,issued,Norman,Cleveland,505 Fenwick Ct,city:Norman,PRSS202604878
+41,Single-family residential,Accessory Structure – 312 Horizon View Ct,PALMER TODD SMITH,,1500.0,,2026-11-04,issued,Norman,Cleveland,312 Horizon View Ct,city:Norman,PRAB202604898
+41,Single-family residential,Storm Shelter – 4351 Pleasant Hill Ln,GROUND ZERO SHELTERS,,3295.0,,2026-11-02,issued,Norman,Cleveland,4351 Pleasant Hill Ln,city:Norman,PRSS202604996

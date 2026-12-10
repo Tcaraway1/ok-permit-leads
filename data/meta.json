@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-08",
- "since": "2025-06-08",
+ "run_at": "2026-12-10",
+ "since": "2025-06-10",
  "sources": {
   "DEQ construction stormwater (OKR10)": {
    "count": 3544,
@@ -12,7 +12,7 @@
    ]
   },
   "ODOT contract awards": {
-   "count": 533,
+   "count": 527,
    "ok": true,
    "log": [
     "  odot 26061101: 11 advertised, 11 bid, 9 awarded (PDF total $55,675,831.48)",
@@ -28,29 +28,29 @@
     "  odot 26111201: 11 advertised, 11 bid, 11 awarded (PDF total $41,584,419.33)",
     "  odot 26111901: 11 advertised, 11 bid, 10 awarded (PDF total $41,758,495.91)",
     "  odot 26121701: 4 advertised, 0 bid, 0 awarded",
-    "  odot 27011401: 26 advertised, 0 bid, 0 awarded",
-    "  odot 27012101: 20 advertised, 0 bid, 0 awarded"
+    "  odot 27011401: 22 advertised, 0 bid, 0 awarded",
+    "  odot 27012101: 18 advertised, 0 bid, 0 awarded"
    ]
   },
   "Oklahoma City permits (Accela search)": {
-   "count": 148,
+   "count": 163,
    "ok": true,
    "log": [
-    "  okc Building - Commercial: 141 rows over 13 page(s) (site says 128)",
-    "  okc Building - Demolish-Remove: 8 rows over 1 page(s) (site says 8)",
+    "  okc Building - Commercial: 153 rows over 14 page(s) (site says 139)",
+    "  okc Building - Demolish-Remove: 10 rows over 1 page(s) (site says 10)",
     "  okc Pool - Commercial: 0 rows over 1 page(s)",
     "  okc Elevator - Install: 2 rows over 1 page(s) (site says 2)",
-    "  okc Fire Suppression: 10 rows over 1 page(s) (site says 10)"
+    "  okc Fire Suppression: 14 rows over 2 page(s) (site says 12)"
    ]
   },
   "Norman monthly permit reports": {
-   "count": 178,
+   "count": 157,
    "ok": true,
    "log": [
-    "  norman September 2026 residential: 89",
-    "  norman September 2026 non-residential: 10",
     "  norman October 2026 residential: 72",
-    "  norman October 2026 non-residential: 7"
+    "  norman October 2026 non-residential: 7",
+    "  norman November 2026 residential: 67",
+    "  norman November 2026 non-residential: 11"
    ]
   },
   "Other city permit feeds": {
@@ -60,8 +60,8 @@
   }
  },
  "totals": {
-  "projects": 6554,
-  "contractors": 2999,
-  "new_7d": 371
+  "projects": 6646,
+  "contractors": 3031,
+  "new_7d": 407
  }
 }
