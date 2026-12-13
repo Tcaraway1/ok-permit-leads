@@ -196,6 +196,7 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Commercial building,River,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,9951 N Eastern Ave,city:Oklahoma City,BLDC-2026-08416
 82,Commercial building,2nd floor remodel,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,6000 N Shartel Ave,city:Oklahoma City,BLDC-2026-08415
 82,Commercial building,THP_Suite 102,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08411
+82,Commercial building,417 Sw 5Th St,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,417 Sw 5Th St,city:Oklahoma City,BLDC-2026-08418
 82,Commercial building,Sisu Youth Services,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,2129 Nw 30Th St,city:Oklahoma City,BLDC-2026-08408
 82,Commercial building,SAIA LTL Freight - OKC,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,2501 Se 15Th St,city:Oklahoma City,26TMP-102298
 82,Commercial building,THP_Suite 101,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,4516 Grant Blvd,city:Oklahoma City,BLDC-2026-08410
@@ -283,8 +284,7 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Commercial building,Booker T Washington Park,,,,,2026-12-07,applied,Oklahoma City,Oklahoma,200 N High Ave,city:Oklahoma City,26TMP-101034
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-07,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 330",city:Oklahoma City,BLDC-2026-08307
 82,Commercial building,Planet Fitness - Oklahoma,,,,,2026-12-07,applied,Oklahoma City,Oklahoma,Ok 73119,city:Oklahoma City,26TMP-101045
-82,Commercial building,Supplement to BLDC-2026-07479 Building 1 Interior Build-Out Amendment 2,,,,,2026-12-06,applied,Oklahoma City,Oklahoma,7725 W Reno Ave,city:Oklahoma City,BLDC-2026-08286
-81,Commercial building,HB Salon,,,,,2026-12-05,applied,Oklahoma City,Oklahoma,14901 N Rockwell Ave,city:Oklahoma City,BLDC-2026-08281
+81,Commercial building,Supplement to BLDC-2026-07479 Building 1 Interior Build-Out Amendment 2,,,,,2026-12-06,applied,Oklahoma City,Oklahoma,7725 W Reno Ave,city:Oklahoma City,BLDC-2026-08286
 81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602318
 81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602315
 81,Multifamily & subdivisions,New Multi-Unit Residential – 2815 36Th Ave Nw,BG ROOFING & CONST LLC,,800000.0,,2026-11-23,issued,Norman,Cleveland,2815 36Th Ave Nw,city:Norman,PRMU202602319
