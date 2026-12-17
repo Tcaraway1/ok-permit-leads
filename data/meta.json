@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-16",
- "since": "2025-06-16",
+ "run_at": "2026-12-17",
+ "since": "2025-06-17",
  "sources": {
   "DEQ construction stormwater (OKR10)": {
    "count": 738,
@@ -12,7 +12,7 @@
    ]
   },
   "ODOT contract awards": {
-   "count": 539,
+   "count": 536,
    "ok": true,
    "log": [
     "  odot 26070901: 9 advertised, 9 bid, 9 awarded (PDF total $110,791,010.22)",
@@ -25,22 +25,22 @@
     "  odot 26102201: 15 advertised, 13 bid, 15 awarded (PDF total $80,178,005.05)",
     "  odot 26111201: 11 advertised, 11 bid, 11 awarded (PDF total $41,584,419.33)",
     "  odot 26111901: 11 advertised, 11 bid, 10 awarded (PDF total $41,758,495.91)",
-    "  odot 26121701: 4 advertised, 0 bid, 0 awarded",
+    "  odot 26121701: 4 advertised, 4 bid, 0 awarded",
     "  odot 27011401: 22 advertised, 0 bid, 0 awarded",
     "  odot 27012101: 17 advertised, 0 bid, 0 awarded",
-    "  odot 27021101: 23 advertised, 0 bid, 0 awarded",
+    "  odot 27021101: 20 advertised, 0 bid, 0 awarded",
     "  odot 27021801: 5 advertised, 0 bid, 0 awarded"
    ]
   },
   "Oklahoma City permits (Accela search)": {
-   "count": 162,
+   "count": 168,
    "ok": true,
    "log": [
-    "  okc Building - Commercial: 141 rows over 13 page(s) (site says 128)",
-    "  okc Building - Demolish-Remove: 9 rows over 1 page(s) (site says 9)",
+    "  okc Building - Commercial: 143 rows over 13 page(s) (site says 130)",
+    "  okc Building - Demolish-Remove: 8 rows over 1 page(s) (site says 8)",
     "  okc Pool - Commercial: 0 rows over 1 page(s)",
     "  okc Elevator - Install: 2 rows over 1 page(s) (site says 2)",
-    "  okc Fire Suppression: 26 rows over 3 page(s) (site says 23)"
+    "  okc Fire Suppression: 31 rows over 3 page(s) (site says 28)"
    ]
   },
   "Norman monthly permit reports": {
@@ -60,8 +60,8 @@
   }
  },
  "totals": {
-  "projects": 6835,
-  "contractors": 3057,
-  "new_7d": 281
+  "projects": 6849,
+  "contractors": 3058,
+  "new_7d": 295
  }
 }
