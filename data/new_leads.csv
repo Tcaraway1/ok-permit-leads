@@ -24,6 +24,10 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 84,Public works & roads,Pavement rehabilitation (asphalt) – I-44,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Tulsa,Tulsa,,odot_award,270074
 84,Public works & roads,Pedestrian improvements (sidewalks) – Sh-51/Us-69,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Wagoner,Wagoner,,odot_award,260264
 84,Public works & roads,Resurface (asphalt) – Us-60,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Arnett,Ellis,,odot_award,270053
+82,Commercial building,W&W | AFCO Steel Office,,,,,2026-12-21,applied,Oklahoma City,Oklahoma,1600 W Reno Ave,city:Oklahoma City,BLDC-2026-08569
+82,Commercial building,12312 St Andrews Dr,,,,,2026-12-21,applied,Oklahoma City,Oklahoma,12312 St Andrews Dr,city:Oklahoma City,BLDC-2026-08565
+82,Commercial building,"4440 Nw Expressway, Suite D",,,,,2026-12-21,applied,Oklahoma City,Oklahoma,"4440 Nw Expressway, Suite D",city:Oklahoma City,BLDC-2026-08572
+82,Commercial building,LM 14301 S Rockwell,,,,,2026-12-21,applied,Oklahoma City,Oklahoma,14301 S Rockwell Ave,city:Oklahoma City,BLDD-2026-08577
 82,Commercial building,Coach Store @ Penn Square,,,,,2026-12-19,applied,Oklahoma City,Oklahoma,1901 Nw Expressway,city:Oklahoma City,FIRS-2026-00535
 82,Commercial building,Prostate Centers USA of OKC,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,3505 Nw 56Th St,city:Oklahoma City,FIRS-2026-00534
 82,Commercial building,2909 Paseo,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,2909 Paseo,city:Oklahoma City,26TMP-103969
@@ -57,35 +61,34 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Multifamily & subdivisions,Portland Park Apartments,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,3149 N Portland Ave,city:Oklahoma City,FIRS-2026-00526
 82,Commercial building,121 E. Sheridan 2nd & 3rd Floor Ren,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,121 E Sheridan Ave,city:Oklahoma City,FIRS-2026-00521
 82,Commercial building,Compa el Cabezon,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,6027 S Pennsylvania Ave,city:Oklahoma City,FIRS-2026-00520
-82,Commercial building,West Haven Flats - Bldg 3,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,6401 Shiloh Blvd,city:Oklahoma City,FIRS-2026-00519
+82,Commercial building,West Haven Flats - Bldg 3,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"6401 Shiloh Blvd, Bldg 3",city:Oklahoma City,FIRS-2026-00519
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 471",city:Oklahoma City,BLDC-2026-08483
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 467",city:Oklahoma City,BLDC-2026-08486
-82,Commercial building,West Haven Flats - Bldg 2,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,6401 Shiloh Blvd,city:Oklahoma City,FIRS-2026-00518
 82,Commercial building,1244 Sw 28Th St,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,1244 Sw 28Th St,city:Oklahoma City,26TMP-103255
 82,Commercial building,Rouge Studio,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,2151 Nw 50Th St,city:Oklahoma City,26TMP-103220
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 473",city:Oklahoma City,BLDC-2026-08484
-82,Commercial building,West Haven Flats - Bldg 1,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,6401 Shiloh Blvd,city:Oklahoma City,FIRS-2026-00517
 82,Commercial building,GolfTRK Edmond OK,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,16000 Ironstone Pl,city:Oklahoma City,BLDC-2026-08536
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 463",city:Oklahoma City,BLDC-2026-08489
 82,Commercial building,OKL01254 Crown Heights,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,3704 N Walker Ave,city:Oklahoma City,BLDC-2026-08492
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 465",city:Oklahoma City,BLDC-2026-08491
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 469",city:Oklahoma City,BLDC-2026-08488
-82,Commercial building,Alliant Oklahoma City Expansion,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3000 W Memorial Rd,city:Oklahoma City,26TMP-102972
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 532",city:Oklahoma City,BLDC-2026-08456
-82,Commercial building,Spencer Fane,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"211 N Robinson Ave, 1700N",city:Oklahoma City,BLDC-2026-08450
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 427",city:Oklahoma City,BLDC-2026-08452
-82,Commercial building,World of Smoke & Vape,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"4440 Nw Expressway, Unit C",city:Oklahoma City,BLDC-2026-08435
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 536",city:Oklahoma City,BLDC-2026-08469
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 534",city:Oklahoma City,BLDC-2026-08468
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 425",city:Oklahoma City,BLDC-2026-08440
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 538",city:Oklahoma City,BLDC-2026-08470
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 429",city:Oklahoma City,BLDC-2026-08453
-82,Commercial building,11645 S Western TI,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"11645 S Western Ave, 11645",city:Oklahoma City,BLDC-2026-08426
-82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 431",city:Oklahoma City,BLDC-2026-08454
-81,Commercial building,417 Sw 5Th St,,,,,2026-12-11,applied,Oklahoma City,Oklahoma,417 Sw 5Th St,city:Oklahoma City,BLDC-2026-08418
+81,Commercial building,Alliant Oklahoma City Expansion,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3000 W Memorial Rd,city:Oklahoma City,26TMP-102972
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 532",city:Oklahoma City,BLDC-2026-08456
+81,Commercial building,Spencer Fane,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"211 N Robinson Ave, 1700N",city:Oklahoma City,BLDC-2026-08450
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 427",city:Oklahoma City,BLDC-2026-08452
+81,Commercial building,World of Smoke & Vape,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"4440 Nw Expressway, Unit C",city:Oklahoma City,BLDC-2026-08435
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 536",city:Oklahoma City,BLDC-2026-08469
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 534",city:Oklahoma City,BLDC-2026-08468
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 425",city:Oklahoma City,BLDC-2026-08440
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 538",city:Oklahoma City,BLDC-2026-08470
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 429",city:Oklahoma City,BLDC-2026-08453
+81,Commercial building,11645 S Western TI,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"11645 S Western Ave, 11645",city:Oklahoma City,BLDC-2026-08426
+81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 431",city:Oklahoma City,BLDC-2026-08454
 81,Commercial building,Booker T Washington Park,,,,,2026-12-07,applied,Oklahoma City,Oklahoma,200 N High Ave,city:Oklahoma City,BLDC-2026-08549
 79,Commercial building,904 NW 22 Garage Demolition,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,904 Nw 22Nd St,city:Oklahoma City,BLDD-2026-08495
 79,Commercial building,2000 N Classen Suite 070,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,"2000 N Classen Blvd, Suite N070",city:Oklahoma City,FIRS-2026-00529
+79,Commercial building,West Haven Flats - Bldg 2,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,"6401 Shiloh Blvd, Bldg 2",city:Oklahoma City,FIRS-2026-00518
+79,Commercial building,West Haven Flats - Bldg 1,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,"6401 Shiloh Blvd, Bldg 1",city:Oklahoma City,FIRS-2026-00517
 79,Commercial building,VILLA TERESA SCHOOL,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,1216 Classen Dr,city:Oklahoma City,ELVI-2026-01389
 79,Commercial building,Northrup Grumman,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,6421 S Air Depot Blvd,city:Oklahoma City,FIRS-2026-00516
 70,Energy & industrial,SMT OKC VII LLC - BESS-3A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08538
@@ -110,13 +113,13 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 70,Energy & industrial,SMT OKC III LLC - BESS-3A,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08478
 70,Energy & industrial,SMT OKC III LLC - BESS-4A,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08480
 70,Energy & industrial,SMT OKC III LLC - BESS-2A,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08475
-70,Energy & industrial,SMT OKC II LLC - BESS-4A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08451
-70,Energy & industrial,SMT OKC II LLC - BESS-1A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08441
-70,Energy & industrial,SMT OKC II LLC - BESS-1B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08442
-70,Energy & industrial,SMT OKC II LLC - BESS-3A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08448
-70,Energy & industrial,SMT OKC II LLC - BESS-3B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08449
-70,Energy & industrial,SMT OKC II LLC - BESS-2B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08446
-70,Energy & industrial,SMT OKC II LLC - BESS-2A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08444
+69,Energy & industrial,SMT OKC II LLC - BESS-4A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08451
+69,Energy & industrial,SMT OKC II LLC - BESS-1A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08441
+69,Energy & industrial,SMT OKC II LLC - BESS-1B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08442
+69,Energy & industrial,SMT OKC II LLC - BESS-3A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08448
+69,Energy & industrial,SMT OKC II LLC - BESS-3B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08449
+69,Energy & industrial,SMT OKC II LLC - BESS-2B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08446
+69,Energy & industrial,SMT OKC II LLC - BESS-2A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08444
 61,Single-family residential,New Residence - Garage,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,16313 Ne 192Nd St,city:Oklahoma City,FIRS-2026-00533
 61,Single-family residential,New Residence - Cabana,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,16313 Ne 192Nd St,city:Oklahoma City,FIRS-2026-00532
 61,Single-family residential,New Residence,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,16313 Ne 192Nd St,city:Oklahoma City,26TMP-103563
