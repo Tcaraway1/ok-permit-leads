@@ -1,37 +1,27 @@
 score,category,name,contractor,owner,value,acres,date,stage,city,county,address,source,source_id
-84,Public works & roads,ODOT contract 270067,,Oklahoma Department of Transportation,,,2027-02-18,advertised,,,,odot_award,270067
-84,Public works & roads,ODOT contract 270066,,Oklahoma Department of Transportation,,,2027-02-18,advertised,,,,odot_award,270066
-84,Public works & roads,Bridge rehabilitation,,Oklahoma Department of Transportation,,,2027-02-18,advertised,,,,odot_award,270065
-84,Public works & roads,ODOT contract 270063,,Oklahoma Department of Transportation,,,2027-02-18,advertised,,Canadian,,odot_award,270063
-84,Public works & roads,Bridge and approaches – Toby Keith Expressway Turnpike (Ota Access),,Oklahoma Department of Transportation,,,2027-02-18,advertised,Oklahoma City,Cleveland,,odot_award,270025
-84,Public works & roads,Resurface (asphalt) – Us-81,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Duncan,Stephens,,odot_award,270062
-84,Public works & roads,"Grade, drain and surface – City Street (Lindsey Street)",,Oklahoma Department of Transportation,,,2027-02-11,advertised,Norman,Cleveland,,odot_award,270070
-84,Public works & roads,"Pittsburg""resurface (asphalt) – Us-69B",,Oklahoma Department of Transportation,,,2027-02-11,advertised,,Pittsburg,,odot_award,270061
-84,Public works & roads,"Grade,drain,bridge & surface – I-35",,Oklahoma Department of Transportation,,,2027-02-11,advertised,,Oklahoma,,odot_award,270059
-84,Public works & roads,Resurface (asphalt) – Sh-58,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Canton,Blaine,,odot_award,270068
-84,Public works & roads,Resurface (asphalt) – Sh-2,,Oklahoma Department of Transportation,,,2027-02-11,advertised,,Latimer,,odot_award,270056
-84,Public works & roads,Bridge and approaches – County Road (Ns 336),,Oklahoma Department of Transportation,,,2027-02-11,advertised,Sulphur,Murray,,odot_award,270072
-84,Public works & roads,Intersection improvements – City Street (Sw 29Th Street),,Oklahoma Department of Transportation,,,2027-02-11,advertised,Oklahoma City,Oklahoma,,odot_award,260313
-84,Public works & roads,Bridge and approaches – County Road (Ew 141),,Oklahoma Department of Transportation,,,2027-02-11,advertised,Cement,Caddo,,odot_award,250120
-84,Public works & roads,Resurface (asphalt) – Us-77,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Purcell,Mcclain,,odot_award,270058
-84,Public works & roads,Intersection modification – Sh-53,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Ardmore,Carter,,odot_award,270069
-84,Public works & roads,"Grade, drain, surface, and bridge – County Road (Ns 3100 / Longview Rd)",,Oklahoma Department of Transportation,,,2027-02-11,advertised,Ratliff City,Carter,,odot_award,250122
-84,Public works & roads,Resurface (utbwc) – Us-283,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Blair,Jackson,,odot_award,270054
-84,Public works & roads,Safety improvement – County Wide,,Oklahoma Department of Transportation,,,2027-02-11,advertised,,,,odot_award,270060
-84,Public works & roads,Resurface (asphalt) – Us-70,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Ringling,Jefferson,,odot_award,270055
-84,Public works & roads,Resurface (asphalt - hot in place recycle) – Us-283,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Arnett,Ellis,,odot_award,270051
-84,Public works & roads,Resurface (asphalt) – Us-60,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Arnett,Ellis,,odot_award,270052
-84,Public works & roads,Pavement rehabilitation (asphalt) – I-44,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Tulsa,Tulsa,,odot_award,270074
-84,Public works & roads,Pedestrian improvements (sidewalks) – Sh-51/Us-69,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Wagoner,Wagoner,,odot_award,260264
-84,Public works & roads,Resurface (asphalt) – Us-60,,Oklahoma Department of Transportation,,,2027-02-11,advertised,Arnett,Ellis,,odot_award,270053
+82,Commercial building,Pack Smashers,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,3200 E Memorial Rd,city:Oklahoma City,BLDC-2026-08658
+82,Commercial building,Aleen Contracting Office Building,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,5408 N Bryant Ave,city:Oklahoma City,FIRS-2026-00541
+82,Commercial building,26-736,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,604 Nw 43Rd St,city:Oklahoma City,BLDD-2026-08655
+82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 462",city:Oklahoma City,BLDC-2026-08653
+82,Commercial building,26-752,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,12333 Spring Meadows Rd,city:Oklahoma City,BLDD-2026-08656
+82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 454",city:Oklahoma City,BLDC-2026-08648
 82,Commercial building,WRWA Restroom Renovations,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,7100 Terminal Dr,city:Oklahoma City,FIRS-2026-00540
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 452",city:Oklahoma City,BLDC-2026-08639
 82,Multifamily & subdivisions,M4-NY020 MAPS Youth Center - Phase 2,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,6440 S Santa Fe Ave,city:Oklahoma City,BLDC-2026-08635
+82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 464",city:Oklahoma City,BLDC-2026-08654
+82,Commercial building,26-804,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,1736 Nw 17Th St,city:Oklahoma City,BLDD-2026-08652
+82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 456",city:Oklahoma City,BLDC-2026-08649
+82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 458",city:Oklahoma City,BLDC-2026-08650
+82,Commercial building,Plaza Banks,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,1644 Nw 15Th St,city:Oklahoma City,BLDC-2026-08659
+82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 460",city:Oklahoma City,BLDC-2026-08651
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 448",city:Oklahoma City,BLDC-2026-08637
+82,Commercial building,SAIA Freight - OKC,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,2501 Se 15Th St,city:Oklahoma City,BLDC-2026-08657
 82,Commercial building,Plaza Banks,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,1644 Nw 15Th St,city:Oklahoma City,26TMP-105005
+82,Commercial building,Klein Office,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,7225 N Classen Blvd,city:Oklahoma City,FIRS-2026-00543
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 450",city:Oklahoma City,BLDC-2026-08638
 82,Commercial building,Southern Tire Mart at Pilot,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,410 S Morgan Rd,city:Oklahoma City,BLDC-2026-08630
 82,Commercial building,1414 Sw 119Th St,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,1414 Sw 119Th St,city:Oklahoma City,26TMP-105001
+82,Commercial building,New Ghar Resturant,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,1201 Nw 178Th St,city:Oklahoma City,FIRS-2026-00542
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-22,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 446",city:Oklahoma City,BLDC-2026-08627
 82,Commercial building,The Henry,,,,,2026-12-22,applied,Oklahoma City,Oklahoma,5825 Nw Grand Blvd,city:Oklahoma City,26TMP-103489
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-22,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 459",city:Oklahoma City,BLDC-2026-08604
@@ -82,42 +72,15 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Commercial building,Paseo Grill Kitchen,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,2909 Paseo,city:Oklahoma City,BLDC-2026-08552
 82,Commercial building,DEMO STORAGE BLDG,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,2109 Sw 35Th St,city:Oklahoma City,BLDD-2026-08551
 82,Commercial building,4440 Nw Expressway,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,4440 Nw Expressway,city:Oklahoma City,26TMP-104141
-82,Commercial building,GolfTRK Edmond OK,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,16000 Ironstone Pl,city:Oklahoma City,26TMP-103724
-82,Commercial building,Aseda African market,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,8960 S Western Ave,city:Oklahoma City,BLDC-2026-08546
-82,Commercial building,Cannon Law,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,601 E Britton Rd,city:Oklahoma City,BLDC-2026-08532
-82,Commercial building,Supplement to BLDC-2026-01167 2804.1011 Riot Door Special,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,1801 Belle Isle Blvd,city:Oklahoma City,BLDC-2026-08534
-81,Commercial building,SOFTBALL HALL OF FAME INDOOR PRACTICE FACILITY,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,2701 Ne 50Th St,city:Oklahoma City,FIRS-2026-00528
-81,Commercial building,Community Hospital,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,9800 Broadway Extension,city:Oklahoma City,FIRS-2026-00523
+81,Commercial building,GolfTRK Edmond OK,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,16000 Ironstone Pl,city:Oklahoma City,26TMP-103724
+81,Commercial building,Aseda African market,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,8960 S Western Ave,city:Oklahoma City,BLDC-2026-08546
+81,Commercial building,Cannon Law,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,601 E Britton Rd,city:Oklahoma City,BLDC-2026-08532
+81,Commercial building,Supplement to BLDC-2026-01167 2804.1011 Riot Door Special,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,1801 Belle Isle Blvd,city:Oklahoma City,BLDC-2026-08534
 81,Commercial building,Rose Hill Building-Shell Fire Sprinker,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,300 N Automall Ave,city:Oklahoma City,FIRS-2026-00530
-81,Commercial building,Community Hospital,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,9800 Broadway Extension,city:Oklahoma City,FIRS-2026-00525
 81,Commercial building,Cherry Event Center LLC,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,7113 Harrison Blvd,city:Oklahoma City,26TMP-103561
-81,Commercial building,7-11 41414,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,4700 N Western Ave,city:Oklahoma City,BLDC-2026-08511
-81,Commercial building,LM 14301 S Rockwell,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,14301 S Rockwell Ave,city:Oklahoma City,26TMP-103352
 81,Commercial building,Supplement to BLDC-2026-04496 3983 Walmart Neighborhood Market,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,1104 S Mustang Rd,city:Oklahoma City,BLDC-2026-08514
 81,Commercial building,Alliant Oklahoma City Expansion,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,"3000 W Memorial Rd, 212",city:Oklahoma City,BLDC-2026-08515
-81,Commercial building,Compa el Cabezon,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,6027 S Pennsylvania Ave,city:Oklahoma City,FIRS-2026-00520
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 471",city:Oklahoma City,BLDC-2026-08483
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 467",city:Oklahoma City,BLDC-2026-08486
-81,Commercial building,1244 Sw 28Th St,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,1244 Sw 28Th St,city:Oklahoma City,26TMP-103255
-81,Commercial building,Rouge Studio,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,2151 Nw 50Th St,city:Oklahoma City,26TMP-103220
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 473",city:Oklahoma City,BLDC-2026-08484
 81,Commercial building,GolfTRK Edmond OK,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,16000 Ironstone Pl,city:Oklahoma City,BLDC-2026-08536
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 463",city:Oklahoma City,BLDC-2026-08489
-81,Commercial building,OKL01254 Crown Heights,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,3704 N Walker Ave,city:Oklahoma City,BLDC-2026-08492
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 465",city:Oklahoma City,BLDC-2026-08491
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 469",city:Oklahoma City,BLDC-2026-08488
-81,Commercial building,Alliant Oklahoma City Expansion,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3000 W Memorial Rd,city:Oklahoma City,26TMP-102972
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 532",city:Oklahoma City,BLDC-2026-08456
-81,Commercial building,Spencer Fane,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"211 N Robinson Ave, 1700N",city:Oklahoma City,BLDC-2026-08450
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 427",city:Oklahoma City,BLDC-2026-08452
-81,Commercial building,World of Smoke & Vape,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"4440 Nw Expressway, Unit C",city:Oklahoma City,BLDC-2026-08435
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 536",city:Oklahoma City,BLDC-2026-08469
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 534",city:Oklahoma City,BLDC-2026-08468
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 425",city:Oklahoma City,BLDC-2026-08440
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 538",city:Oklahoma City,BLDC-2026-08470
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 429",city:Oklahoma City,BLDC-2026-08453
-81,Commercial building,11645 S Western TI,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"11645 S Western Ave, 11645",city:Oklahoma City,BLDC-2026-08426
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 431",city:Oklahoma City,BLDC-2026-08454
 81,Commercial building,Booker T Washington Park,,,,,2026-12-07,applied,Oklahoma City,Oklahoma,200 N High Ave,city:Oklahoma City,BLDC-2026-08549
 79,Commercial building,Booker T Washington Park,Downey Contracting LLC,Downey Contracting LLC,,,2026-12-21,active,Oklahoma City,Oklahoma,200 N High,deq_okr10,OKR1038488
 79,Commercial building,Lucky Star Casino,Nabholz Construction Corporation,Nabholz Construction Corporation,,,2026-12-21,active,Elk City,Beckham,327 Eastern Ave,deq_okr10,OKR1038489
@@ -128,30 +91,16 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 79,Commercial building,Saint Francis Muskogee Employee Lot,GSE Construction Inc,GSE Construction Inc,,,2026-12-18,active,Muskogee,Muskogee,SE Corner of S 36th St and Denver St,deq_okr10,OKR1038478
 79,Public works & roads,OTA JP 37100 18 19 57,TJ Campbell Construction,TJ Campbell Construction,,,2026-12-18,active,Norman,Cleveland,.4 mi south of Indian Hills and .1 mi west of NW 60th Ave NW,deq_okr10,OKR1038474
 79,Commercial building,Pryor Public Schools 7th and 8th Grade Center,Crossland Construction Company Inc,Crossland Construction Company Inc,,,2026-12-18,active,Pryor,Mayes,1100 SE 9th Street,deq_okr10,OKR1038484
-79,Multifamily & subdivisions,Cedar Ridge at Morgan Creek Section 5 - Remaining Lots,CR5 Development LLC,CR5 Development LLC,,,2026-12-17,active,Oklahoma City,Canadian,9325 9333 SW 36th St 3705 3709 Bluff Oak Dr 9305 9308 9309,deq_okr10,OKR1038487
-79,Commercial building,DEMO HOUSE,,,,,2026-12-17,issued,Oklahoma City,Oklahoma,1606 Ne 16Th Ter,city:Oklahoma City,BLDD-2026-08541
-78,Commercial building,Community Hospital,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,9800 Broadway Extension,city:Oklahoma City,FIRS-2026-00524
-78,Commercial building,25-098,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,421 W Hill St,city:Oklahoma City,BLDD-2026-08502
-78,Commercial building,WRWA Walkway Mech Rooms,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,7100 Terminal Dr,city:Oklahoma City,FIRS-2026-00522
-78,Commercial building,904 NW 22 Garage Demolition,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,904 Nw 22Nd St,city:Oklahoma City,BLDD-2026-08495
-78,Commercial building,2000 N Classen Suite 070,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,"2000 N Classen Blvd, Suite N070",city:Oklahoma City,FIRS-2026-00529
+78,Multifamily & subdivisions,Cedar Ridge at Morgan Creek Section 5 - Remaining Lots,CR5 Development LLC,CR5 Development LLC,,,2026-12-17,active,Oklahoma City,Canadian,9325 9333 SW 36th St 3705 3709 Bluff Oak Dr 9305 9308 9309,deq_okr10,OKR1038487
+78,Commercial building,DEMO HOUSE,,,,,2026-12-17,issued,Oklahoma City,Oklahoma,1606 Ne 16Th Ter,city:Oklahoma City,BLDD-2026-08541
 78,Commercial building,Kremlin Public Schools Exterior Improvements,Henson Construction,Henson Construction,,,2026-12-16,active,Kremlin,Garfield,705 Fifth,deq_okr10,OKR1038470
-78,Commercial building,Demolition,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,13433 Nw 10Th St,city:Oklahoma City,BLDD-2026-08503
-78,Commercial building,Walmart Neighborhood Market,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,1104 S Mustang Rd,city:Oklahoma City,FIRS-2026-00527
-78,Multifamily & subdivisions,Portland Park Apartments,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,3149 N Portland Ave,city:Oklahoma City,FIRS-2026-00526
 78,Commercial building,Faith Bible Church Parking Lot Expansion,T Scott Construction LLC,T Scott Construction LLC,,,2026-12-16,active,Edmond,Oklahoma,600 N Coltrane Rd,deq_okr10,OKR1038479
-78,Commercial building,121 E. Sheridan 2nd & 3rd Floor Ren,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,121 E Sheridan Ave,city:Oklahoma City,FIRS-2026-00521
 78,Public works & roads,"790 - Cheyenne Ave, 13th St to 1st St",Becco Contractors Inc,Becco Contractors Inc,,,2026-12-16,active,Tulsa,Tulsa,"Cheyenne Ave, 13th St to 1st St",deq_okr10,OKR1038481
-78,Commercial building,West Haven Flats - Bldg 3,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,"6401 Shiloh Blvd, Bldg 3",city:Oklahoma City,FIRS-2026-00519
-78,Commercial building,West Haven Flats - Bldg 2,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,"6401 Shiloh Blvd, Bldg 2",city:Oklahoma City,FIRS-2026-00518
 78,Commercial building,Autozone 11124,"Summit General Contractors, Inc.","Summit General Contractors, Inc.",,,2026-12-15,active,Tecumseh,Pottawatomie,708 N Broadway Street,deq_okr10,OKR1038465
 78,Public works & roads,ODOT JP 33967 04,"Robinson Construction, LLC","Robinson Construction, LLC",,,2026-12-15,active,Pettit,Cherokee,"S 510 Rd (Lakewood Rd) from S Indian Rd, SE near Pettit",deq_okr10,OKR1038469
-78,Commercial building,West Haven Flats - Bldg 1,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,"6401 Shiloh Blvd, Bldg 1",city:Oklahoma City,FIRS-2026-00517
 78,Commercial building,Bixby Mini Storage,Barefoot Land Co.,Barefoot Land Co.,,,2026-12-15,active,Bixby,Tulsa,"Lot 1, Block 3 of Parke 126 addition to Bixby",deq_okr10,OKR1038466
 78,Public works & roads,ODOT JP 24145 07,"CASWELL CONTRACTING, INC.","CASWELL CONTRACTING, INC.",,,2026-12-15,active,Weatherford,Custer,SH-54 from EW097 to EW092,deq_okr10,OKR1038473
 78,Commercial building,Cavenders,"Whitco PGP Properties C, Ltd.","Whitco PGP Properties C, Ltd.",,,2026-12-15,active,Oklahoma City,Oklahoma,14201 N. Portland Ave.,deq_okr10,OKR1038467
-78,Commercial building,VILLA TERESA SCHOOL,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,1216 Classen Dr,city:Oklahoma City,ELVI-2026-01389
-78,Commercial building,Northrup Grumman,,,,,2026-12-15,issued,Oklahoma City,Oklahoma,6421 S Air Depot Blvd,city:Oklahoma City,FIRS-2026-00516
 78,Commercial building,Liberty Parking Lot,LiquidPower Specialty Products Inc.,LiquidPower Specialty Products Inc.,,,2026-12-14,active,Chickasha,Grady,2500 Old US Hwy 62 W,deq_okr10,OKR1038472
 78,Commercial building,Western Farmers Electrical Cooperation-Hugo Site,Fagen Inc,Fagen Inc,,,2026-12-14,active,Fort Towson,Choctaw,972 North 4340 Road,deq_okr10,OKR1038462
 78,Commercial building,Convenience Store,McReynolds Sand and Gravel,McReynolds Sand and Gravel,,,2026-12-08,active,Kingston,Marshall,710 U.S 70,deq_okr10,OKR1038464
@@ -168,9 +117,9 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 78,Commercial building,Halliburton DMC - Vector Project,WW Builders Inc.,WW Builders Inc.,,,2026-12-03,active,Duncan,Stephens,100 E. Halliburton Blvd,deq_okr10,OKR1038448
 78,Multifamily & subdivisions,Hickory Hills Estates,"Site Solutions, LLC","Site Solutions, LLC",,,2026-12-03,active,Sapulpa,Creek,770 Hickory Hill Rd.,deq_okr10,OKR1038435
 78,Public works & roads,Seminole Municipal Airport,W.L. Mcnatt & Company,W.L. Mcnatt & Company,,,2026-12-03,active,Seminole,Seminole,12021 OK-99,deq_okr10,OKR1038443
-78,Commercial building,Track Expansion SWPPP,"OWN, Inc.","OWN, Inc.",,,2026-12-02,active,Tulsa,Tulsa,5307 E Pine Street,deq_okr10,OKR1038418
-78,Multifamily & subdivisions,Kyle Isbell,Kyle Isbell,Kyle Isbell,,,2026-12-02,active,Harrah,Oklahoma,.1 mi south of NE 10 St west of S Harrah Rd,deq_okr10,OKR1038390
-78,Commercial building,Project Clydesdale On-Call,JE Dunn Construction,JE Dunn Construction,,,2026-12-02,active,Tulsa,Tulsa,4576 E 66th St N,deq_okr10,OKR1038450
+77,Commercial building,Track Expansion SWPPP,"OWN, Inc.","OWN, Inc.",,,2026-12-02,active,Tulsa,Tulsa,5307 E Pine Street,deq_okr10,OKR1038418
+77,Multifamily & subdivisions,Kyle Isbell,Kyle Isbell,Kyle Isbell,,,2026-12-02,active,Harrah,Oklahoma,.1 mi south of NE 10 St west of S Harrah Rd,deq_okr10,OKR1038390
+77,Commercial building,Project Clydesdale On-Call,JE Dunn Construction,JE Dunn Construction,,,2026-12-02,active,Tulsa,Tulsa,4576 E 66th St N,deq_okr10,OKR1038450
 77,Public works & roads,"Fiber Placement - AT&T Project A05EW88, 26OK20",Southwestern Bell Telephone Co. dba AT&T Oklahoma,Southwestern Bell Telephone Co. dba AT&T Oklahoma,,,2026-12-01,active,Lawton,Comanche,"Place new fiber communication line along ROW of 90th St,",deq_okr10,OKR1038423
 77,Multifamily & subdivisions,Ironwood - Executive Homes LLC,"Executive Homes, LLC","Executive Homes, LLC",,,2026-12-01,active,Arcadia,Logan,S Westminster Blvd and E Simmons Road-Southeast Corner,deq_okr10,OKR1038441
 77,Commercial building,"PC-1375, West Hefner Road from North Cemetery Road to North Piedmont Road","Schwarz Paving Co., Inc.","Schwarz Paving Co., Inc.",,,2026-12-01,active,Oklahoma City,Canadian,West Hefner Road from North Cemetery Road to North Piedmont,deq_okr10,OKR1038438
@@ -185,12 +134,12 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 77,Public works & roads,Map 53 Waterline Replacement,Mach Energy Services,Mach Energy Services,,,2026-11-20,active,Lawton,Comanche,East of SE 45th St between SE Lee Blvd and SE 47th St,deq_okr10,OKR1038432
 77,Commercial building,Mid-America Park,Hoey Construction Company,Hoey Construction Company,,,2026-11-20,active,Midwest City,Oklahoma,1295 N Midwest Blvd,deq_okr10,OKR1038420
 77,Commercial building,Integris Canadian Valley MOB 2,JE Dunn Construction,JE Dunn Construction,,,2026-11-20,active,Yukon,Canadian,1201 Health Center Pkwy,deq_okr10,OKR1038327
-77,Public works & roads,ODOT JP 24559 05 and ODOT JP 36718 04,"Redlands Contracting, LLC","Redlands Contracting, LLC",,,2026-11-19,active,Mustang,Canadian,Bound roughly by SW59th on the north; Forest Dr on the south,deq_okr10,OKR1038426
-77,Commercial building,Lifted Trucks,"Lifted Trucks, LLC","Lifted Trucks, LLC",,,2026-11-19,active,Yukon,Canadian,9701 NW Expressway,deq_okr10,OKR1038332
-77,Commercial building,McDonalds 035-0476,"McDonalds USA, LLC","McDonalds USA, LLC",,,2026-11-19,active,Broken Arrow,Wagoner,SWC of E Kenosha St and S 241st E Ave,deq_okr10,OKR1038244
-77,Commercial building,Glenpool Vault Storage,James Barnes,James Barnes,,,2026-11-19,active,Glenpool,Creek,16525 S Broadway St,deq_okr10,OKR1038437
-77,Multifamily & subdivisions,Presley Hollow Phase III,"Blue Chip Land Company, LLC","Blue Chip Land Company, LLC",,,2026-11-19,active,Owasso,Tulsa,North of E 76th Street N and East of 145th E Ave,deq_okr10,OKR1038394
-77,Commercial building,Dollar General Store #31113,"4D Construction, LLC","4D Construction, LLC",,,2026-11-19,active,Midwest City,Oklahoma,920 N. Air Depot Blvd.,deq_okr10,OKR1038434
+76,Public works & roads,ODOT JP 24559 05 and ODOT JP 36718 04,"Redlands Contracting, LLC","Redlands Contracting, LLC",,,2026-11-19,active,Mustang,Canadian,Bound roughly by SW59th on the north; Forest Dr on the south,deq_okr10,OKR1038426
+76,Commercial building,Lifted Trucks,"Lifted Trucks, LLC","Lifted Trucks, LLC",,,2026-11-19,active,Yukon,Canadian,9701 NW Expressway,deq_okr10,OKR1038332
+76,Commercial building,McDonalds 035-0476,"McDonalds USA, LLC","McDonalds USA, LLC",,,2026-11-19,active,Broken Arrow,Wagoner,SWC of E Kenosha St and S 241st E Ave,deq_okr10,OKR1038244
+76,Commercial building,Glenpool Vault Storage,James Barnes,James Barnes,,,2026-11-19,active,Glenpool,Creek,16525 S Broadway St,deq_okr10,OKR1038437
+76,Multifamily & subdivisions,Presley Hollow Phase III,"Blue Chip Land Company, LLC","Blue Chip Land Company, LLC",,,2026-11-19,active,Owasso,Tulsa,North of E 76th Street N and East of 145th E Ave,deq_okr10,OKR1038394
+76,Commercial building,Dollar General Store #31113,"4D Construction, LLC","4D Construction, LLC",,,2026-11-19,active,Midwest City,Oklahoma,920 N. Air Depot Blvd.,deq_okr10,OKR1038434
 76,Public works & roads,Kates Farms,Sanchez Developments LLC,Sanchez Developments LLC,,,2026-11-18,active,Guthrie,Logan,6001 N Highway 33,deq_okr10,OKR1038433
 76,Commercial building,USARE Facility Expansion,"USA Rare Earth Magnets, LLC","USA Rare Earth Magnets, LLC",,,2026-11-18,active,Stillwater,Payne,100 W Airport Rd,deq_okr10,OKR1038373
 76,Commercial building,E-Express,Jaime Morales,Jaime Morales,,,2026-11-17,active,Oklahoma City,Oklahoma,3600 S.W. 104th St,deq_okr10,OKR1038421
@@ -225,40 +174,19 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 76,Public works & roads,ODOT JP 38168 04,K and R Builders,K and R Builders,,,2026-11-06,active,Carter,Beckham,EW 118 over Trib of Indian Creek,deq_okr10,OKR1038352
 76,Public works & roads,TUL Taxiway M & K: AIP Project No. 3-40-0099-125-2026,"APAC-Central, Inc.","APAC-Central, Inc.",,,2026-11-06,active,Tulsa,Tulsa,7777 Airport Drive,deq_okr10,OKR1038368
 76,Public works & roads,ODOT JP 31963 04,C3 Construction,C3 Construction,,,2026-11-06,active,Pryor,Mayes,Along US69 Hwy from the SH20 Junction extend N near Pryor,deq_okr10,OKR1038259
-70,Energy & industrial,SMT OKC VII LLC - BESS-3A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08538
-70,Energy & industrial,SMT OKC VII LLC - BESS-4A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08545
-70,Energy & industrial,SMT OKC VII LLC - BESS-2B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08537
-70,Energy & industrial,SMT OKC VII LLC - BESS-1A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08529
-70,Energy & industrial,SMT OKC VII LLC - BESS-3B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08544
-70,Energy & industrial,Holland Warehouse Building B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,12101 Holland St,city:Oklahoma City,BLDC-2026-08528
-70,Energy & industrial,SMT OKC VII LLC - BESS-1B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08530
-70,Energy & industrial,SMT OKC VII LLC - BESS-2A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08531
-69,Energy & industrial,SMT OKC V LLC - BESS-3B,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,5224 Sage Ave,city:Oklahoma City,BLDC-2026-08509
-69,Energy & industrial,SMT OKC V LLC - BESS-1A,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,5224 Sage Ave,city:Oklahoma City,BLDC-2026-08499
-69,Energy & industrial,SMT OKC V LLC - BESS-1B,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,5224 Sage Ave,city:Oklahoma City,BLDC-2026-08501
-69,Energy & industrial,SMT OKC V LLC - BESS-4A,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,5224 Sage Ave,city:Oklahoma City,BLDC-2026-08510
-69,Energy & industrial,SMT OKC V LLC - BESS-2A,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,5224 Sage Ave,city:Oklahoma City,BLDC-2026-08504
-69,Energy & industrial,SMT OKC V LLC - BESS-3A,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,5224 Sage Ave,city:Oklahoma City,BLDC-2026-08508
-69,Energy & industrial,SMT OKC V LLC - BESS-2B,,,,,2026-12-16,applied,Oklahoma City,Oklahoma,5224 Sage Ave,city:Oklahoma City,BLDC-2026-08506
-69,Energy & industrial,SMT OKC III LLC - BESS-1B,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08474
-69,Energy & industrial,SMT OKC III LLC - BESS-1A,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08473
-69,Energy & industrial,SMT OKC III LLC - BESS-3B,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08479
-69,Energy & industrial,SMT OKC III LLC - BESS-2B,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08476
-69,Energy & industrial,SMT OKC III LLC - BESS-3A,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08478
-69,Energy & industrial,SMT OKC III LLC - BESS-4A,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08480
-69,Energy & industrial,SMT OKC III LLC - BESS-2A,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,9350 Nw 122Nd St,city:Oklahoma City,BLDC-2026-08475
-69,Energy & industrial,SMT OKC II LLC - BESS-4A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08451
-69,Energy & industrial,SMT OKC II LLC - BESS-1A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08441
-69,Energy & industrial,SMT OKC II LLC - BESS-1B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08442
-69,Energy & industrial,SMT OKC II LLC - BESS-3A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08448
-69,Energy & industrial,SMT OKC II LLC - BESS-3B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08449
-69,Energy & industrial,SMT OKC II LLC - BESS-2B,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08446
-69,Energy & industrial,SMT OKC II LLC - BESS-2A,,,,,2026-12-14,applied,Oklahoma City,Oklahoma,3525 N Lottie Ave,city:Oklahoma City,BLDC-2026-08444
+69,Energy & industrial,SMT OKC VII LLC - BESS-3A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08538
+69,Energy & industrial,SMT OKC VII LLC - BESS-4A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08545
+69,Energy & industrial,SMT OKC VII LLC - BESS-2B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08537
+69,Energy & industrial,SMT OKC VII LLC - BESS-1A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08529
+69,Energy & industrial,SMT OKC VII LLC - BESS-3B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08544
+69,Energy & industrial,Holland Warehouse Building B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,12101 Holland St,city:Oklahoma City,BLDC-2026-08528
+69,Energy & industrial,SMT OKC VII LLC - BESS-1B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08530
+69,Energy & industrial,SMT OKC VII LLC - BESS-2A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08531
 67,Energy & industrial,Ataraxia 345 kV Transmission Line,AEP Public Service Company Of Oklahoma,AEP Public Service Company Of Oklahoma,,,2026-12-21,active,Sperry,Tulsa,0.3 miles north from intersection of E 76th N and Yale Ave,deq_okr10,OKR1038456
 66,Energy & industrial,Thackerville Substation,Western Farmers Electric Cooperative,Western Farmers Electric Cooperative,,,2026-12-16,active,Thackerville,Love,North of intersection of Nashoba Road and Bellview St,deq_okr10,OKR1038483
 66,Energy & industrial,Harrah Substation Project,Oklahoma Gas and Electric Company,Oklahoma Gas and Electric Company,,,2026-12-15,active,Harrah,Oklahoma,1/8 mile S of 10th St. on Dobbs Rd.,deq_okr10,OKR1038440
 65,Energy & industrial,Webber Falls Tainter Gate Replacement and Repair,"McMillen, Inc","McMillen, Inc",,,2026-11-23,active,Webbers Falls,Muskogee,14300 S Power House Rd,deq_okr10,OKR1038422
-65,Energy & industrial,Murray Services Expansion,DK Overhead Door,DK Overhead Door,,,2026-11-19,active,Hinton,Caddo,3209 N Vernon Ave,deq_okr10,OKR1038419
+64,Energy & industrial,Murray Services Expansion,DK Overhead Door,DK Overhead Door,,,2026-11-19,active,Hinton,Caddo,3209 N Vernon Ave,deq_okr10,OKR1038419
 64,Energy & industrial,Mammoth Plains BESS,Takkion,Takkion,,,2026-11-16,active,Oakwood,Dewey,.2 miles South of E 0710 Rd East of N 2410 Rd,deq_okr10,OKR1038401
 64,Energy & industrial,Catalina Business Park,VTRN Construction,VTRN Construction,,,2026-11-06,active,Edmond,Oklahoma,.2 miles South of E Waterloo and West of N Coltrane,deq_okr10,OKR1038337
 64,Energy & industrial,Clydesdale Substation,Burns & McDonnell Engineering Company Inc.,Burns & McDonnell Engineering Company Inc.,,,2026-11-06,active,Owasso,Tulsa,.4 mi north of E 76th St N and west of N Sheridan,deq_okr10,OKR1038359
@@ -270,8 +198,7 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 58,Single-family residential,Riviera Residential,TAF Construction,TAF Construction,,,2026-12-18,active,Oklahoma City,Oklahoma,Southeast SW 59th and S Santa Fe,deq_okr10,OKR1038460
 58,Other,"Fiber Placement - AT&T Project A05EW89, 26OK18",Southwestern Bell Telephone Co. dba AT&T Oklahoma,Southwestern Bell Telephone Co. dba AT&T Oklahoma,,,2026-11-13,active,Gore,Comanche,Place new fiber communication line along south ROW,deq_okr10,OKR1038369
 58,Other,"Cedar Ridge Granger 250-SC, Broken Arrow OK Stake","Harman Huffman Construction Group, Inc.","Harman Huffman Construction Group, Inc.",,,2026-11-09,active,Broken Arrow,Tulsa,SW Corner of W. Florence St. and South Aspen Ave,deq_okr10,OKR1038366
-57,Single-family residential,PURCELL RESIDENCE,,,,,2026-12-16,issued,Oklahoma City,Oklahoma,11904 Pepper Tree Pl,city:Oklahoma City,ELVI-2026-01395
 57,Single-family residential,"Whispering Bend - D.R. Horton  Texas, Ltd.","D.R. Horton  Texas, Ltd.","D.R. Horton  Texas, Ltd.",,,2026-12-15,active,Oklahoma City,Canadian,NW of the Hefner Road and S County Line Road Intersection,deq_okr10,OKR1038477
 56,Single-family residential,Ferguson House,Kingdom Homes,Kingdom Homes,,,2026-12-01,active,Bixby,Tulsa,6710 E 181st St S,deq_okr10,OKR1038425
-56,Single-family residential,TASM Expansion,Tulsa Air and Space Museum,Tulsa Air and Space Museum,,,2026-11-19,active,Tulsa,Tulsa,3624 North 74th East Ave.,deq_okr10,OKR1038427
+55,Single-family residential,TASM Expansion,Tulsa Air and Space Museum,Tulsa Air and Space Museum,,,2026-11-19,active,Tulsa,Tulsa,3624 North 74th East Ave.,deq_okr10,OKR1038427
 55,Single-family residential,Sierra Villas - Lennar Homes,"Lennar Homes of Oklahoma, LLC","Lennar Homes of Oklahoma, LLC",,,2026-11-13,active,Nicoma Park,Oklahoma,2601 N Westminster Rd. Blk 1 lt 1-4; Blk 2 lt 1-27 Blk 3 lt,deq_okr10,OKR1038375
