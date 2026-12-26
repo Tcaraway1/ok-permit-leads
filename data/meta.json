@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-25",
- "since": "2025-06-25",
+ "run_at": "2026-12-26",
+ "since": "2025-06-26",
  "sources": {
   "DEQ construction stormwater (OKR10)": {
    "count": 3566,
@@ -62,6 +62,6 @@
  "totals": {
   "projects": 7039,
   "contractors": 3069,
-  "new_7d": 190
+  "new_7d": 176
  }
 }

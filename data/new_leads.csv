@@ -62,21 +62,12 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Commercial building,LM 14301 S Rockwell,,,,,2026-12-21,applied,Oklahoma City,Oklahoma,14301 S Rockwell Ave,city:Oklahoma City,BLDD-2026-08577
 82,Commercial building,The Medley Mix Use,,,,,2026-12-21,applied,Oklahoma City,Oklahoma,1 Nw 6Th St,city:Oklahoma City,FIRS-2026-00536
 82,Commercial building,Thunderbird,,,,,2026-12-21,applied,Oklahoma City,Oklahoma,9701 N Kelley Ave,city:Oklahoma City,BLDC-2026-08581
-82,Commercial building,Coach Store @ Penn Square,,,,,2026-12-19,applied,Oklahoma City,Oklahoma,1901 Nw Expressway,city:Oklahoma City,FIRS-2026-00535
+81,Commercial building,Coach Store @ Penn Square,,,,,2026-12-19,applied,Oklahoma City,Oklahoma,1901 Nw Expressway,city:Oklahoma City,FIRS-2026-00535
 81,Commercial building,Prostate Centers USA of OKC,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,3505 Nw 56Th St,city:Oklahoma City,FIRS-2026-00534
-81,Commercial building,2909 Paseo,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,2909 Paseo,city:Oklahoma City,26TMP-103969
 81,Commercial building,Cherry Event Center LLC,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,7113 Harrison Blvd,city:Oklahoma City,BLDC-2026-08559
-81,Commercial building,SAIA LTL Freight - OKC,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,2501 Se 15Th St,city:Oklahoma City,BLDC-2026-08547
 81,Commercial building,W&W | AFCO Steel Office,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,1600 W Reno Ave,city:Oklahoma City,26TMP-104103
-81,Commercial building,OKLAHOMA CITY THUNDER ARENA ESCELATOR 1 WITH 16 FOOT OF TRAVEL,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,"125 W Reno Ave, Bldg Arena",city:Oklahoma City,ELVI-2026-01398
 81,Commercial building,Paseo Grill Kitchen,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,2909 Paseo,city:Oklahoma City,BLDC-2026-08552
-81,Commercial building,DEMO STORAGE BLDG,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,2109 Sw 35Th St,city:Oklahoma City,BLDD-2026-08551
 81,Commercial building,4440 Nw Expressway,,,,,2026-12-18,applied,Oklahoma City,Oklahoma,4440 Nw Expressway,city:Oklahoma City,26TMP-104141
-81,Commercial building,GolfTRK Edmond OK,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,16000 Ironstone Pl,city:Oklahoma City,26TMP-103724
-81,Commercial building,Aseda African market,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,8960 S Western Ave,city:Oklahoma City,BLDC-2026-08546
-81,Commercial building,Supplement to BLDC-2026-01167 2804.1011 Riot Door Special,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,1801 Belle Isle Blvd,city:Oklahoma City,BLDC-2026-08534
-81,Commercial building,GolfTRK Edmond OK,,,,,2026-12-15,applied,Oklahoma City,Oklahoma,16000 Ironstone Pl,city:Oklahoma City,BLDC-2026-08536
-81,Commercial building,Booker T Washington Park,,,,,2026-12-07,applied,Oklahoma City,Oklahoma,200 N High Ave,city:Oklahoma City,BLDC-2026-08549
 79,Commercial building,Booker T Washington Park,Downey Contracting LLC,Downey Contracting LLC,,,2026-12-21,active,Oklahoma City,Oklahoma,200 N High,deq_okr10,OKR1038488
 79,Commercial building,Lucky Star Casino,Nabholz Construction Corporation,Nabholz Construction Corporation,,,2026-12-21,active,Elk City,Beckham,327 Eastern Ave,deq_okr10,OKR1038489
 79,Commercial building,Broken Bow Public Schools - 2025 Elementary School,Brewer Construction Company of Eastern Oklahoma,Brewer Construction Company of Eastern Oklahoma,,,2026-12-21,active,Broken Bow,Mccurtain,.2 mi north of James Butler Dr east of Randy Rutherford Blvd,deq_okr10,OKR1038480
@@ -87,7 +78,6 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 78,Public works & roads,OTA JP 37100 18 19 57,TJ Campbell Construction,TJ Campbell Construction,,,2026-12-18,active,Norman,Cleveland,.4 mi south of Indian Hills and .1 mi west of NW 60th Ave NW,deq_okr10,OKR1038474
 78,Commercial building,Pryor Public Schools 7th and 8th Grade Center,Crossland Construction Company Inc,Crossland Construction Company Inc,,,2026-12-18,active,Pryor,Mayes,1100 SE 9th Street,deq_okr10,OKR1038484
 78,Multifamily & subdivisions,Cedar Ridge at Morgan Creek Section 5 - Remaining Lots,CR5 Development LLC,CR5 Development LLC,,,2026-12-17,active,Oklahoma City,Canadian,9325 9333 SW 36th St 3705 3709 Bluff Oak Dr 9305 9308 9309,deq_okr10,OKR1038487
-78,Commercial building,DEMO HOUSE,,,,,2026-12-17,issued,Oklahoma City,Oklahoma,1606 Ne 16Th Ter,city:Oklahoma City,BLDD-2026-08541
 78,Commercial building,Kremlin Public Schools Exterior Improvements,Henson Construction,Henson Construction,,,2026-12-16,active,Kremlin,Garfield,705 Fifth,deq_okr10,OKR1038470
 78,Commercial building,Faith Bible Church Parking Lot Expansion,T Scott Construction LLC,T Scott Construction LLC,,,2026-12-16,active,Edmond,Oklahoma,600 N Coltrane Rd,deq_okr10,OKR1038479
 78,Public works & roads,"790 - Cheyenne Ave, 13th St to 1st St",Becco Contractors Inc,Becco Contractors Inc,,,2026-12-16,active,Tulsa,Tulsa,"Cheyenne Ave, 13th St to 1st St",deq_okr10,OKR1038481
@@ -103,11 +93,11 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 78,Multifamily & subdivisions,Keystone Place,Big Time Holdings LLC,Big Time Holdings LLC,,,2026-12-08,active,Oklahoma City,Canadian,"North side of Britton Rd., 0.40 miles east of N. Morgan Rd.",deq_okr10,OKR1038468
 78,Commercial building,Quail Springs North,"J Bentley Developments, LLC","J Bentley Developments, LLC",,,2026-12-07,active,Oklahoma City,Oklahoma,Southwest of NW 150th and N. Pennsylvania Ave.,deq_okr10,OKR1038458
 78,Commercial building,South Lake Center,SLV Elwood LLC,SLV Elwood LLC,,,2026-12-07,active,Jenks,Tulsa,9178 S Elwood Ave,deq_okr10,OKR1038455
-78,Commercial building,O'Reilly Auto Parts,O'Reilly Auto Parts,O'Reilly Auto Parts,,,2026-12-04,active,Lawton,Comanche,3422 E Gore Boulevard,deq_okr10,OKR1038393
-78,Commercial building,RTB Development,SWM & Sons,SWM & Sons,,,2026-12-04,active,Choctaw,Oklahoma,13930 SE 29th St,deq_okr10,OKR1038454
-78,Commercial building,J Lou Johnson,J Lou Properties LLC,J Lou Properties LLC,,,2026-12-04,active,Midwest City,Oklahoma,2350 S Midwest Blvd,deq_okr10,OKR1038451
-78,Multifamily & subdivisions,Drake's Landing,"Lennar Homes of Oklahoma, LLC","Lennar Homes of Oklahoma, LLC",,,2026-12-04,active,Stillwater,Payne,1318 East 68th Street,deq_okr10,OKR1038463
-78,Commercial building,ONEOK Gas Controls Building,Black Rock Construction Management,Black Rock Construction Management,,,2026-12-04,active,Medford,Grant,25923 US HWY 81,deq_okr10,OKR1038461
+77,Commercial building,O'Reilly Auto Parts,O'Reilly Auto Parts,O'Reilly Auto Parts,,,2026-12-04,active,Lawton,Comanche,3422 E Gore Boulevard,deq_okr10,OKR1038393
+77,Commercial building,RTB Development,SWM & Sons,SWM & Sons,,,2026-12-04,active,Choctaw,Oklahoma,13930 SE 29th St,deq_okr10,OKR1038454
+77,Commercial building,J Lou Johnson,J Lou Properties LLC,J Lou Properties LLC,,,2026-12-04,active,Midwest City,Oklahoma,2350 S Midwest Blvd,deq_okr10,OKR1038451
+77,Multifamily & subdivisions,Drake's Landing,"Lennar Homes of Oklahoma, LLC","Lennar Homes of Oklahoma, LLC",,,2026-12-04,active,Stillwater,Payne,1318 East 68th Street,deq_okr10,OKR1038463
+77,Commercial building,ONEOK Gas Controls Building,Black Rock Construction Management,Black Rock Construction Management,,,2026-12-04,active,Medford,Grant,25923 US HWY 81,deq_okr10,OKR1038461
 77,Commercial building,Pool and Outdoor Depot,"150th and May Pool Store, LLC","150th and May Pool Store, LLC",,,2026-12-03,active,Oklahoma City,Oklahoma,3013 NW 150th Street,deq_okr10,OKR1038363
 77,Commercial building,Halliburton DMC - Vector Project,WW Builders Inc.,WW Builders Inc.,,,2026-12-03,active,Duncan,Stephens,100 E. Halliburton Blvd,deq_okr10,OKR1038448
 77,Multifamily & subdivisions,Hickory Hills Estates,"Site Solutions, LLC","Site Solutions, LLC",,,2026-12-03,active,Sapulpa,Creek,770 Hickory Hill Rd.,deq_okr10,OKR1038435
@@ -165,23 +155,19 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 76,Public works & roads,HEFNER-EASLEY AIRPORT ACCESS ROAD PHASE 2,YOUNG'S LAND MANAGEMENT,YOUNG'S LAND MANAGEMENT,,,2026-11-09,active,Wagoner,Wagoner,1 MI. EAST OF WAGONER AT H-E AIRPORT,deq_okr10,OKR1038371
 76,Multifamily & subdivisions,Northwest Estates at Stone Canyon,CABO Development Co. LLC,CABO Development Co. LLC,,,2026-11-09,active,Owasso,Rogers,Southeast corner of E. 76th St. N. & N. 161st E. Ave,deq_okr10,OKR1038372
 76,Commercial building,OSU - Transportation Operations and Maintenance Facility Demolition,Manhattan Construction Company,Manhattan Construction Company,,,2026-11-09,active,Stillwater,Payne,2024 West Farm Road,deq_okr10,OKR1038348
-76,Commercial building,Tribal Transportation Program Project G09007-130077,Robinson Construction,Robinson Construction,,,2026-11-06,active,Kinta,Haskell,"S Fish Creek Rd and W Sans Bois Rd, north to E 1290 , east",deq_okr10,OKR1038330
-76,Public works & roads,ODOT JP 38168 04,K and R Builders,K and R Builders,,,2026-11-06,active,Carter,Beckham,EW 118 over Trib of Indian Creek,deq_okr10,OKR1038352
-76,Public works & roads,TUL Taxiway M & K: AIP Project No. 3-40-0099-125-2026,"APAC-Central, Inc.","APAC-Central, Inc.",,,2026-11-06,active,Tulsa,Tulsa,7777 Airport Drive,deq_okr10,OKR1038368
-76,Public works & roads,ODOT JP 31963 04,C3 Construction,C3 Construction,,,2026-11-06,active,Pryor,Mayes,Along US69 Hwy from the SH20 Junction extend N near Pryor,deq_okr10,OKR1038259
-69,Energy & industrial,SMT OKC VII LLC - BESS-3A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08538
-69,Energy & industrial,SMT OKC VII LLC - BESS-4A,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08545
-69,Energy & industrial,SMT OKC VII LLC - BESS-2B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08537
-69,Energy & industrial,SMT OKC VII LLC - BESS-3B,,,,,2026-12-17,applied,Oklahoma City,Oklahoma,9919 N Kelley Ave,city:Oklahoma City,BLDC-2026-08544
+75,Commercial building,Tribal Transportation Program Project G09007-130077,Robinson Construction,Robinson Construction,,,2026-11-06,active,Kinta,Haskell,"S Fish Creek Rd and W Sans Bois Rd, north to E 1290 , east",deq_okr10,OKR1038330
+75,Public works & roads,ODOT JP 38168 04,K and R Builders,K and R Builders,,,2026-11-06,active,Carter,Beckham,EW 118 over Trib of Indian Creek,deq_okr10,OKR1038352
+75,Public works & roads,TUL Taxiway M & K: AIP Project No. 3-40-0099-125-2026,"APAC-Central, Inc.","APAC-Central, Inc.",,,2026-11-06,active,Tulsa,Tulsa,7777 Airport Drive,deq_okr10,OKR1038368
+75,Public works & roads,ODOT JP 31963 04,C3 Construction,C3 Construction,,,2026-11-06,active,Pryor,Mayes,Along US69 Hwy from the SH20 Junction extend N near Pryor,deq_okr10,OKR1038259
 67,Energy & industrial,Ataraxia 345 kV Transmission Line,AEP Public Service Company Of Oklahoma,AEP Public Service Company Of Oklahoma,,,2026-12-21,active,Sperry,Tulsa,0.3 miles north from intersection of E 76th N and Yale Ave,deq_okr10,OKR1038456
 66,Energy & industrial,Thackerville Substation,Western Farmers Electric Cooperative,Western Farmers Electric Cooperative,,,2026-12-16,active,Thackerville,Love,North of intersection of Nashoba Road and Bellview St,deq_okr10,OKR1038483
 66,Energy & industrial,Harrah Substation Project,Oklahoma Gas and Electric Company,Oklahoma Gas and Electric Company,,,2026-12-15,active,Harrah,Oklahoma,1/8 mile S of 10th St. on Dobbs Rd.,deq_okr10,OKR1038440
 65,Energy & industrial,Webber Falls Tainter Gate Replacement and Repair,"McMillen, Inc","McMillen, Inc",,,2026-11-23,active,Webbers Falls,Muskogee,14300 S Power House Rd,deq_okr10,OKR1038422
 64,Energy & industrial,Murray Services Expansion,DK Overhead Door,DK Overhead Door,,,2026-11-19,active,Hinton,Caddo,3209 N Vernon Ave,deq_okr10,OKR1038419
 64,Energy & industrial,Mammoth Plains BESS,Takkion,Takkion,,,2026-11-16,active,Oakwood,Dewey,.2 miles South of E 0710 Rd East of N 2410 Rd,deq_okr10,OKR1038401
-64,Energy & industrial,Catalina Business Park,VTRN Construction,VTRN Construction,,,2026-11-06,active,Edmond,Oklahoma,.2 miles South of E Waterloo and West of N Coltrane,deq_okr10,OKR1038337
-64,Energy & industrial,Clydesdale Substation,Burns & McDonnell Engineering Company Inc.,Burns & McDonnell Engineering Company Inc.,,,2026-11-06,active,Owasso,Tulsa,.4 mi north of E 76th St N and west of N Sheridan,deq_okr10,OKR1038359
-64,Energy & industrial,Greenheck Tulsa North,Greenheck Group,Greenheck Group,,,2026-11-06,active,Owasso,Tulsa,7120 E. 76th Street North,deq_okr10,OKR1038334
+63,Energy & industrial,Catalina Business Park,VTRN Construction,VTRN Construction,,,2026-11-06,active,Edmond,Oklahoma,.2 miles South of E Waterloo and West of N Coltrane,deq_okr10,OKR1038337
+63,Energy & industrial,Clydesdale Substation,Burns & McDonnell Engineering Company Inc.,Burns & McDonnell Engineering Company Inc.,,,2026-11-06,active,Owasso,Tulsa,.4 mi north of E 76th St N and west of N Sheridan,deq_okr10,OKR1038359
+63,Energy & industrial,Greenheck Tulsa North,Greenheck Group,Greenheck Group,,,2026-11-06,active,Owasso,Tulsa,7120 E. 76th Street North,deq_okr10,OKR1038334
 58,Other,"Fiber Placement - AT&T Project A05EW89, 26OK18",Southwestern Bell Telephone Co. dba AT&T Oklahoma,Southwestern Bell Telephone Co. dba AT&T Oklahoma,,,2026-11-13,active,Gore,Comanche,Place new fiber communication line along south ROW,deq_okr10,OKR1038369
 58,Other,"Cedar Ridge Granger 250-SC, Broken Arrow OK Stake","Harman Huffman Construction Group, Inc.","Harman Huffman Construction Group, Inc.",,,2026-11-09,active,Broken Arrow,Tulsa,SW Corner of W. Florence St. and South Aspen Ave,deq_okr10,OKR1038366
 57,Single-family residential,Riviera Residential,TAF Construction,TAF Construction,,,2026-12-18,active,Oklahoma City,Oklahoma,Southeast SW 59th and S Santa Fe,deq_okr10,OKR1038460
