@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-30",
- "since": "2025-06-30",
+ "run_at": "2026-12-31",
+ "since": "2025-07-01",
  "sources": {
   "DEQ construction stormwater (OKR10)": {
    "count": 3566,
@@ -36,11 +36,11 @@
    "count": 122,
    "ok": true,
    "log": [
-    "  okc Building - Commercial: 80 rows over 8 page(s) (site says 72)",
-    "  okc Building - Demolish-Remove: 9 rows over 1 page(s) (site says 9)",
+    "  okc Building - Commercial: 81 rows over 8 page(s) (site says 73)",
+    "  okc Building - Demolish-Remove: 8 rows over 1 page(s) (site says 8)",
     "  okc Pool - Commercial: 0 rows over 1 page(s)",
-    "  okc Elevator - Install: 10 rows over 1 page(s) (site says 10)",
-    "  okc Fire Suppression: 35 rows over 4 page(s) (site says 31)"
+    "  okc Elevator - Install: 9 rows over 1 page(s) (site says 9)",
+    "  okc Fire Suppression: 36 rows over 4 page(s) (site says 32)"
    ]
   },
   "Norman monthly permit reports": {
@@ -60,8 +60,8 @@
   }
  },
  "totals": {
-  "projects": 7096,
+  "projects": 7104,
   "contractors": 3069,
-  "new_7d": 215
+  "new_7d": 81
  }
 }
