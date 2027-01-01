@@ -1,10 +1,13 @@
 score,category,name,contractor,owner,value,acres,date,stage,city,county,address,source,source_id
+82,Multifamily & subdivisions,240 Penn Park Shopping Center Phase III,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,1615 Penn Park Blvd,city:Oklahoma City,BLDC-2026-08778
 82,Commercial building,BK 17131 Remodel,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,135 Ne 23Rd St,city:Oklahoma City,BLDC-2026-08770
 82,Commercial building,5100 Brookline Suite 950,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,"5100 N Brookline Ave, Suite 950",city:Oklahoma City,BLDC-2026-08767
 82,Multifamily & subdivisions,240 Penn Park Shopping Center Phase III,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,1615 Penn Park Blvd,city:Oklahoma City,26TMP-106497
 82,Commercial building,Opolis Clothing,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,401 Nw 10Th St,city:Oklahoma City,26TMP-106136
+82,Commercial building,James L Dennis Elementary School New Freezer & Cooler Addition,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,11800 James L Dennis Dr,city:Oklahoma City,BLDC-2026-08781
 82,Commercial building,Culver's,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,1300 S Mustang Rd,city:Oklahoma City,FIRS-2026-00566
-82,Commercial building,Medley Markethall,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,1 Nw 6Th St,city:Oklahoma City,BLDC-2026-08774
+82,Commercial building,Opolis Clothing,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,401 Nw 10Th St,city:Oklahoma City,BLDC-2026-08779
+82,Commercial building,Supplement to BLDC-2026-07934 Medley Markethall,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,"1 Nw 6Th St, Suite 100",city:Oklahoma City,BLDC-2026-08774
 82,Commercial building,NEW BISON ELECTRIC OFFICE BUILDING AND SHOP,,,,,2026-12-31,applied,Oklahoma City,Oklahoma,3910 S Missouri Ave,city:Oklahoma City,BLDC-2026-08769
 82,Commercial building,Office Remodel,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,15401 N May Ave,city:Oklahoma City,BLDC-2026-08760
 82,Commercial building,Altar'd State,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,5750 N Classen Blvd,city:Oklahoma City,FIRS-2026-00565
@@ -12,7 +15,7 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Commercial building,CID Clinic,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,429 Nw 7Th St,city:Oklahoma City,BLDC-2026-08764
 82,Commercial building,LVLS Fit Hub change of occupancy,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,"9300 N May Ave, Unit 400",city:Oklahoma City,26TMP-106261
 82,Commercial building,5100 Brookline Suite 950,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,5100 N Brookline Ave,city:Oklahoma City,26TMP-106167
-82,Commercial building,Upbound,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,6627 Nw Expressway,city:Oklahoma City,BLDC-2026-08752
+82,Commercial building,Supplement to BLDC-2026-04813 Upbound,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,6627 Nw Expressway,city:Oklahoma City,BLDC-2026-08752
 82,Commercial building,LVLS Fit Hub change of occupancy,,,,,2026-12-30,applied,Oklahoma City,Oklahoma,"9300 N May Ave, Unit 400",city:Oklahoma City,BLDC-2026-08765
 82,Commercial building,Lake Shore Pointe Unit 11,,,,,2026-12-29,applied,Oklahoma City,Oklahoma,19012 N Western Ave,city:Oklahoma City,FIRS-2026-00553
 82,Commercial building,Lake Shore Pointe Unit 13,,,,,2026-12-29,applied,Oklahoma City,Oklahoma,19012 N Western Ave,city:Oklahoma City,FIRS-2026-00555
@@ -63,20 +66,5 @@ score,category,name,contractor,owner,value,acres,date,stage,city,county,address,
 82,Commercial building,Encore II Bldg 7,,,,,2026-12-27,applied,Oklahoma City,Oklahoma,"3916 Nw 164Th St, Bldg 7",city:Oklahoma City,BLDC-2026-08682
 82,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-27,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 466",city:Oklahoma City,BLDC-2026-08683
 81,Commercial building,Lumiere de Nail Bar,,,,,2026-12-24,applied,Oklahoma City,Oklahoma,"3249 Sw 104Th St, 101 - 103",city:Oklahoma City,BLDC-2026-08666
-81,Commercial building,Pack Smashers,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,3200 E Memorial Rd,city:Oklahoma City,BLDC-2026-08658
-81,Commercial building,Aleen Contracting Office Building,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,5408 N Bryant Ave,city:Oklahoma City,FIRS-2026-00541
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 462",city:Oklahoma City,BLDC-2026-08653
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 454",city:Oklahoma City,BLDC-2026-08648
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 464",city:Oklahoma City,BLDC-2026-08654
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 456",city:Oklahoma City,BLDC-2026-08649
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 458",city:Oklahoma City,BLDC-2026-08650
-81,Commercial building,Plaza Banks,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,1644 Nw 15Th St,city:Oklahoma City,BLDC-2026-08659
-81,Multifamily & subdivisions,Silverhorn Crossing,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,"900 E Hefner Rd, Unit 460",city:Oklahoma City,BLDC-2026-08651
-81,Commercial building,SAIA Freight - OKC,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,2501 Se 15Th St,city:Oklahoma City,BLDC-2026-08657
-81,Commercial building,Klein Office,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,7225 N Classen Blvd,city:Oklahoma City,FIRS-2026-00543
-81,Commercial building,New Ghar Resturant,,,,,2026-12-23,applied,Oklahoma City,Oklahoma,1201 Nw 178Th St,city:Oklahoma City,FIRS-2026-00542
 81,Public works & roads,JP 4316 SE 134th St.,,,,,2026-12-22,applied,Oklahoma City,Oklahoma,4316 Se 134Th St,city:Oklahoma City,BLDD-2026-08739
 79,Commercial building,1307 N Meridian - Bldg Demo,,,,,2026-12-30,issued,Oklahoma City,Oklahoma,1307 N Meridian Ave,city:Oklahoma City,BLDD-2026-08736
-78,Commercial building,26-736,,,,,2026-12-23,issued,Oklahoma City,Oklahoma,604 Nw 43Rd St,city:Oklahoma City,BLDD-2026-08655
-78,Commercial building,26-752,,,,,2026-12-23,issued,Oklahoma City,Oklahoma,12333 Spring Meadows Rd,city:Oklahoma City,BLDD-2026-08656
-78,Commercial building,26-804,,,,,2026-12-23,issued,Oklahoma City,Oklahoma,1736 Nw 17Th St,city:Oklahoma City,BLDD-2026-08652
